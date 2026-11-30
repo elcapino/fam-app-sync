@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-30 12:24",
-  "built": "2026-11-30 12:24",
+  "updated": "2026-11-30 12:39",
+  "built": "2026-11-30 12:39",
   "brief": [
     {
       "ar": "رخصة HMK AI صدرت في 27 نوفمبر",
@@ -532,10 +532,10 @@
     },
     {
       "name": "Gemini",
-      "v": 7.72,
+      "v": 7.78,
       "cap": 75,
       "day_cap": 15,
-      "day_used": 0.07
+      "day_used": 0.14
     },
     {
       "name": "DeepSeek",
@@ -575,7 +575,7 @@
     }
   ],
   "usage": {
-    "updated": "2026-11-30 12:24 Asia/Dubai",
+    "updated": "2026-11-30 12:39 Asia/Dubai",
     "free_calls_month": 0,
     "saved_usd_month": 0,
     "tools": [
@@ -588,12 +588,12 @@
       },
       {
         "name": "Gemini",
-        "used": 7.72,
+        "used": 7.78,
         "cap": 75,
         "day_cap": 15,
-        "day_used": 0.07,
+        "day_used": 0.14,
         "unit": "$",
-        "pct": 10.3
+        "pct": 10.4
       },
       {
         "name": "DeepSeek",
@@ -613,8 +613,8 @@
         "unit": "$"
       }
     ],
-    "caps_note": "كلود 32.83 درهم (8.94 دولار) وجيميناي 28.35 درهم (7.72 دولار) من السجلات المحلية في 2026-11-30 12:24. التداول وفاهم موقوفان. السعر 3.6725 درهم للدولار.",
-    "caps_note_en": "Claude 32.83 AED ($8.94) and Gemini 28.35 AED ($7.72) from local ledgers at 2026-11-30 12:24. Trading and FAHEM stay stopped. Peg 3.6725 AED per USD."
+    "caps_note": "كلود 32.83 درهم (8.94 دولار) وجيميناي 28.57 درهم (7.78 دولار) من السجلات المحلية في 2026-11-30 12:39. التداول وفاهم موقوفان. السعر 3.6725 درهم للدولار.",
+    "caps_note_en": "Claude 32.83 AED ($8.94) and Gemini 28.57 AED ($7.78) from local ledgers at 2026-11-30 12:39. Trading and FAHEM stay stopped. Peg 3.6725 AED per USD."
   },
   "routing": [],
   "apps": [],
@@ -7269,7 +7269,7 @@
   ],
   "hq": {
     "ceo_id": "ceo",
-    "generated": "2026-11-30T12:24:52+04:00",
+    "generated": "2026-11-30T12:39:55+04:00",
     "rooms": [],
     "agents": [
       {

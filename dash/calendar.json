@@ -1,5 +1,5 @@
 {
-"built": "2026-12-01 07:48",
+"built": "2026-12-01 08:00",
 "tz": "Asia/Dubai",
 "window_from": "2026-11-01",
 "counts": {
@@ -4761,10 +4761,296 @@
 "imp": 1
 }
 ],
+"decisions": [
+{
+"id": "d7877e4f227",
+"t": {
+"ar": "اختيار أول تطبيق للنشر",
+"en": "Choose the first app to publish"
+},
+"due": null,
+"kind": "waiting",
+"src": {
+"ar": "بانتظار قرارك",
+"en": "Awaiting your decision"
+},
+"since": "2026-12-01"
+},
+{
+"id": "d07c5e9ce0d",
+"t": {
+"ar": "فحص وتثبيت النسخ التجريبية الجديدة",
+"en": "Scan and install the new debug builds"
+},
+"due": null,
+"kind": "waiting",
+"src": {
+"ar": "بانتظار قرارك",
+"en": "Awaiting your decision"
+},
+"since": "2026-12-01"
+},
+{
+"id": "db7ae393772",
+"t": {
+"ar": "موعد Google Play قرابة 28 نوفمبر",
+"en": "Google Play date around 28 November"
+},
+"due": null,
+"kind": "waiting",
+"src": {
+"ar": "بانتظار قرارك",
+"en": "Awaiting your decision"
+},
+"since": "2026-12-01"
+},
+{
+"id": "dfee65bd198",
+"t": {
+"ar": "قرار إنارة KNX/DALI",
+"en": "KNX/DALI lighting decision"
+},
+"due": null,
+"kind": "waiting",
+"src": {
+"ar": "بانتظار قرارك",
+"en": "Awaiting your decision"
+},
+"since": "2026-12-01"
+},
+{
+"id": "d2d3b67124e",
+"t": {
+"ar": "ميزانية متجر Shopify",
+"en": "Shopify store budget"
+},
+"due": null,
+"kind": "waiting",
+"src": {
+"ar": "بانتظار قرارك",
+"en": "Awaiting your decision"
+},
+"since": "2026-12-01"
+},
+{
+"id": "d6cd6913751",
+"t": {
+"ar": "قائمة تنظيف الصندوق",
+"en": "Box cleanup list"
+},
+"due": null,
+"kind": "waiting",
+"src": {
+"ar": "بانتظار قرارك",
+"en": "Awaiting your decision"
+},
+"since": "2026-12-01"
+},
+{
+"id": "dbdc6f1dedc",
+"t": {
+"ar": "box-runner-restart",
+"en": "box-runner-restart"
+},
+"note": {
+"ar": "done (FAHEM autostart blocked pending OK)",
+"en": "done (FAHEM autostart blocked pending OK)"
+},
+"due": "2026-11-23",
+"kind": "board",
+"src": {
+"ar": "لوحة المهام",
+"en": "Task board"
+},
+"since": "2026-11-20"
+},
+{
+"id": "df69fe6e3dd",
+"t": {
+"ar": "newpc-docker-power",
+"en": "newpc-docker-power"
+},
+"note": {
+"ar": "partial: power done; Docker needs VM Platform + reboot",
+"en": "partial: power done; Docker needs VM Platform + reboot"
+},
+"due": "2026-11-23",
+"kind": "board",
+"src": {
+"ar": "لوحة المهام",
+"en": "Task board"
+},
+"since": "2026-11-20"
+},
+{
+"id": "d9227e62d2d",
+"t": {
+"ar": "box-pc-ollama",
+"en": "box-pc-ollama"
+},
+"note": {
+"ar": "partial: PC side ok over tailnet; box blocked at platform proxy",
+"en": "partial: PC side ok over tailnet; box blocked at platform proxy"
+},
+"due": "2026-11-23",
+"kind": "board",
+"src": {
+"ar": "لوحة المهام",
+"en": "Task board"
+},
+"since": "2026-11-20"
+},
+{
+"id": "db836daa491",
+"t": {
+"ar": "usage-push-hmk-play",
+"en": "usage-push-hmk-play"
+},
+"note": {
+"ar": "partial: drafts done; needs name, targetSdk 36 OK, demo-data build",
+"en": "partial: drafts done; needs name, targetSdk 36 OK, demo-data build"
+},
+"due": "2026-11-23",
+"kind": "board",
+"src": {
+"ar": "لوحة المهام",
+"en": "Task board"
+},
+"since": "2026-11-20"
+},
+{
+"id": "d5c29519edc",
+"t": {
+"ar": "gov-services-intake",
+"en": "gov-services-intake"
+},
+"note": {
+"ar": "open (tracker.md built)",
+"en": "open (tracker.md built)"
+},
+"due": "2026-11-24",
+"kind": "board",
+"src": {
+"ar": "لوحة المهام",
+"en": "Task board"
+},
+"since": "2026-11-21"
+},
+{
+"id": "d986be5ac45",
+"t": {
+"ar": "hmk-1.16u-today-at-home",
+"en": "hmk-1.16u-today-at-home"
+},
+"note": {
+"ar": "built: 1.16u vc54 commit 1c1aa63 (not pushed), APK sha256 …6667; no-scroll 0 bad both sizes AR, 0 cut rows; scan NOT don",
+"en": "built: 1.16u vc54 commit 1c1aa63 (not pushed), APK sha256 …6667; no-scroll 0 bad both sizes AR, 0 cut rows; scan NOT don"
+},
+"due": "2026-11-24",
+"kind": "board",
+"src": {
+"ar": "لوحة المهام",
+"en": "Task board"
+},
+"since": "2026-11-21"
+},
+{
+"id": "dd94783e622",
+"t": {
+"ar": "hmk-play-org-account-trigger",
+"en": "hmk-play-org-account-trigger"
+},
+"note": {
+"ar": "in-progress (usage routine)",
+"en": "in-progress (usage routine)"
+},
+"due": "2026-11-25",
+"kind": "board",
+"src": {
+"ar": "لوحة المهام",
+"en": "Task board"
+},
+"since": "2026-11-22"
+},
+{
+"id": "d41ce67cb84",
+"t": {
+"ar": "wasmi-rc3.7-prescan",
+"en": "wasmi-rc3.7-prescan"
+},
+"note": {
+"ar": "done: 1.0.0-rc3.7 vc2 APK SHA-256 …; local official-detector pre-check OK (0 findings); official scan NOT run (need Hama",
+"en": "done: 1.0.0-rc3.7 vc2 APK SHA-256 …; local official-detector pre-check OK (0 findings); official scan NOT run (need Hama"
+},
+"due": "2026-11-25",
+"kind": "board",
+"src": {
+"ar": "لوحة المهام",
+"en": "Task board"
+},
+"since": "2026-11-22"
+},
+{
+"id": "d5bef4c78d8",
+"t": {
+"ar": "quality-upgrade-2026-11",
+"en": "quality-upgrade-2026-11"
+},
+"note": {
+"ar": "phase 1 done: audit 23 products, top3 Gulf agents AI Local site, 5 quick wins (handoffs)",
+"en": "phase 1 done: audit 23 products, top3 Gulf agents AI Local site, 5 quick wins (handoffs)"
+},
+"due": "2026-12-02",
+"kind": "board",
+"src": {
+"ar": "لوحة المهام",
+"en": "Task board"
+},
+"since": "2026-11-29"
+},
+{
+"id": "dd7cd63e919",
+"t": {
+"ar": "gulf-agents-v2-design",
+"en": "gulf-agents-v2-design"
+},
+"note": {
+"ar": "review: HMK B2B kit v1.1 + Gulf agents landing v2 & WhatsApp-style demo v2, voice note, Figma 4 frames; score 69→72→88 (",
+"en": "review: HMK B2B kit v1.1 + Gulf agents landing v2 & WhatsApp-style demo v2, voice note, Figma 4 frames; score 69→72→88 ("
+},
+"due": "2026-12-02",
+"kind": "board",
+"src": {
+"ar": "لوحة المهام",
+"en": "Task board"
+},
+"since": "2026-11-29"
+},
+{
+"id": "de3464012cc",
+"t": {
+"ar": "مسابقة Fairground للرسوم المتحركة (CapCut): آخر موعد لرفع العمل",
+"en": "Fairground Animation Imagination (CapCut): Upload deadline"
+},
+"note": {
+"ar": "يحتاج قرارك قبل أي نشر",
+"en": "Needs your OK before any upload"
+},
+"due": "2026-12-02",
+"tm": "11:59",
+"kind": "event",
+"src": {
+"ar": "التقويم",
+"en": "Calendar"
+},
+"since": "2026-12-01"
+}
+],
 "sources": [
 "registry/competitions.json",
 "team-usage.json rhythm",
 "BOARD.md",
-"hmk-view.json"
+"hmk-view.json",
+"decisions: waiting + BOARD next-owner Hamad + events needing your OK"
 ]
 }

@@ -1,7 +1,7 @@
 {
  "ok": true,
  "version": 1,
- "updated_at": "2026-12-02T18:00:00+04:00",
+ "updated_at": "2026-12-02T19:02:10+04:00",
  "timezone": "Asia/Dubai",
  "source": {
   "ar": "مكتب أبوظبي الإعلامي (RSS رسمي)",
@@ -13,284 +13,10 @@
   "procurement": "https://www.adgpg.gov.ae/"
  },
  "errors": [
-  "en/technology: URLError",
-  "ar/sport: URLError",
-  "en/sport: URLError"
+  "ar/economy: URLError",
+  "en/technology: URLError"
  ],
  "items": [
-  {
-   "id": "e95430a31a56",
-   "cat": "economy",
-   "cat_label": {
-    "ar": "اقتصاد",
-    "en": "Economy"
-   },
-   "topic": "law",
-   "topics": [
-    "law",
-    "invest"
-   ],
-   "date": "2026-11-27T00:00:00+04:00",
-   "score": "high",
-   "title": {
-    "ar": "خدمة التفتيش المرئي عن بُعد التابعة لسلطة أبوظبي للتسجيل تعزز سرعة إصدار نتائج التفتيش وسهولة ممارسة الأعمال في الإمارة",
-    "en": "Abu Dhabi Registration Authority’s Remote Visual Inspection Service delivers faster results, supporting ease of doing business in the emirate"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/economy/abu-dhabi-registration-authoritys-remote-visual-inspection-service-delivers-faster-results-supporting-ease-of-doing-business-in-the-emirate/",
-    "en": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-registration-authoritys-remote-visual-inspection-service-delivers-faster-results-supporting-ease-of-doing-business-in-the-emirate/"
-   },
-   "why": {
-    "ar": "قرار أو تشريع جديد قد يغيّر طريقة عمل الشركات وعملائك.",
-    "en": "A new decision or law that may change how companies and your clients operate."
-   },
-   "act": {
-    "ar": "اقرأ النص الرسمي في منصة التشريعات وحدّد من يتأثر من عملائك.",
-    "en": "Read the official text on the legislation portal and note which clients it affects."
-   }
-  },
-  {
-   "id": "2831b85ec46c",
-   "cat": "economy",
-   "cat_label": {
-    "ar": "اقتصاد",
-    "en": "Economy"
-   },
-   "topic": "invest",
-   "topics": [
-    "invest"
-   ],
-   "date": "2026-11-20T00:00:00+04:00",
-   "score": "med",
-   "title": {
-    "ar": "أسبوع أبوظبي المالي 2026 يكشف عن أكبر برنامج للفعاليات التي تقودها الجهات الشريكة بهدف تعزيز الاستثمار والتعاون الدولي",
-    "en": "Abu Dhabi Finance Week 2026 unveils largest-ever partner-led programme, expanding investment and international cooperation"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/economy/abu-dhabi-finance-week-2026-unveils-largest-ever-partner-led-programme-expanding-investment-and-international-cooperation/",
-    "en": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-finance-week-2026-unveils-largest-ever-partner-led-programme-expanding-investment-and-international-cooperation/"
-   },
-   "why": {
-    "ar": "شراكة أو استثمار جديد قد يجلب عملاء يحتاجون حلولاً ذكية.",
-    "en": "A new partnership or investment that may bring clients who need smart solutions."
-   },
-   "act": {
-    "ar": "دوّن الجهات المذكورة كعملاء محتملين لعرض حلول ذكية.",
-    "en": "Note the named bodies as prospects for smart solutions."
-   }
-  },
-  {
-   "id": "01b46141bc43",
-   "cat": "economy",
-   "cat_label": {
-    "ar": "اقتصاد",
-    "en": "Economy"
-   },
-   "topic": "sme",
-   "topics": [
-    "sme",
-    "health"
-   ],
-   "date": "2026-11-20T00:00:00+04:00",
-   "score": "med",
-   "title": {
-    "ar": "«نوما» حي إبداعي جديد يربط بين الإنسان والثقافة في المنطقة الثقافية في السعديات في أبوظبي",
-    "en": "NOMA creative neighbourhood to connect people and culture in Abu Dhabi’s Saadiyat Cultural District"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/infrastructure/noma-creative-neighbourhood-to-connect-people-and-culture-in-abu-dhabis-saadiyat-cultural-district/",
-    "en": "https://www.mediaoffice.abudhabi/en/infrastructure/noma-creative-neighbourhood-to-connect-people-and-culture-in-abu-dhabis-saadiyat-cultural-district/"
-   },
-   "why": {
-    "ar": "خبر يمس الشركات الصغيرة والتجارة، وهم أقرب عملاء لخدماتك.",
-    "en": "News for SMEs and trade, the closest clients for your services."
-   },
-   "act": {
-    "ar": "اقترح متجر إلكتروني أو وكيل واتساب لشركة صغيرة تعرفها.",
-    "en": "Suggest an online store or WhatsApp agent to a small business you know."
-   }
-  },
-  {
-   "id": "d6186c05034f",
-   "cat": "economy",
-   "cat_label": {
-    "ar": "اقتصاد",
-    "en": "Economy"
-   },
-   "topic": "invest",
-   "topics": [
-    "invest",
-    "sme"
-   ],
-   "date": "2026-11-18T00:00:00+04:00",
-   "score": "med",
-   "title": {
-    "ar": "وفد أبوظبي يتيح للمستثمرين الأمريكيين استكشاف الفرص في قطاعات اقتصادية رئيسية في الإمارة خلال لقاءات تجارية رفيعة المستوى في نيويورك",
-    "en": "Abu Dhabi delegation connects US investors with opportunities in key sectors through high-level business engagements in New York"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/economy/abu-dhabi-delegation-connects-us-investors-with-opportunities-in-key-sectors-through-high-level-business-engagements-in-new-york/",
-    "en": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-delegation-connects-us-investors-with-opportunities-in-key-sectors-through-high-level-business-engagements-in-new-york/"
-   },
-   "why": {
-    "ar": "شراكة أو استثمار جديد قد يجلب عملاء يحتاجون حلولاً ذكية.",
-    "en": "A new partnership or investment that may bring clients who need smart solutions."
-   },
-   "act": {
-    "ar": "دوّن الجهات المذكورة كعملاء محتملين لعرض حلول ذكية.",
-    "en": "Note the named bodies as prospects for smart solutions."
-   }
-  },
-  {
-   "id": "ceb32e420cc1",
-   "cat": "economy",
-   "cat_label": {
-    "ar": "اقتصاد",
-    "en": "Economy"
-   },
-   "topic": "sme",
-   "topics": [
-    "sme"
-   ],
-   "date": "2026-11-11T00:00:00+04:00",
-   "score": "med",
-   "title": {
-    "ar": "جائزة الشيخ خليفة للامتياز تفتح باب التسجيل في دورتها الـ23",
-    "en": "Sheikh Khalifa Excellence Award opens registration for 23rd cycle"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/economy/sheikh-khalifa-excellence-award-opens-registration-for-23rd-cycle/",
-    "en": "https://www.mediaoffice.abudhabi/en/economy/sheikh-khalifa-excellence-award-opens-registration-for-23rd-cycle/"
-   },
-   "why": {
-    "ar": "خبر يمس الشركات الصغيرة والتجارة، وهم أقرب عملاء لخدماتك.",
-    "en": "News for SMEs and trade, the closest clients for your services."
-   },
-   "act": {
-    "ar": "اقترح متجر إلكتروني أو وكيل واتساب لشركة صغيرة تعرفها.",
-    "en": "Suggest an online store or WhatsApp agent to a small business you know."
-   }
-  },
-  {
-   "id": "2beef1457b88",
-   "cat": "economy",
-   "cat_label": {
-    "ar": "اقتصاد",
-    "en": "Economy"
-   },
-   "topic": "invest",
-   "topics": [
-    "invest"
-   ],
-   "date": "2026-11-09T00:00:00+04:00",
-   "score": "med",
-   "title": {
-    "ar": "دائرة التنمية الاقتصادية - أبوظبي وولاية بافاريا الألمانية تتعاونان لتعزيز الشراكة الاقتصادية في مجال صناعات المستقبل",
-    "en": "Abu Dhabi Department of Economic Development and Bavaria partner to strengthen economic partnership in future industries"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/economy/abu-dhabi-department-of-economic-development-and-bavaria-partner-to-strengthen-economic-partnership-in-future-industries/",
-    "en": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-department-of-economic-development-and-bavaria-partner-to-strengthen-economic-partnership-in-future-industries/"
-   },
-   "why": {
-    "ar": "شراكة أو استثمار جديد قد يجلب عملاء يحتاجون حلولاً ذكية.",
-    "en": "A new partnership or investment that may bring clients who need smart solutions."
-   },
-   "act": {
-    "ar": "دوّن الجهات المذكورة كعملاء محتملين لعرض حلول ذكية.",
-    "en": "Note the named bodies as prospects for smart solutions."
-   }
-  },
-  {
-   "id": "b5d08cf8eeb2",
-   "cat": "economy",
-   "cat_label": {
-    "ar": "اقتصاد",
-    "en": "Economy"
-   },
-   "topic": "digital",
-   "topics": [
-    "digital"
-   ],
-   "date": "2026-11-07T00:00:00+04:00",
-   "score": "med",
-   "title": {
-    "ar": "مركز أبوظبي العقاري يسجل نمواً سنوياً بنسبة 76.1% في قيمة التصرفات العقارية لتتجاوز 171.2 مليار درهم خلال الأشهر التسعة الأولى من 2026",
-    "en": "Abu Dhabi Real Estate Centre records 76.1% year-on-year increase in transaction value, reaching AED171.2bn+ during first 9 months of 2026"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/economy/abu-dhabi-real-estate-centre-records-761-year-on-year-increase-in-transaction-value-reaching-aed1712bn-during-first-9-months-of-2026/",
-    "en": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-real-estate-centre-records-761-year-on-year-increase-in-transaction-value-reaching-aed1712bn-during-first-9-months-of-2026/"
-   },
-   "why": {
-    "ar": "تحول رقمي جديد يعني جهات تحتاج تطبيقات وتقييم جاهزية.",
-    "en": "New digital transformation means bodies that need apps and readiness checks."
-   },
-   "act": {
-    "ar": "اعرض «تقييم جاهزية للذكاء الاصطناعي» على جهة مشابهة.",
-    "en": "Offer an AI readiness assessment to a similar organisation."
-   }
-  },
-  {
-   "id": "edb9adcfcc70",
-   "cat": "economy",
-   "cat_label": {
-    "ar": "اقتصاد",
-    "en": "Economy"
-   },
-   "topic": "invest",
-   "topics": [
-    "invest"
-   ],
-   "date": "2026-11-06T00:00:00+04:00",
-   "score": "med",
-   "title": {
-    "ar": "\"مقام العالمية القابضة\" و\"مجموعة اللولو\" توقِّعان اتفاقية لإدارة وتشغيل هايبر ماركت جديد في منطقة الشهامة في أبوظبي",
-    "en": "Maqam International Holding and LuLu Group sign agreement to manage and operate new hypermarket in Abu Dhabi’s Al Shahama"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/economy/maqam-international-holding-and-lulu-group-sign-agreement-to-manage-and-operate-new-hypermarket-in-abu-dhabis-al-shahama/",
-    "en": "https://www.mediaoffice.abudhabi/en/economy/maqam-international-holding-and-lulu-group-sign-agreement-to-manage-and-operate-new-hypermarket-in-abu-dhabis-al-shahama/"
-   },
-   "why": {
-    "ar": "شراكة أو استثمار جديد قد يجلب عملاء يحتاجون حلولاً ذكية.",
-    "en": "A new partnership or investment that may bring clients who need smart solutions."
-   },
-   "act": {
-    "ar": "دوّن الجهات المذكورة كعملاء محتملين لعرض حلول ذكية.",
-    "en": "Note the named bodies as prospects for smart solutions."
-   }
-  },
-  {
-   "id": "89a714a6f9d2",
-   "cat": "economy",
-   "cat_label": {
-    "ar": "اقتصاد",
-    "en": "Economy"
-   },
-   "topic": "invest",
-   "topics": [
-    "invest"
-   ],
-   "date": "2026-11-06T00:00:00+04:00",
-   "score": "med",
-   "title": {
-    "ar": "أبوظبي تسهم في رسم مستقبل مرونة قطاع الطاقة وأمن إمداداته مع تسجيل معرض ومؤتمر «أديبك 2026» أرقاماً قياسية وصفقات بقيمة 67 مليار دولار",
-    "en": "Abu Dhabi shapes future of energy resilience and security as record-breaking ADIPEC 2026 mobilises US$67bn in energy investment"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/energy/abu-dhabi-shapes-future-of-energy-resilience-and-security-as-record-breaking-adipec-2026-mobilises-us67bn-in-energy-investment/",
-    "en": "https://www.mediaoffice.abudhabi/en/energy/abu-dhabi-shapes-future-of-energy-resilience-and-security-as-record-breaking-adipec-2026-mobilises-us67bn-in-energy-investment/"
-   },
-   "why": {
-    "ar": "شراكة أو استثمار جديد قد يجلب عملاء يحتاجون حلولاً ذكية.",
-    "en": "A new partnership or investment that may bring clients who need smart solutions."
-   },
-   "act": {
-    "ar": "دوّن الجهات المذكورة كعملاء محتملين لعرض حلول ذكية.",
-    "en": "Note the named bodies as prospects for smart solutions."
-   }
-  },
   {
    "id": "9a7e03f4f2b2",
    "cat": "government-affairs",
@@ -320,67 +46,6 @@
    "act": {
     "ar": "جهّز عرض «وكيل ذكاء اصطناعي» قصير مرتبط بهذا الخبر.",
     "en": "Prepare a short AI-agent offer tied to this news."
-   }
-  },
-  {
-   "id": "5f26fa2658c9",
-   "cat": "economy",
-   "cat_label": {
-    "ar": "اقتصاد",
-    "en": "Economy"
-   },
-   "topic": "invest",
-   "topics": [
-    "invest"
-   ],
-   "date": "2026-11-05T00:00:00+04:00",
-   "score": "med",
-   "title": {
-    "ar": "دائرة الطاقة – أبوظبي و«إتش تو جي غرين» توقعان اتفاقية تستهدف استثمارات بقيمة مليار درهم لتعزيز موثوقية إمدادات الغاز الطبيعي للقطاع الصناعي في الإمارة",
-    "en": "Abu Dhabi Department of Energy and H2G Green sign agreement targeting AED1bn in investment to enhance reliability of natural gas supplies to industrial sector in the emirate"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/energy/abu-dhabi-department-of-energy-and-h2g-green-sign-agreement-targeting-aed1bn-in-investment-to-enhance-reliability-of-natural-gas-supplies-to-industrial-sector-in-the-emirate/",
-    "en": "https://www.mediaoffice.abudhabi/en/energy/abu-dhabi-department-of-energy-and-h2g-green-sign-agreement-targeting-aed1bn-in-investment-to-enhance-reliability-of-natural-gas-supplies-to-industrial-sector-in-the-emirate/"
-   },
-   "why": {
-    "ar": "شراكة أو استثمار جديد قد يجلب عملاء يحتاجون حلولاً ذكية.",
-    "en": "A new partnership or investment that may bring clients who need smart solutions."
-   },
-   "act": {
-    "ar": "دوّن الجهات المذكورة كعملاء محتملين لعرض حلول ذكية.",
-    "en": "Note the named bodies as prospects for smart solutions."
-   }
-  },
-  {
-   "id": "918e4cac7119",
-   "cat": "economy",
-   "cat_label": {
-    "ar": "اقتصاد",
-    "en": "Economy"
-   },
-   "topic": "law",
-   "topics": [
-    "law",
-    "invest"
-   ],
-   "date": "2026-11-02T00:00:00+04:00",
-   "score": "med",
-   "title": {
-    "ar": "أدنوك تتخذ قرار الاستثمار النهائي لمشروع تطوير الغاز غير التقليدي ضمن حوض الذياب في الرويس لتعزيز تنفيذ استراتيجيتها المتكاملة للنمو والتوسع في مجال الغاز عالمياً",
-    "en": "ADNOC takes final investment decision on Ruwais Diyab Unconventional Gas Development, advancing integrated global gas growth strategy"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/energy/adnoc-takes-final-investment-decision-on-ruwais-diyab-unconventional-gas-development-advancing-integrated-global-gas-growth-strategy/",
-    "en": "https://www.mediaoffice.abudhabi/en/energy/adnoc-takes-final-investment-decision-on-ruwais-diyab-unconventional-gas-development-advancing-integrated-global-gas-growth-strategy/"
-   },
-   "why": {
-    "ar": "قرار أو تشريع جديد قد يغيّر طريقة عمل الشركات وعملائك.",
-    "en": "A new decision or law that may change how companies and your clients operate."
-   },
-   "act": {
-    "ar": "اقرأ النص الرسمي في منصة التشريعات وحدّد من يتأثر من عملائك.",
-    "en": "Read the official text on the legislation portal and note which clients it affects."
    }
   },
   {
@@ -414,78 +79,364 @@
    }
   },
   {
-   "id": "9680be483a73",
-   "cat": "economy",
+   "id": "91734398b397",
+   "cat": "government-affairs",
    "cat_label": {
-    "ar": "اقتصاد",
-    "en": "Economy"
+    "ar": "شؤون حكومية",
+    "en": "Government"
    },
-   "topic": "tender",
-   "topics": [
-    "tender"
-   ],
-   "date": "2026-10-25T00:00:00+04:00",
-   "score": "med",
+   "topic": "general",
+   "topics": [],
+   "date": "2026-11-29T00:00:00+04:00",
+   "score": "norm",
    "title": {
-    "ar": "أدنوك تطلق النسخة الثانية من ملتقى «اصنع مع أدنوك» لدعم التصنيع المحلي وتعزيز النمو الصناعي",
-    "en": "ADNOC holds 2nd Make it with ADNOC Forum to support local manufacturing and advance UAE's industrial growth"
+    "ar": "بتوجيهات رئيس الدولة.. ولي عهد أبوظبي يعتمد صرف حزمة المنافع السكنية الثالثة لعام 2026 بقيمة 6.13 مليار درهم يستفيد منها 3,867 مواطناً ومواطنة في أبوظبي",
+    "en": "Under directives of the UAE President.. Crown Prince of Abu Dhabi approves third housing benefits package of 2026, worth AED6.13 billion benefiting 3,867 citizens in Abu Dhabi"
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/energy/adnoc-holds-2nd-make-it-with-adnoc-forum-to-support-local-manufacturing-and-advance-uaes-industrial-growth/",
-    "en": "https://www.mediaoffice.abudhabi/en/energy/adnoc-holds-2nd-make-it-with-adnoc-forum-to-support-local-manufacturing-and-advance-uaes-industrial-growth/"
+    "ar": "https://www.mediaoffice.abudhabi/ar/government-affairs/under-directives-of-the-uae-president-crown-prince-of-abu-dhabi-approves-third-housing-benefits-package-of-2026-worth-aed613-billion-benefiting-3867-citizens-in-abu-dhabi/",
+    "en": "https://www.mediaoffice.abudhabi/en/government-affairs/under-directives-of-the-uae-president-crown-prince-of-abu-dhabi-approves-third-housing-benefits-package-of-2026-worth-aed613-billion-benefiting-3867-citizens-in-abu-dhabi/"
    },
    "why": {
-    "ar": "عقد أو مشتريات حكومية: باب مباشر لعروض الخدمات.",
-    "en": "A government contract or procurement: a direct door for service offers."
+    "ar": "خبر رسمي من أبوظبي للاطلاع.",
+    "en": "An official Abu Dhabi update to stay informed."
    },
    "act": {
-    "ar": "افتح بوابة مشتريات أبوظبي وشوف إذا فيه مناقصة مناسبة.",
-    "en": "Open the Abu Dhabi procurement portal and look for a matching tender."
+    "ar": "للاطلاع فقط.",
+    "en": "For awareness only."
+   }
+  },
+  {
+   "id": "c763282e57ce",
+   "cat": "sport",
+   "cat_label": {
+    "ar": "رياضة",
+    "en": "Sport"
+   },
+   "topic": "general",
+   "topics": [],
+   "date": "2026-11-28T00:00:00+04:00",
+   "score": "norm",
+   "title": {
+    "ar": "نهيان بن زايد يشهد منافسات «جائزة مبادلة أبوظبي الكبرى للإبحار الشراعي – النهائي الكبير لموسم 2026»",
+    "en": "Nahyan bin Zayed witnesses Mubadala Abu Dhabi Sail Grand Prix 2026 Season Grand Final"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/sport/nahyan-bin-zayed-witnesses-mubadala-abu-dhabi-sail-grand-prix-2026-season-grand-final/",
+    "en": "https://www.mediaoffice.abudhabi/en/sport/nahyan-bin-zayed-witnesses-mubadala-abu-dhabi-sail-grand-prix-2026-season-grand-final/"
+   },
+   "why": {
+    "ar": "خبر رسمي من أبوظبي للاطلاع.",
+    "en": "An official Abu Dhabi update to stay informed."
+   },
+   "act": {
+    "ar": "للاطلاع فقط.",
+    "en": "For awareness only."
+   }
+  },
+  {
+   "id": "7eccd236c126",
+   "cat": "sport",
+   "cat_label": {
+    "ar": "رياضة",
+    "en": "Sport"
+   },
+   "topic": "general",
+   "topics": [],
+   "date": "2026-11-17T00:00:00+04:00",
+   "score": "norm",
+   "title": {
+    "ar": "دائرة تنمية المجتمع – أبوظبي تؤهِّل أكثر من 1,000 مختص ضمن برنامج «حماية الطفل في الرياضة»",
+    "en": "Department of Community Development trains 1,000+ sports professionals across Child Protection in Sports programme"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/community/department-of-community-development-trains-1000-sports-professionals-across-child-protection-in-sports-programme/",
+    "en": "https://www.mediaoffice.abudhabi/en/community/department-of-community-development-trains-1000-sports-professionals-across-child-protection-in-sports-programme/"
+   },
+   "why": {
+    "ar": "خبر رسمي من أبوظبي للاطلاع.",
+    "en": "An official Abu Dhabi update to stay informed."
+   },
+   "act": {
+    "ar": "للاطلاع فقط.",
+    "en": "For awareness only."
+   }
+  },
+  {
+   "id": "7a11e43d8479",
+   "cat": "government-affairs",
+   "cat_label": {
+    "ar": "شؤون حكومية",
+    "en": "Government"
+   },
+   "topic": "general",
+   "topics": [],
+   "date": "2026-11-16T00:00:00+04:00",
+   "score": "norm",
+   "title": {
+    "ar": "مركز المتابعة والتحكم يطلق حملة «رؤية مطمئنة» لتعزيز الامتثال لمعايير أنظمة المراقبة المرئية في أبوظبي",
+    "en": "Monitoring and Control Centre to launch Reassuring Vision campaign to strengthen visual surveillance compliance in Abu Dhabi"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/government-affairs/monitoring-and-control-centre-to-launch-reassuring-vision-campaign-to-strengthen-visual-surveillance-compliance-in-abu-dhabi/",
+    "en": "https://www.mediaoffice.abudhabi/en/government-affairs/monitoring-and-control-centre-to-launch-reassuring-vision-campaign-to-strengthen-visual-surveillance-compliance-in-abu-dhabi/"
+   },
+   "why": {
+    "ar": "خبر رسمي من أبوظبي للاطلاع.",
+    "en": "An official Abu Dhabi update to stay informed."
+   },
+   "act": {
+    "ar": "للاطلاع فقط.",
+    "en": "For awareness only."
+   }
+  },
+  {
+   "id": "4cd2a543aecf",
+   "cat": "sport",
+   "cat_label": {
+    "ar": "رياضة",
+    "en": "Sport"
+   },
+   "topic": "tourism",
+   "topics": [
+    "tourism"
+   ],
+   "date": "2026-11-16T00:00:00+04:00",
+   "score": "norm",
+   "title": {
+    "ar": "نهيان بن مبارك يشهد ختام مهرجان أبوظبي العالمي للجوجيتسو",
+    "en": "Nahyan bin Mubarak attends closing of Abu Dhabi World Jiu-Jitsu Festival"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/sport/nahyan-bin-mubarak-attends-closing-of-abu-dhabi-world-jiu-jitsu-festival/",
+    "en": "https://www.mediaoffice.abudhabi/en/sport/nahyan-bin-mubarak-attends-closing-of-abu-dhabi-world-jiu-jitsu-festival/"
+   },
+   "why": {
+    "ar": "فعاليات وسياحة: نشاط اقتصادي ومتاجر وخدمات حولها.",
+    "en": "Events and tourism: economic activity, shops and services around them."
+   },
+   "act": {
+    "ar": "شوف إذا فيه متجر أو تطبيق فعالية تقدر تعرضه.",
+    "en": "See if there is an event store or app you could offer."
+   }
+  },
+  {
+   "id": "d096f91cb973",
+   "cat": "government-affairs",
+   "cat_label": {
+    "ar": "شؤون حكومية",
+    "en": "Government"
+   },
+   "topic": "general",
+   "topics": [],
+   "date": "2026-11-15T00:00:00+04:00",
+   "score": "norm",
+   "title": {
+    "ar": "مركز «مواهب» يعزز فرص العمل المتاحة أمام الكفاءات الإماراتية الشابة في منطقة الظفرة",
+    "en": "Mawaheb Talent Hub expands access to career opportunities for young Emiratis in Al Dhafra Region"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/government-affairs/mawaheb-talent-hub-expands-access-to-career-opportunities-for-young-emiratis-in-al-dhafra-region/",
+    "en": "https://www.mediaoffice.abudhabi/en/government-affairs/mawaheb-talent-hub-expands-access-to-career-opportunities-for-young-emiratis-in-al-dhafra-region/"
+   },
+   "why": {
+    "ar": "خبر رسمي من أبوظبي للاطلاع.",
+    "en": "An official Abu Dhabi update to stay informed."
+   },
+   "act": {
+    "ar": "للاطلاع فقط.",
+    "en": "For awareness only."
+   }
+  },
+  {
+   "id": "31b1e639ecd7",
+   "cat": "sport",
+   "cat_label": {
+    "ar": "رياضة",
+    "en": "Sport"
+   },
+   "topic": "general",
+   "topics": [],
+   "date": "2026-11-13T00:00:00+04:00",
+   "score": "norm",
+   "title": {
+    "ar": "اتحاد الإمارات للمواي تاي والكيك بوكسينج يطلق كأس الإمارات للمواي تاي وأبوظبي تستضيف الجولة الافتتاحية والنهائيات",
+    "en": "UAE Muay Thai and Kickboxing Federation launches UAE Muay Thai Cup, with opening round and finals to be held in Abu Dhabi"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/sport/uae-muay-thai-and-kickboxing-federation-launches-uae-muay-thai-cup-with-opening-round-and-finals-to-be-held-in-abu-dhabi/",
+    "en": "https://www.mediaoffice.abudhabi/en/sport/uae-muay-thai-and-kickboxing-federation-launches-uae-muay-thai-cup-with-opening-round-and-finals-to-be-held-in-abu-dhabi/"
+   },
+   "why": {
+    "ar": "خبر رسمي من أبوظبي للاطلاع.",
+    "en": "An official Abu Dhabi update to stay informed."
+   },
+   "act": {
+    "ar": "للاطلاع فقط.",
+    "en": "For awareness only."
+   }
+  },
+  {
+   "id": "be5df415f872",
+   "cat": "sport",
+   "cat_label": {
+    "ar": "رياضة",
+    "en": "Sport"
+   },
+   "topic": "general",
+   "topics": [],
+   "date": "2026-11-09T00:00:00+04:00",
+   "score": "norm",
+   "title": {
+    "ar": "نهيان بن زايد يكرِّم الفائزين في الدورة الـ10 من جائزة فاطمة بنت مبارك لرياضة المرأة",
+    "en": "Nahyan bin Zayed honours winners of 10th Fatima Bint Mubarak Women Sports Award"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/sport/nahyan-bin-zayed-honours-winners-of-10th-fatima-bint-mubarak-women-sports-award/",
+    "en": "https://www.mediaoffice.abudhabi/en/sport/nahyan-bin-zayed-honours-winners-of-10th-fatima-bint-mubarak-women-sports-award/"
+   },
+   "why": {
+    "ar": "خبر رسمي من أبوظبي للاطلاع.",
+    "en": "An official Abu Dhabi update to stay informed."
+   },
+   "act": {
+    "ar": "للاطلاع فقط.",
+    "en": "For awareness only."
+   }
+  },
+  {
+   "id": "31ca43084b75",
+   "cat": "sport",
+   "cat_label": {
+    "ar": "رياضة",
+    "en": "Sport"
+   },
+   "topic": "football",
+   "topics": [
+    "football"
+   ],
+   "date": "2026-11-05T00:00:00+04:00",
+   "score": "norm",
+   "title": {
+    "ar": "تحت رعاية هزاع بن زايد.. اتحاد الإمارات للرماية يُنظِّم بطولتين دوليتين في منطقة العين",
+    "en": "Under the patronage of Hazza bin Zayed, UAE Shooting Federation to organise two international championships in Al Ain Region"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/sport/under-the-patronage-of-hazza-bin-zayed-uae-shooting-federation-to-organise-two-international-championships-in-al-ain-region/",
+    "en": "https://www.mediaoffice.abudhabi/en/sport/under-the-patronage-of-hazza-bin-zayed-uae-shooting-federation-to-organise-two-international-championships-in-al-ain-region/"
+   },
+   "why": {
+    "ar": "خبر رياضي يخص العين أو الدوري.",
+    "en": "Sport news about Al Ain or the league."
+   },
+   "act": {
+    "ar": "للاطلاع؛ تفاصيل المباريات في صفحة الكرة.",
+    "en": "For awareness; match details are on the Football page."
+   }
+  },
+  {
+   "id": "581ba2cae288",
+   "cat": "sport",
+   "cat_label": {
+    "ar": "رياضة",
+    "en": "Sport"
+   },
+   "topic": "tourism",
+   "topics": [
+    "tourism"
+   ],
+   "date": "2026-11-04T00:00:00+04:00",
+   "score": "norm",
+   "title": {
+    "ar": "النسخة الثانية من فعالية «حصّنتك يا وطن» تُعقد في أبوظبي",
+    "en": "2nd Run for the Nation to take place in Abu Dhabi"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/sport/2nd-run-for-the-nation-to-take-place-in-abu-dhabi/",
+    "en": "https://www.mediaoffice.abudhabi/en/sport/2nd-run-for-the-nation-to-take-place-in-abu-dhabi/"
+   },
+   "why": {
+    "ar": "فعاليات وسياحة: نشاط اقتصادي ومتاجر وخدمات حولها.",
+    "en": "Events and tourism: economic activity, shops and services around them."
+   },
+   "act": {
+    "ar": "شوف إذا فيه متجر أو تطبيق فعالية تقدر تعرضه.",
+    "en": "See if there is an event store or app you could offer."
+   }
+  },
+  {
+   "id": "e6f177eeb1e9",
+   "cat": "government-affairs",
+   "cat_label": {
+    "ar": "شؤون حكومية",
+    "en": "Government"
+   },
+   "topic": "football",
+   "topics": [
+    "football"
+   ],
+   "date": "2026-11-03T00:00:00+04:00",
+   "score": "norm",
+   "title": {
+    "ar": "هزاع بن زايد يرفع علم الدولة في قصر المويجعي احتفاءً بيوم العلم",
+    "en": "Hazza bin Zayed raises UAE flag at Qasr Al Muwaiji to mark Flag Day"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/government-affairs/hazza-bin-zayed-raises-uae-flag-at-qasr-al-muwaiji-to-mark-flag-day/",
+    "en": "https://www.mediaoffice.abudhabi/en/government-affairs/hazza-bin-zayed-raises-uae-flag-at-qasr-al-muwaiji-to-mark-flag-day/"
+   },
+   "why": {
+    "ar": "خبر رياضي يخص العين أو الدوري.",
+    "en": "Sport news about Al Ain or the league."
+   },
+   "act": {
+    "ar": "للاطلاع؛ تفاصيل المباريات في صفحة الكرة.",
+    "en": "For awareness; match details are on the Football page."
+   }
+  },
+  {
+   "id": "0e7e71fdb0f5",
+   "cat": "sport",
+   "cat_label": {
+    "ar": "رياضة",
+    "en": "Sport"
+   },
+   "topic": "tourism",
+   "topics": [
+    "tourism"
+   ],
+   "date": "2026-10-27T00:00:00+04:00",
+   "score": "norm",
+   "title": {
+    "ar": "نهائيات الدوري الأوروبي لكرة السلة «المربع الذهبي» تعود إلى أبوظبي في 2027 و2029 وتستقطب أبرز أندية كرة السلة الأوروبية إلى الإمارة",
+    "en": "EuroLeague Final Four to return to Abu Dhabi in 2027 and 2029, bringing leading European club basketball to the emirate"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/sport/euroleague-final-four-to-return-to-abu-dhabi-in-2027-and-2029-bringing-leading-european-club-basketball-to-the-emirate/",
+    "en": "https://www.mediaoffice.abudhabi/en/sport/euroleague-final-four-to-return-to-abu-dhabi-in-2027-and-2029-bringing-leading-european-club-basketball-to-the-emirate/"
+   },
+   "why": {
+    "ar": "فعاليات وسياحة: نشاط اقتصادي ومتاجر وخدمات حولها.",
+    "en": "Events and tourism: economic activity, shops and services around them."
+   },
+   "act": {
+    "ar": "شوف إذا فيه متجر أو تطبيق فعالية تقدر تعرضه.",
+    "en": "See if there is an event store or app you could offer."
    }
   }
  ],
  "opps": [
   {
-   "id": "o-e95430a31a56",
-   "topic": "law",
-   "service": "assess",
-   "title": {
-    "ar": "خدمة التفتيش المرئي عن بُعد التابعة لسلطة أبوظبي للتسجيل تعزز سرعة إصدار نتائج التفتيش وسهولة ممارسة الأعمال في الإمارة",
-    "en": "Abu Dhabi Registration Authority’s Remote Visual Inspection Service delivers faster results, supporting ease of doing business in the emirate"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/economy/abu-dhabi-registration-authoritys-remote-visual-inspection-service-delivers-faster-results-supporting-ease-of-doing-business-in-the-emirate/",
-    "en": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-registration-authoritys-remote-visual-inspection-service-delivers-faster-results-supporting-ease-of-doing-business-in-the-emirate/"
-   },
-   "service_label": {
-    "ar": "تقييم الجاهزية",
-    "en": "Readiness assessment"
-   },
-   "step": {
-    "ar": "جهّز قائمة تقييم جاهزية من 10 أسئلة واعرضها كجلسة مجانية أولى.",
-    "en": "Prepare a 10-question readiness checklist and offer a free first session."
-   },
-   "effort": {
-    "ar": "جهد متوسط",
-    "en": "Medium effort"
-   },
-   "ref": "https://www.uaelegislation.gov.ae/en",
-   "src": {
-    "ar": "مكتب أبوظبي الإعلامي",
-    "en": "Abu Dhabi Media Office"
-   }
-  },
-  {
-   "id": "o-2831b85ec46c",
-   "topic": "invest",
+   "id": "o-9a7e03f4f2b2",
+   "topic": "ai",
    "service": "agent",
    "title": {
-    "ar": "أسبوع أبوظبي المالي 2026 يكشف عن أكبر برنامج للفعاليات التي تقودها الجهات الشريكة بهدف تعزيز الاستثمار والتعاون الدولي",
-    "en": "Abu Dhabi Finance Week 2026 unveils largest-ever partner-led programme, expanding investment and international cooperation"
+    "ar": "هزاع بن زايد يزور مصنع \"تم\" ويطّلع على مسيرة أبوظبي نحو حكومة قائمة على الذكاء الاصطناعي",
+    "en": "Hazza bin Zayed visits TAMM Factory and reviews Abu Dhabi’s journey towards AI-native government"
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/economy/abu-dhabi-finance-week-2026-unveils-largest-ever-partner-led-programme-expanding-investment-and-international-cooperation/",
-    "en": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-finance-week-2026-unveils-largest-ever-partner-led-programme-expanding-investment-and-international-cooperation/"
+    "ar": "https://www.mediaoffice.abudhabi/ar/technology/hazza-bin-zayed-visits-tamm-factory-and-reviews-abu-dhabis-journey-towards-ai-native-government/",
+    "en": "https://www.mediaoffice.abudhabi/en/technology/hazza-bin-zayed-visits-tamm-factory-and-reviews-abu-dhabis-journey-towards-ai-native-government/"
    },
    "service_label": {
     "ar": "وكيل ذكاء اصطناعي",
@@ -499,23 +450,53 @@
     "ar": "جهد قليل",
     "en": "Low effort"
    },
-   "ref": "https://www.mediaoffice.abudhabi/ar/economy/abu-dhabi-finance-week-2026-unveils-largest-ever-partner-led-programme-expanding-investment-and-international-cooperation/",
+   "ref": "https://www.mediaoffice.abudhabi/ar/technology/hazza-bin-zayed-visits-tamm-factory-and-reviews-abu-dhabis-journey-towards-ai-native-government/",
    "src": {
     "ar": "مكتب أبوظبي الإعلامي",
     "en": "Abu Dhabi Media Office"
    }
   },
   {
-   "id": "o-01b46141bc43",
-   "topic": "sme",
-   "service": "store",
+   "id": "o-892074b59a1c",
+   "topic": "digital",
+   "service": "app",
    "title": {
-    "ar": "«نوما» حي إبداعي جديد يربط بين الإنسان والثقافة في المنطقة الثقافية في السعديات في أبوظبي",
-    "en": "NOMA creative neighbourhood to connect people and culture in Abu Dhabi’s Saadiyat Cultural District"
+    "ar": "جمارك أبوظبي تفوز بجائزة الحكومة الرقمية الخليجية عن مبادرتها «منظومة الجمارك الخفية»",
+    "en": "Abu Dhabi Customs wins GCC Digital Government Award for Invisible Customs initiative"
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/infrastructure/noma-creative-neighbourhood-to-connect-people-and-culture-in-abu-dhabis-saadiyat-cultural-district/",
-    "en": "https://www.mediaoffice.abudhabi/en/infrastructure/noma-creative-neighbourhood-to-connect-people-and-culture-in-abu-dhabis-saadiyat-cultural-district/"
+    "ar": "https://www.mediaoffice.abudhabi/ar/government-affairs/abu-dhabi-customs-wins-gcc-digital-government-award-for-invisible-customs-initiative/",
+    "en": "https://www.mediaoffice.abudhabi/en/government-affairs/abu-dhabi-customs-wins-gcc-digital-government-award-for-invisible-customs-initiative/"
+   },
+   "service_label": {
+    "ar": "تطبيق",
+    "en": "App"
+   },
+   "step": {
+    "ar": "اقترح نموذج تطبيق بسيط يحل حاجة واحدة واضحة لهذه الجهة.",
+    "en": "Propose a simple app prototype that solves one clear need for this body."
+   },
+   "effort": {
+    "ar": "جهد متوسط",
+    "en": "Medium effort"
+   },
+   "ref": "https://www.mediaoffice.abudhabi/ar/government-affairs/abu-dhabi-customs-wins-gcc-digital-government-award-for-invisible-customs-initiative/",
+   "src": {
+    "ar": "مكتب أبوظبي الإعلامي",
+    "en": "Abu Dhabi Media Office"
+   }
+  },
+  {
+   "id": "o-4cd2a543aecf",
+   "topic": "tourism",
+   "service": "store",
+   "title": {
+    "ar": "نهيان بن مبارك يشهد ختام مهرجان أبوظبي العالمي للجوجيتسو",
+    "en": "Nahyan bin Mubarak attends closing of Abu Dhabi World Jiu-Jitsu Festival"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/sport/nahyan-bin-mubarak-attends-closing-of-abu-dhabi-world-jiu-jitsu-festival/",
+    "en": "https://www.mediaoffice.abudhabi/en/sport/nahyan-bin-mubarak-attends-closing-of-abu-dhabi-world-jiu-jitsu-festival/"
    },
    "service_label": {
     "ar": "متجر إلكتروني",
@@ -529,7 +510,7 @@
     "ar": "جهد قليل",
     "en": "Low effort"
    },
-   "ref": "https://www.mediaoffice.abudhabi/ar/infrastructure/noma-creative-neighbourhood-to-connect-people-and-culture-in-abu-dhabis-saadiyat-cultural-district/",
+   "ref": "https://www.mediaoffice.abudhabi/ar/sport/nahyan-bin-mubarak-attends-closing-of-abu-dhabi-world-jiu-jitsu-festival/",
    "src": {
     "ar": "مكتب أبوظبي الإعلامي",
     "en": "Abu Dhabi Media Office"
@@ -538,24 +519,8 @@
  ],
  "sugg": [
   {
-   "id": "s-o-e95430a31a56",
-   "topic": "law",
-   "t": {
-    "ar": "جهّز عرض «تقييم الجاهزية» من فرصة اليوم",
-    "en": "Prepare an offer for: Readiness assessment (from today’s opportunity)"
-   },
-   "b": {
-    "ar": "جهّز قائمة تقييم جاهزية من 10 أسئلة واعرضها كجلسة مجانية أولى.",
-    "en": "Prepare a 10-question readiness checklist and offer a free first session."
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/economy/abu-dhabi-registration-authoritys-remote-visual-inspection-service-delivers-faster-results-supporting-ease-of-doing-business-in-the-emirate/",
-    "en": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-registration-authoritys-remote-visual-inspection-service-delivers-faster-results-supporting-ease-of-doing-business-in-the-emirate/"
-   }
-  },
-  {
-   "id": "s-o-2831b85ec46c",
-   "topic": "invest",
+   "id": "s-o-9a7e03f4f2b2",
+   "topic": "ai",
    "t": {
     "ar": "جهّز عرض «وكيل ذكاء اصطناعي» من فرصة اليوم",
     "en": "Prepare an offer for: AI agent (from today’s opportunity)"
@@ -565,13 +530,29 @@
     "en": "Write a one-page offer for a WhatsApp or web agent for this sector."
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/economy/abu-dhabi-finance-week-2026-unveils-largest-ever-partner-led-programme-expanding-investment-and-international-cooperation/",
-    "en": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-finance-week-2026-unveils-largest-ever-partner-led-programme-expanding-investment-and-international-cooperation/"
+    "ar": "https://www.mediaoffice.abudhabi/ar/technology/hazza-bin-zayed-visits-tamm-factory-and-reviews-abu-dhabis-journey-towards-ai-native-government/",
+    "en": "https://www.mediaoffice.abudhabi/en/technology/hazza-bin-zayed-visits-tamm-factory-and-reviews-abu-dhabis-journey-towards-ai-native-government/"
    }
   },
   {
-   "id": "s-o-01b46141bc43",
-   "topic": "sme",
+   "id": "s-o-892074b59a1c",
+   "topic": "digital",
+   "t": {
+    "ar": "جهّز عرض «تطبيق» من فرصة اليوم",
+    "en": "Prepare an offer for: App (from today’s opportunity)"
+   },
+   "b": {
+    "ar": "اقترح نموذج تطبيق بسيط يحل حاجة واحدة واضحة لهذه الجهة.",
+    "en": "Propose a simple app prototype that solves one clear need for this body."
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/government-affairs/abu-dhabi-customs-wins-gcc-digital-government-award-for-invisible-customs-initiative/",
+    "en": "https://www.mediaoffice.abudhabi/en/government-affairs/abu-dhabi-customs-wins-gcc-digital-government-award-for-invisible-customs-initiative/"
+   }
+  },
+  {
+   "id": "s-o-4cd2a543aecf",
+   "topic": "tourism",
    "t": {
     "ar": "جهّز عرض «متجر إلكتروني» من فرصة اليوم",
     "en": "Prepare an offer for: Online store (from today’s opportunity)"
@@ -581,8 +562,8 @@
     "en": "Offer a ready Arabic/English Shopify store within a week."
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/infrastructure/noma-creative-neighbourhood-to-connect-people-and-culture-in-abu-dhabis-saadiyat-cultural-district/",
-    "en": "https://www.mediaoffice.abudhabi/en/infrastructure/noma-creative-neighbourhood-to-connect-people-and-culture-in-abu-dhabis-saadiyat-cultural-district/"
+    "ar": "https://www.mediaoffice.abudhabi/ar/sport/nahyan-bin-mubarak-attends-closing-of-abu-dhabi-world-jiu-jitsu-festival/",
+    "en": "https://www.mediaoffice.abudhabi/en/sport/nahyan-bin-mubarak-attends-closing-of-abu-dhabi-world-jiu-jitsu-festival/"
    }
   },
   {

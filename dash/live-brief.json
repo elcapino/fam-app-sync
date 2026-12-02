@@ -1,7 +1,7 @@
 {
  "ok": true,
  "version": 1,
- "updated_at": "2026-12-02T20:15:00+04:00",
+ "updated_at": "2026-12-02T21:30:00+04:00",
  "timezone": "Asia/Dubai",
  "source": {
   "ar": "مكتب أبوظبي الإعلامي (RSS رسمي)",
@@ -13,8 +13,9 @@
   "procurement": "https://www.adgpg.gov.ae/"
  },
  "errors": [
+  "ar/economy: URLError",
   "en/economy: URLError",
-  "ar/government-affairs: URLError"
+  "en/government-affairs: URLError"
  ],
  "items": [
   {
@@ -233,6 +234,37 @@
    }
   },
   {
+   "id": "9a7e03f4f2b2",
+   "cat": "technology",
+   "cat_label": {
+    "ar": "تكنولوجيا",
+    "en": "Technology"
+   },
+   "topic": "ai",
+   "topics": [
+    "ai",
+    "digital"
+   ],
+   "date": "2026-11-06T00:00:00+04:00",
+   "score": "med",
+   "title": {
+    "ar": "هزاع بن زايد يزور مصنع \"تم\" ويطّلع على مسيرة أبوظبي نحو حكومة قائمة على الذكاء الاصطناعي",
+    "en": "Hazza bin Zayed visits TAMM Factory and reviews Abu Dhabi’s journey towards AI-native government"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/technology/hazza-bin-zayed-visits-tamm-factory-and-reviews-abu-dhabis-journey-towards-ai-native-government/",
+    "en": "https://www.mediaoffice.abudhabi/en/technology/hazza-bin-zayed-visits-tamm-factory-and-reviews-abu-dhabis-journey-towards-ai-native-government/"
+   },
+   "why": {
+    "ar": "قرار أو مبادرة ذكاء اصطناعي في أبوظبي تفتح طلباً على حلول الوكلاء والأتمتة.",
+    "en": "An Abu Dhabi AI move that opens demand for agents and automation."
+   },
+   "act": {
+    "ar": "جهّز عرض «وكيل ذكاء اصطناعي» قصير مرتبط بهذا الخبر.",
+    "en": "Prepare a short AI-agent offer tied to this news."
+   }
+  },
+  {
    "id": "84ee12bf5ab0",
    "cat": "technology",
    "cat_label": {
@@ -413,37 +445,6 @@
    "act": {
     "ar": "جهّز عرض «وكيل ذكاء اصطناعي» قصير مرتبط بهذا الخبر.",
     "en": "Prepare a short AI-agent offer tied to this news."
-   }
-  },
-  {
-   "id": "3784a4ae2a84",
-   "cat": "technology",
-   "cat_label": {
-    "ar": "تكنولوجيا",
-    "en": "Technology"
-   },
-   "topic": "digital",
-   "topics": [
-    "digital",
-    "tourism"
-   ],
-   "date": "2026-10-13T00:00:00+04:00",
-   "score": "med",
-   "title": {
-    "ar": "فعالية HR Tech تُقام في أبوظبي لأول مرة في المنطقة بالتعاون مع دائرة التمكين الحكومي – أبوظبي ومجموعة أدنيك",
-    "en": "HR Tech to make regional debut in Abu Dhabi in collaboration with Department of Government Enablement and ADNEC Group"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/technology/hr-tech-to-make-regional-debut-in-abu-dhabi-in-collaboration-with-department-of-government-enablement-and-adnec-group/",
-    "en": "https://www.mediaoffice.abudhabi/en/technology/hr-tech-to-make-regional-debut-in-abu-dhabi-in-collaboration-with-department-of-government-enablement-and-adnec-group/"
-   },
-   "why": {
-    "ar": "تحول رقمي جديد يعني جهات تحتاج تطبيقات وتقييم جاهزية.",
-    "en": "New digital transformation means bodies that need apps and readiness checks."
-   },
-   "act": {
-    "ar": "اعرض «تقييم جاهزية للذكاء الاصطناعي» على جهة مشابهة.",
-    "en": "Offer an AI readiness assessment to a similar organisation."
    }
   }
  ],

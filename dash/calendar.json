@@ -1,9 +1,9 @@
 {
-"built": "2026-12-02 18:10",
+"built": "2026-12-02 18:25",
 "tz": "Asia/Dubai",
 "window_from": "2026-11-02",
 "counts": {
-"bot_delivery": 176,
+"bot_delivery": 177,
 "comp_start": 8,
 "comp_deadline": 23,
 "comp_round": 8,
@@ -3987,6 +3987,28 @@
 "st": "registered",
 "imp": 3,
 "src": "registry/competitions.json"
+},
+{
+"id": "b167",
+"d": "2026-12-02",
+"tm": "18:21",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-01",
+"en": "HQ-01"
+},
+"t": {
+"ar": "hq01-weekly-2026-12-02",
+"en": "hq01-weekly-2026-12-02"
+},
+"act": {
+"ar": "wed · التالي: HQ-00 CEO",
+"en": "Wed · next: HQ-00 CEO"
+},
+"st": "wed",
+"imp": 1,
+"src": "BOARD.md"
 },
 {
 "id": "tatweer2-0",

@@ -1,7 +1,7 @@
 {
  "ok": true,
  "version": 1,
- "updated_at": "2026-12-02T10:30:00+04:00",
+ "updated_at": "2026-12-02T11:33:30+04:00",
  "timezone": "Asia/Dubai",
  "source": {
   "ar": "مكتب أبوظبي الإعلامي (RSS رسمي)",
@@ -12,10 +12,39 @@
   "legislation": "https://www.uaelegislation.gov.ae/en",
   "procurement": "https://www.adgpg.gov.ae/"
  },
- "errors": [
-  "ar/economy: URLError"
- ],
+ "errors": [],
  "items": [
+  {
+   "id": "e95430a31a56",
+   "cat": "economy",
+   "cat_label": {
+    "ar": "اقتصاد",
+    "en": "Economy"
+   },
+   "topic": "law",
+   "topics": [
+    "law",
+    "invest"
+   ],
+   "date": "2026-11-27T00:00:00+04:00",
+   "score": "high",
+   "title": {
+    "ar": "خدمة التفتيش المرئي عن بُعد التابعة لسلطة أبوظبي للتسجيل تعزز سرعة إصدار نتائج التفتيش وسهولة ممارسة الأعمال في الإمارة",
+    "en": "Abu Dhabi Registration Authority’s Remote Visual Inspection Service delivers faster results, supporting ease of doing business in the emirate"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/economy/abu-dhabi-registration-authoritys-remote-visual-inspection-service-delivers-faster-results-supporting-ease-of-doing-business-in-the-emirate/",
+    "en": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-registration-authoritys-remote-visual-inspection-service-delivers-faster-results-supporting-ease-of-doing-business-in-the-emirate/"
+   },
+   "why": {
+    "ar": "قرار أو تشريع جديد قد يغيّر طريقة عمل الشركات وعملائك.",
+    "en": "A new decision or law that may change how companies and your clients operate."
+   },
+   "act": {
+    "ar": "اقرأ النص الرسمي في منصة التشريعات وحدّد من يتأثر من عملائك.",
+    "en": "Read the official text on the legislation portal and note which clients it affects."
+   }
+  },
   {
    "id": "659c4ba48cbf",
    "cat": "technology",
@@ -170,6 +199,67 @@
    }
   },
   {
+   "id": "2831b85ec46c",
+   "cat": "economy",
+   "cat_label": {
+    "ar": "اقتصاد",
+    "en": "Economy"
+   },
+   "topic": "invest",
+   "topics": [
+    "invest"
+   ],
+   "date": "2026-11-20T00:00:00+04:00",
+   "score": "med",
+   "title": {
+    "ar": "أسبوع أبوظبي المالي 2026 يكشف عن أكبر برنامج للفعاليات التي تقودها الجهات الشريكة بهدف تعزيز الاستثمار والتعاون الدولي",
+    "en": "Abu Dhabi Finance Week 2026 unveils largest-ever partner-led programme, expanding investment and international cooperation"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/economy/abu-dhabi-finance-week-2026-unveils-largest-ever-partner-led-programme-expanding-investment-and-international-cooperation/",
+    "en": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-finance-week-2026-unveils-largest-ever-partner-led-programme-expanding-investment-and-international-cooperation/"
+   },
+   "why": {
+    "ar": "شراكة أو استثمار جديد قد يجلب عملاء يحتاجون حلولاً ذكية.",
+    "en": "A new partnership or investment that may bring clients who need smart solutions."
+   },
+   "act": {
+    "ar": "دوّن الجهات المذكورة كعملاء محتملين لعرض حلول ذكية.",
+    "en": "Note the named bodies as prospects for smart solutions."
+   }
+  },
+  {
+   "id": "01b46141bc43",
+   "cat": "economy",
+   "cat_label": {
+    "ar": "اقتصاد",
+    "en": "Economy"
+   },
+   "topic": "sme",
+   "topics": [
+    "sme",
+    "health"
+   ],
+   "date": "2026-11-20T00:00:00+04:00",
+   "score": "med",
+   "title": {
+    "ar": "«نوما» حي إبداعي جديد يربط بين الإنسان والثقافة في المنطقة الثقافية في السعديات في أبوظبي",
+    "en": "NOMA creative neighbourhood to connect people and culture in Abu Dhabi’s Saadiyat Cultural District"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/infrastructure/noma-creative-neighbourhood-to-connect-people-and-culture-in-abu-dhabis-saadiyat-cultural-district/",
+    "en": "https://www.mediaoffice.abudhabi/en/infrastructure/noma-creative-neighbourhood-to-connect-people-and-culture-in-abu-dhabis-saadiyat-cultural-district/"
+   },
+   "why": {
+    "ar": "خبر يمس الشركات الصغيرة والتجارة، وهم أقرب عملاء لخدماتك.",
+    "en": "News for SMEs and trade, the closest clients for your services."
+   },
+   "act": {
+    "ar": "اقترح متجر إلكتروني أو وكيل واتساب لشركة صغيرة تعرفها.",
+    "en": "Suggest an online store or WhatsApp agent to a small business you know."
+   }
+  },
+  {
    "id": "6b48aa93f8f9",
    "cat": "technology",
    "cat_label": {
@@ -197,6 +287,127 @@
    "act": {
     "ar": "دوّن الجهات المذكورة كعملاء محتملين لعرض حلول ذكية.",
     "en": "Note the named bodies as prospects for smart solutions."
+   }
+  },
+  {
+   "id": "d6186c05034f",
+   "cat": "economy",
+   "cat_label": {
+    "ar": "اقتصاد",
+    "en": "Economy"
+   },
+   "topic": "invest",
+   "topics": [
+    "invest",
+    "sme"
+   ],
+   "date": "2026-11-18T00:00:00+04:00",
+   "score": "med",
+   "title": {
+    "ar": "وفد أبوظبي يتيح للمستثمرين الأمريكيين استكشاف الفرص في قطاعات اقتصادية رئيسية في الإمارة خلال لقاءات تجارية رفيعة المستوى في نيويورك",
+    "en": "Abu Dhabi delegation connects US investors with opportunities in key sectors through high-level business engagements in New York"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/economy/abu-dhabi-delegation-connects-us-investors-with-opportunities-in-key-sectors-through-high-level-business-engagements-in-new-york/",
+    "en": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-delegation-connects-us-investors-with-opportunities-in-key-sectors-through-high-level-business-engagements-in-new-york/"
+   },
+   "why": {
+    "ar": "شراكة أو استثمار جديد قد يجلب عملاء يحتاجون حلولاً ذكية.",
+    "en": "A new partnership or investment that may bring clients who need smart solutions."
+   },
+   "act": {
+    "ar": "دوّن الجهات المذكورة كعملاء محتملين لعرض حلول ذكية.",
+    "en": "Note the named bodies as prospects for smart solutions."
+   }
+  },
+  {
+   "id": "ceb32e420cc1",
+   "cat": "economy",
+   "cat_label": {
+    "ar": "اقتصاد",
+    "en": "Economy"
+   },
+   "topic": "sme",
+   "topics": [
+    "sme"
+   ],
+   "date": "2026-11-11T00:00:00+04:00",
+   "score": "med",
+   "title": {
+    "ar": "جائزة الشيخ خليفة للامتياز تفتح باب التسجيل في دورتها الـ23",
+    "en": "Sheikh Khalifa Excellence Award opens registration for 23rd cycle"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/economy/sheikh-khalifa-excellence-award-opens-registration-for-23rd-cycle/",
+    "en": "https://www.mediaoffice.abudhabi/en/economy/sheikh-khalifa-excellence-award-opens-registration-for-23rd-cycle/"
+   },
+   "why": {
+    "ar": "خبر يمس الشركات الصغيرة والتجارة، وهم أقرب عملاء لخدماتك.",
+    "en": "News for SMEs and trade, the closest clients for your services."
+   },
+   "act": {
+    "ar": "اقترح متجر إلكتروني أو وكيل واتساب لشركة صغيرة تعرفها.",
+    "en": "Suggest an online store or WhatsApp agent to a small business you know."
+   }
+  },
+  {
+   "id": "2beef1457b88",
+   "cat": "economy",
+   "cat_label": {
+    "ar": "اقتصاد",
+    "en": "Economy"
+   },
+   "topic": "invest",
+   "topics": [
+    "invest"
+   ],
+   "date": "2026-11-09T00:00:00+04:00",
+   "score": "med",
+   "title": {
+    "ar": "دائرة التنمية الاقتصادية - أبوظبي وولاية بافاريا الألمانية تتعاونان لتعزيز الشراكة الاقتصادية في مجال صناعات المستقبل",
+    "en": "Abu Dhabi Department of Economic Development and Bavaria partner to strengthen economic partnership in future industries"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/economy/abu-dhabi-department-of-economic-development-and-bavaria-partner-to-strengthen-economic-partnership-in-future-industries/",
+    "en": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-department-of-economic-development-and-bavaria-partner-to-strengthen-economic-partnership-in-future-industries/"
+   },
+   "why": {
+    "ar": "شراكة أو استثمار جديد قد يجلب عملاء يحتاجون حلولاً ذكية.",
+    "en": "A new partnership or investment that may bring clients who need smart solutions."
+   },
+   "act": {
+    "ar": "دوّن الجهات المذكورة كعملاء محتملين لعرض حلول ذكية.",
+    "en": "Note the named bodies as prospects for smart solutions."
+   }
+  },
+  {
+   "id": "b5d08cf8eeb2",
+   "cat": "economy",
+   "cat_label": {
+    "ar": "اقتصاد",
+    "en": "Economy"
+   },
+   "topic": "digital",
+   "topics": [
+    "digital"
+   ],
+   "date": "2026-11-07T00:00:00+04:00",
+   "score": "med",
+   "title": {
+    "ar": "مركز أبوظبي العقاري يسجل نمواً سنوياً بنسبة 76.1% في قيمة التصرفات العقارية لتتجاوز 171.2 مليار درهم خلال الأشهر التسعة الأولى من 2026",
+    "en": "Abu Dhabi Real Estate Centre records 76.1% year-on-year increase in transaction value, reaching AED171.2bn+ during first 9 months of 2026"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/economy/abu-dhabi-real-estate-centre-records-761-year-on-year-increase-in-transaction-value-reaching-aed1712bn-during-first-9-months-of-2026/",
+    "en": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-real-estate-centre-records-761-year-on-year-increase-in-transaction-value-reaching-aed1712bn-during-first-9-months-of-2026/"
+   },
+   "why": {
+    "ar": "تحول رقمي جديد يعني جهات تحتاج تطبيقات وتقييم جاهزية.",
+    "en": "New digital transformation means bodies that need apps and readiness checks."
+   },
+   "act": {
+    "ar": "اعرض «تقييم جاهزية للذكاء الاصطناعي» على جهة مشابهة.",
+    "en": "Offer an AI readiness assessment to a similar organisation."
    }
   },
   {
@@ -230,223 +441,39 @@
     "ar": "جهّز ورشة توعية قصيرة عن الذكاء الاصطناعي للطلاب أو الموظفين.",
     "en": "Prepare a short AI awareness workshop for students or staff."
    }
-  },
-  {
-   "id": "9a7e03f4f2b2",
-   "cat": "government-affairs",
-   "cat_label": {
-    "ar": "شؤون حكومية",
-    "en": "Government"
-   },
-   "topic": "ai",
-   "topics": [
-    "ai",
-    "digital"
-   ],
-   "date": "2026-11-06T00:00:00+04:00",
-   "score": "med",
-   "title": {
-    "ar": "هزاع بن زايد يزور مصنع \"تم\" ويطّلع على مسيرة أبوظبي نحو حكومة قائمة على الذكاء الاصطناعي",
-    "en": "Hazza bin Zayed visits TAMM Factory and reviews Abu Dhabi’s journey towards AI-native government"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/technology/hazza-bin-zayed-visits-tamm-factory-and-reviews-abu-dhabis-journey-towards-ai-native-government/",
-    "en": "https://www.mediaoffice.abudhabi/en/technology/hazza-bin-zayed-visits-tamm-factory-and-reviews-abu-dhabis-journey-towards-ai-native-government/"
-   },
-   "why": {
-    "ar": "قرار أو مبادرة ذكاء اصطناعي في أبوظبي تفتح طلباً على حلول الوكلاء والأتمتة.",
-    "en": "An Abu Dhabi AI move that opens demand for agents and automation."
-   },
-   "act": {
-    "ar": "جهّز عرض «وكيل ذكاء اصطناعي» قصير مرتبط بهذا الخبر.",
-    "en": "Prepare a short AI-agent offer tied to this news."
-   }
-  },
-  {
-   "id": "84ee12bf5ab0",
-   "cat": "technology",
-   "cat_label": {
-    "ar": "تكنولوجيا",
-    "en": "Technology"
-   },
-   "topic": "edu",
-   "topics": [
-    "edu"
-   ],
-   "date": "2026-11-05T00:00:00+04:00",
-   "score": "med",
-   "title": {
-    "ar": "النسخة الأولى من البرنامج التدريبي الدولي لأكاديمية «أغذية» تعزِّز الكفاءات الإماراتية في مجال صناعة الأغذية",
-    "en": "Agthia Academy's 1st international programme advances Emirati talent in food manufacturing"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/technology/agthia-academys-1st-international-programme-advances-emirati-talent-in-food-manufacturing/",
-    "en": "https://www.mediaoffice.abudhabi/en/technology/agthia-academys-1st-international-programme-advances-emirati-talent-in-food-manufacturing/"
-   },
-   "why": {
-    "ar": "مبادرة تعليم أو مهارات: فرصة لورش التوعية بالذكاء الاصطناعي.",
-    "en": "An education or skills move: a chance for AI awareness workshops."
-   },
-   "act": {
-    "ar": "جهّز ورشة توعية قصيرة عن الذكاء الاصطناعي للطلاب أو الموظفين.",
-    "en": "Prepare a short AI awareness workshop for students or staff."
-   }
-  },
-  {
-   "id": "892074b59a1c",
-   "cat": "government-affairs",
-   "cat_label": {
-    "ar": "شؤون حكومية",
-    "en": "Government"
-   },
-   "topic": "digital",
-   "topics": [
-    "digital"
-   ],
-   "date": "2026-10-30T00:00:00+04:00",
-   "score": "med",
-   "title": {
-    "ar": "جمارك أبوظبي تفوز بجائزة الحكومة الرقمية الخليجية عن مبادرتها «منظومة الجمارك الخفية»",
-    "en": "Abu Dhabi Customs wins GCC Digital Government Award for Invisible Customs initiative"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/government-affairs/abu-dhabi-customs-wins-gcc-digital-government-award-for-invisible-customs-initiative/",
-    "en": "https://www.mediaoffice.abudhabi/en/government-affairs/abu-dhabi-customs-wins-gcc-digital-government-award-for-invisible-customs-initiative/"
-   },
-   "why": {
-    "ar": "تحول رقمي جديد يعني جهات تحتاج تطبيقات وتقييم جاهزية.",
-    "en": "New digital transformation means bodies that need apps and readiness checks."
-   },
-   "act": {
-    "ar": "اعرض «تقييم جاهزية للذكاء الاصطناعي» على جهة مشابهة.",
-    "en": "Offer an AI readiness assessment to a similar organisation."
-   }
-  },
-  {
-   "id": "69a16a7e9d36",
-   "cat": "technology",
-   "cat_label": {
-    "ar": "تكنولوجيا",
-    "en": "Technology"
-   },
-   "topic": "ai",
-   "topics": [
-    "ai",
-    "digital",
-    "health"
-   ],
-   "date": "2026-10-21T00:00:00+04:00",
-   "score": "med",
-   "title": {
-    "ar": "M42 تطلق منصّة الذكاء الاصطناعي Ossi لتعزيز التواصل الإنساني في الرعاية السريرية",
-    "en": "M42 launches Ossi, an AI platform transforming clinician-patient connections"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/health/m42-launches-ossi-an-ai-platform-transforming-clinician-patient-connections/",
-    "en": "https://www.mediaoffice.abudhabi/en/health/m42-launches-ossi-an-ai-platform-transforming-clinician-patient-connections/"
-   },
-   "why": {
-    "ar": "قرار أو مبادرة ذكاء اصطناعي في أبوظبي تفتح طلباً على حلول الوكلاء والأتمتة.",
-    "en": "An Abu Dhabi AI move that opens demand for agents and automation."
-   },
-   "act": {
-    "ar": "جهّز عرض «وكيل ذكاء اصطناعي» قصير مرتبط بهذا الخبر.",
-    "en": "Prepare a short AI-agent offer tied to this news."
-   }
-  },
-  {
-   "id": "b13c0a357667",
-   "cat": "technology",
-   "cat_label": {
-    "ar": "تكنولوجيا",
-    "en": "Technology"
-   },
-   "topic": "ai",
-   "topics": [
-    "ai"
-   ],
-   "date": "2026-10-21T00:00:00+04:00",
-   "score": "med",
-   "title": {
-    "ar": "حوار رفيع المستوى في أبوظبي يستعرض التعاون في مجالات الذكاء الاصطناعي والتكنولوجيا المتقدمة والطاقة بحضور رئيس وزراء سنغافورة",
-    "en": "High-level dialogue in Abu Dhabi attended by Prime Minister of Singapore explores cooperation in AI, advanced technology, and energy"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/technology/high-level-dialogue-in-abu-dhabi-attended-by-prime-minister-of-singapore-explores-cooperation-in-ai-advanced-technology-and-energy/",
-    "en": "https://www.mediaoffice.abudhabi/en/technology/high-level-dialogue-in-abu-dhabi-attended-by-prime-minister-of-singapore-explores-cooperation-in-ai-advanced-technology-and-energy/"
-   },
-   "why": {
-    "ar": "قرار أو مبادرة ذكاء اصطناعي في أبوظبي تفتح طلباً على حلول الوكلاء والأتمتة.",
-    "en": "An Abu Dhabi AI move that opens demand for agents and automation."
-   },
-   "act": {
-    "ar": "جهّز عرض «وكيل ذكاء اصطناعي» قصير مرتبط بهذا الخبر.",
-    "en": "Prepare a short AI-agent offer tied to this news."
-   }
-  },
-  {
-   "id": "2e9a600eab76",
-   "cat": "technology",
-   "cat_label": {
-    "ar": "تكنولوجيا",
-    "en": "Technology"
-   },
-   "topic": "ai",
-   "topics": [
-    "ai",
-    "invest"
-   ],
-   "date": "2026-10-20T00:00:00+04:00",
-   "score": "med",
-   "title": {
-    "ar": "ولي عهد أبوظبي والرئيس الفرنسي يشهدان حوار الأعمال الإماراتي-الفرنسي لتعزيز الشراكة الاستراتيجية في قطاعَي الطاقة والذكاء الاصطناعي",
-    "en": "Crown Prince of Abu Dhabi and French President attend UAE-France Business Dialogue to strengthen strategic partnership in energy and artificial intelligence"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/crown-prince-news/crown-prince-of-abu-dhabi-and-french-president-attend-uae-france-business-dialogue-to-strengthen-strategic-partnership-in-energy-and-artificial-intelligence/",
-    "en": "https://www.mediaoffice.abudhabi/en/crown-prince-news/crown-prince-of-abu-dhabi-and-french-president-attend-uae-france-business-dialogue-to-strengthen-strategic-partnership-in-energy-and-artificial-intelligence/"
-   },
-   "why": {
-    "ar": "قرار أو مبادرة ذكاء اصطناعي في أبوظبي تفتح طلباً على حلول الوكلاء والأتمتة.",
-    "en": "An Abu Dhabi AI move that opens demand for agents and automation."
-   },
-   "act": {
-    "ar": "جهّز عرض «وكيل ذكاء اصطناعي» قصير مرتبط بهذا الخبر.",
-    "en": "Prepare a short AI-agent offer tied to this news."
-   }
-  },
-  {
-   "id": "eee53782c395",
-   "cat": "technology",
-   "cat_label": {
-    "ar": "تكنولوجيا",
-    "en": "Technology"
-   },
-   "topic": "digital",
-   "topics": [
-    "digital"
-   ],
-   "date": "2026-10-19T00:00:00+04:00",
-   "score": "med",
-   "title": {
-    "ar": "الحكومة الذاتية لمنصة «تم» تفوز بجائزة منطقة أوروبا والشرق الأوسط وإفريقيا لجوائز «عين على الابتكار» من غارتنر لعام 2026",
-    "en": "TAMM AutoGov named EMEA winner at 2026 Gartner Eye on Innovation Awards"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/technology/tamm-autogov-named-emea-winner-at-2026-gartner-eye-on-innovation-awards/",
-    "en": "https://www.mediaoffice.abudhabi/en/technology/tamm-autogov-named-emea-winner-at-2026-gartner-eye-on-innovation-awards/"
-   },
-   "why": {
-    "ar": "تحول رقمي جديد يعني جهات تحتاج تطبيقات وتقييم جاهزية.",
-    "en": "New digital transformation means bodies that need apps and readiness checks."
-   },
-   "act": {
-    "ar": "اعرض «تقييم جاهزية للذكاء الاصطناعي» على جهة مشابهة.",
-    "en": "Offer an AI readiness assessment to a similar organisation."
-   }
   }
  ],
  "opps": [
+  {
+   "id": "o-e95430a31a56",
+   "topic": "law",
+   "service": "assess",
+   "title": {
+    "ar": "خدمة التفتيش المرئي عن بُعد التابعة لسلطة أبوظبي للتسجيل تعزز سرعة إصدار نتائج التفتيش وسهولة ممارسة الأعمال في الإمارة",
+    "en": "Abu Dhabi Registration Authority’s Remote Visual Inspection Service delivers faster results, supporting ease of doing business in the emirate"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/economy/abu-dhabi-registration-authoritys-remote-visual-inspection-service-delivers-faster-results-supporting-ease-of-doing-business-in-the-emirate/",
+    "en": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-registration-authoritys-remote-visual-inspection-service-delivers-faster-results-supporting-ease-of-doing-business-in-the-emirate/"
+   },
+   "service_label": {
+    "ar": "تقييم الجاهزية",
+    "en": "Readiness assessment"
+   },
+   "step": {
+    "ar": "جهّز قائمة تقييم جاهزية من 10 أسئلة واعرضها كجلسة مجانية أولى.",
+    "en": "Prepare a 10-question readiness checklist and offer a free first session."
+   },
+   "effort": {
+    "ar": "جهد متوسط",
+    "en": "Medium effort"
+   },
+   "ref": "https://www.uaelegislation.gov.ae/en",
+   "src": {
+    "ar": "مكتب أبوظبي الإعلامي",
+    "en": "Abu Dhabi Media Office"
+   }
+  },
   {
    "id": "o-659c4ba48cbf",
    "topic": "ai",
@@ -506,39 +533,25 @@
     "ar": "مكتب أبوظبي الإعلامي",
     "en": "Abu Dhabi Media Office"
    }
-  },
-  {
-   "id": "o-21955de62937",
-   "topic": "edu",
-   "service": "workshop",
-   "title": {
-    "ar": "تحت رعاية هزاع بن زايد.. وزارة التربية والتعليم ومجلس أبحاث التكنولوجيا المتطورة ينظِّمان الدورة الثامنة من المهرجان الوطني للعلوم والتكنولوجيا والابتكار في العين",
-    "en": "Under the patronage of Hazza bin Zayed, UAE Ministry of Education and Advanced Technology Research Council to host 8th National Science, Technology and Innovation Festival in Al Ain"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/education/under-the-patronage-of-hazza-bin-zayed-uae-ministry-of-education-and-advanced-technology-research-council-to-host-8th-national-science-technology-and-innovation-festival-in-al-ain/",
-    "en": "https://www.mediaoffice.abudhabi/en/education/under-the-patronage-of-hazza-bin-zayed-uae-ministry-of-education-and-advanced-technology-research-council-to-host-8th-national-science-technology-and-innovation-festival-in-al-ain/"
-   },
-   "service_label": {
-    "ar": "ورشة توعية",
-    "en": "Awareness workshop"
-   },
-   "step": {
-    "ar": "جهّز ورشة ساعتين عن استخدام الذكاء الاصطناعي في العمل.",
-    "en": "Prepare a two-hour workshop on using AI at work."
-   },
-   "effort": {
-    "ar": "جهد قليل",
-    "en": "Low effort"
-   },
-   "ref": "https://www.mediaoffice.abudhabi/ar/education/under-the-patronage-of-hazza-bin-zayed-uae-ministry-of-education-and-advanced-technology-research-council-to-host-8th-national-science-technology-and-innovation-festival-in-al-ain/",
-   "src": {
-    "ar": "مكتب أبوظبي الإعلامي",
-    "en": "Abu Dhabi Media Office"
-   }
   }
  ],
  "sugg": [
+  {
+   "id": "s-o-e95430a31a56",
+   "topic": "law",
+   "t": {
+    "ar": "جهّز عرض «تقييم الجاهزية» من فرصة اليوم",
+    "en": "Prepare an offer for: Readiness assessment (from today’s opportunity)"
+   },
+   "b": {
+    "ar": "جهّز قائمة تقييم جاهزية من 10 أسئلة واعرضها كجلسة مجانية أولى.",
+    "en": "Prepare a 10-question readiness checklist and offer a free first session."
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/economy/abu-dhabi-registration-authoritys-remote-visual-inspection-service-delivers-faster-results-supporting-ease-of-doing-business-in-the-emirate/",
+    "en": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-registration-authoritys-remote-visual-inspection-service-delivers-faster-results-supporting-ease-of-doing-business-in-the-emirate/"
+   }
+  },
   {
    "id": "s-o-659c4ba48cbf",
    "topic": "ai",
@@ -569,22 +582,6 @@
    "link": {
     "ar": "https://www.mediaoffice.abudhabi/ar/technology/abu-dhabi-advances-seamless-online-high-value-transactions-via-launch-of-tamm-marketplace/",
     "en": "https://www.mediaoffice.abudhabi/en/technology/abu-dhabi-advances-seamless-online-high-value-transactions-via-launch-of-tamm-marketplace/"
-   }
-  },
-  {
-   "id": "s-o-21955de62937",
-   "topic": "edu",
-   "t": {
-    "ar": "جهّز عرض «ورشة توعية» من فرصة اليوم",
-    "en": "Prepare an offer for: Awareness workshop (from today’s opportunity)"
-   },
-   "b": {
-    "ar": "جهّز ورشة ساعتين عن استخدام الذكاء الاصطناعي في العمل.",
-    "en": "Prepare a two-hour workshop on using AI at work."
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/education/under-the-patronage-of-hazza-bin-zayed-uae-ministry-of-education-and-advanced-technology-research-council-to-host-8th-national-science-technology-and-innovation-festival-in-al-ain/",
-    "en": "https://www.mediaoffice.abudhabi/en/education/under-the-patronage-of-hazza-bin-zayed-uae-ministry-of-education-and-advanced-technology-research-council-to-host-8th-national-science-technology-and-innovation-festival-in-al-ain/"
    }
   },
   {

@@ -1,13 +1,13 @@
 {
-"built": "2026-12-02 11:32",
+"built": "2026-12-02 11:47",
 "tz": "Asia/Dubai",
 "window_from": "2026-11-02",
 "counts": {
 "bot_delivery": 176,
 "comp_start": 3,
-"comp_deadline": 16,
-"comp_round": 5,
-"comp_result": 8,
+"comp_deadline": 23,
+"comp_round": 6,
+"comp_result": 12,
 "routines_plotted": 8,
 "routines_listed_only": 5
 },
@@ -4327,6 +4327,32 @@
 "src": "registry/registrations.json"
 },
 {
+"id": "akool-film-2026-0",
+"d": "2026-12-20",
+"tm": null,
+"cat": "comp",
+"type": "comp_deadline",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"c": {
+"ar": "تحدي أفلام AKOOL للذكاء الاصطناعي",
+"en": "AKOOL AI Film Challenge"
+},
+"t": {
+"ar": "آخر موعد للتسليم (اليوم منشور بلا ساعة)",
+"en": "Submission deadline (no clock on the official page)"
+},
+"act": {
+"ar": "مرشّح فقط · لا تسجيل تلقائي · يلزم حساب AKOOL وموافقة قبل أي نشر",
+"en": "Candidate only · no auto-register · AKOOL account and approval before any public post"
+},
+"st": "candidate",
+"imp": 3,
+"src": "registry/registrations.json"
+},
+{
 "id": "tatweer2-5",
 "d": "2026-12-21",
 "tm": null,
@@ -4509,6 +4535,58 @@
 "src": "registry/competitions.json"
 },
 {
+"id": "pele-kaggle-0",
+"d": "2027-01-06",
+"tm": "03:59",
+"cat": "comp",
+"type": "comp_deadline",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"c": {
+"ar": "اختبار الهندسة الأخير · جوجل على كاجل",
+"en": "Google Physical-Engineering's Last Exam (Kaggle)"
+},
+"t": {
+"ar": "آخر موعد للتسليم",
+"en": "Submission deadline"
+},
+"act": {
+"ar": "مرشّح فقط · لا تسجيل تلقائي · 5 يناير 23:59 بالتوقيت العالمي",
+"en": "Candidate only · no auto-register · 5 Jan 23:59 UTC"
+},
+"st": "candidate",
+"imp": 3,
+"src": "registry/registrations.json"
+},
+{
+"id": "name-that-llm-0",
+"d": "2027-01-07",
+"tm": "03:59",
+"cat": "comp",
+"type": "comp_round",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"c": {
+"ar": "مسابقة كاجل: عرّف النموذج",
+"en": "Name That LLM (Kaggle)"
+},
+"t": {
+"ar": "آخر موعد لقبول القواعد",
+"en": "Deadline to accept the rules"
+},
+"act": {
+"ar": "مرشّح فقط · 6 يناير 23:59 بالتوقيت العالمي",
+"en": "Candidate only · 6 Jan 23:59 UTC"
+},
+"st": "candidate",
+"imp": 2,
+"src": "registry/registrations.json"
+},
+{
 "id": "chroma2-0",
 "d": "2027-01-08",
 "tm": "11:45",
@@ -4535,6 +4613,214 @@
 "src": "registry/competitions.json"
 },
 {
+"id": "open-agentic-web-0",
+"d": "2027-01-11",
+"tm": "20:00",
+"cat": "comp",
+"type": "comp_deadline",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"c": {
+"ar": "تحدي الويب الوكيلي المفتوح",
+"en": "Open Agentic Web Challenge"
+},
+"t": {
+"ar": "آخر موعد للتسليم",
+"en": "Submission deadline"
+},
+"act": {
+"ar": "مرشّح فقط · لا تسجيل تلقائي · 11 يناير 16:00 بالتوقيت العالمي",
+"en": "Candidate only · no auto-register · 11 Jan 16:00 UTC"
+},
+"st": "candidate",
+"imp": 3,
+"src": "registry/registrations.json"
+},
+{
+"id": "cloud9-jetbrains-0",
+"d": "2027-01-12",
+"tm": "23:00",
+"cat": "comp",
+"type": "comp_deadline",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"c": {
+"ar": "هاكاثون كلاود9 وجيت برينز 2026",
+"en": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026"
+},
+"t": {
+"ar": "آخر موعد للتسجيل والتسليم",
+"en": "Registration and submission deadline"
+},
+"act": {
+"ar": "مرشّح فقط · لا تسجيل تلقائي · 12 يناير 11:00 بتوقيت المحيط الهادئ",
+"en": "Candidate only · no auto-register · 12 Jan 11:00 PT"
+},
+"st": "candidate",
+"imp": 3,
+"src": "registry/registrations.json"
+},
+{
+"id": "name-that-llm-1",
+"d": "2027-01-14",
+"tm": "03:59",
+"cat": "comp",
+"type": "comp_deadline",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"c": {
+"ar": "مسابقة كاجل: عرّف النموذج",
+"en": "Name That LLM (Kaggle)"
+},
+"t": {
+"ar": "آخر موعد للتسليم النهائي",
+"en": "Final submission deadline"
+},
+"act": {
+"ar": "مرشّح فقط · لا تسجيل تلقائي · 13 يناير 23:59 بالتوقيت العالمي",
+"en": "Candidate only · no auto-register · 13 Jan 23:59 UTC"
+},
+"st": "candidate",
+"imp": 3,
+"src": "registry/registrations.json"
+},
+{
+"id": "akool-film-2026-1",
+"d": "2027-01-15",
+"tm": null,
+"cat": "comp",
+"type": "comp_result",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"c": {
+"ar": "تحدي أفلام AKOOL للذكاء الاصطناعي",
+"en": "AKOOL AI Film Challenge"
+},
+"t": {
+"ar": "إعلان الفائزين",
+"en": "Winners announced"
+},
+"act": {
+"ar": "متابعة النتيجة",
+"en": "Check the result"
+},
+"st": "candidate",
+"imp": 2,
+"src": "registry/registrations.json"
+},
+{
+"id": "open-agentic-web-1",
+"d": "2027-01-19",
+"tm": null,
+"cat": "comp",
+"type": "comp_result",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"c": {
+"ar": "تحدي الويب الوكيلي المفتوح",
+"en": "Open Agentic Web Challenge"
+},
+"t": {
+"ar": "إعلان الفائزين (تقريبي)",
+"en": "Winners announced (approx.)"
+},
+"act": {
+"ar": "متابعة النتيجة",
+"en": "Check the result"
+},
+"st": "candidate",
+"imp": 2,
+"src": "registry/registrations.json"
+},
+{
+"id": "twilio-voice-ai-0",
+"d": "2027-01-26",
+"tm": "05:00",
+"cat": "comp",
+"type": "comp_deadline",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"c": {
+"ar": "هاكاثون تويليو للوكلاء الصوتيين",
+"en": "Twilio Voice AI Hackathon"
+},
+"t": {
+"ar": "آخر موعد للتسجيل والتسليم",
+"en": "Registration and submission deadline"
+},
+"act": {
+"ar": "مرشّح فقط · لا تسجيل تلقائي · 26 يناير 05:00 بتوقيت الإمارات (25 يناير 17:00 بتوقيت المحيط الهادئ)",
+"en": "Candidate only · no auto-register · 26 Jan 05:00 Dubai (25 Jan 17:00 PT)"
+},
+"st": "candidate",
+"imp": 3,
+"src": "registry/registrations.json"
+},
+{
+"id": "santa-2026-0",
+"d": "2027-01-29",
+"tm": "03:59",
+"cat": "comp",
+"type": "comp_deadline",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"c": {
+"ar": "سانتا 2026 · آلة حساب الجنية",
+"en": "Santa 2026 — The Elf Calculator (Kaggle)"
+},
+"t": {
+"ar": "آخر موعد للتسليم",
+"en": "Submission deadline"
+},
+"act": {
+"ar": "مرشّح فقط · لا تسجيل تلقائي · 28 يناير 23:59 بالتوقيت العالمي · أكد الصفحة الرسمية قبل الدخول",
+"en": "Candidate only · no auto-register · 28 Jan 23:59 UTC · confirm the official page before entering"
+},
+"st": "candidate",
+"imp": 3,
+"src": "registry/registrations.json"
+},
+{
+"id": "cloud9-jetbrains-1",
+"d": "2027-02-08",
+"tm": null,
+"cat": "comp",
+"type": "comp_result",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"c": {
+"ar": "هاكاثون كلاود9 وجيت برينز 2026",
+"en": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026"
+},
+"t": {
+"ar": "إعلان الفائزين (تقريبي)",
+"en": "Winners announced (approx.)"
+},
+"act": {
+"ar": "متابعة النتيجة",
+"en": "Check the result"
+},
+"st": "candidate",
+"imp": 2,
+"src": "registry/registrations.json"
+},
+{
 "id": "chroma2-1",
 "d": "2027-02-11",
 "tm": null,
@@ -4559,6 +4845,32 @@
 "st": "registered",
 "imp": 2,
 "src": "registry/competitions.json"
+},
+{
+"id": "twilio-voice-ai-1",
+"d": "2027-02-20",
+"tm": "02:00",
+"cat": "comp",
+"type": "comp_result",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"c": {
+"ar": "هاكاثون تويليو للوكلاء الصوتيين",
+"en": "Twilio Voice AI Hackathon"
+},
+"t": {
+"ar": "إعلان الفائزين (تقريبي)",
+"en": "Winners announced (approx.)"
+},
+"act": {
+"ar": "19 فبراير 14:00 بتوقيت المحيط الهادئ",
+"en": "19 Feb 14:00 PT"
+},
+"st": "candidate",
+"imp": 2,
+"src": "registry/registrations.json"
 },
 {
 "id": "shopify-basic-promo-0",

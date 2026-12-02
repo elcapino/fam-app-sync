@@ -1,5056 +1,5166 @@
 {
-  "built": "2026-12-02 10:53",
-  "tz": "Asia/Dubai",
-  "window_from": "2026-11-02",
-  "counts": {
-    "bot_delivery": 171,
-    "comp_start": 4,
-    "comp_deadline": 9,
-    "comp_round": 5,
-    "comp_result": 6,
-    "bot_due": 1,
-    "routines_plotted": 8,
-    "routines_listed_only": 5
-  },
-  "events": [
-    {
-      "id": "w0-0",
-      "d": "2026-11-16",
-      "tm": null,
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "الفريق",
-        "en": "Team"
-      },
-      "t": {
-        "ar": "HMK 1.16i عدّى الفحص",
-        "en": "HMK 1.16i passed the scan"
-      },
-      "act": {
-        "ar": "إنجاز",
-        "en": "Win"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "hmk-view.json wins"
-    },
-    {
-      "id": "w0-1",
-      "d": "2026-11-16",
-      "tm": null,
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "الفريق",
-        "en": "Team"
-      },
-      "t": {
-        "ar": "HMK 1.16j عدّى الفحص",
-        "en": "HMK 1.16j passed the scan"
-      },
-      "act": {
-        "ar": "إنجاز",
-        "en": "Win"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "hmk-view.json wins"
-    },
-    {
-      "id": "w1-0",
-      "d": "2026-11-17",
-      "tm": null,
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "الفريق",
-        "en": "Team"
-      },
-      "t": {
-        "ar": "HMK 1.16n عدّى الفحص",
-        "en": "HMK 1.16n passed the scan"
-      },
-      "act": {
-        "ar": "إنجاز",
-        "en": "Win"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "hmk-view.json wins"
-    },
-    {
-      "id": "w1-1",
-      "d": "2026-11-17",
-      "tm": null,
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "الفريق",
-        "en": "Team"
-      },
-      "t": {
-        "ar": "11 مهارة موثّقة مثبّتة أو محدّثة",
-        "en": "11 verified skills installed or updated"
-      },
-      "act": {
-        "ar": "إنجاز",
-        "en": "Win"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "hmk-view.json wins"
-    },
-    {
-      "id": "w2-0",
-      "d": "2026-11-18",
-      "tm": null,
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "الفريق",
-        "en": "Team"
-      },
-      "t": {
-        "ar": "4 مهارات خاصة للفريق",
-        "en": "4 custom team skills built"
-      },
-      "act": {
-        "ar": "إنجاز",
-        "en": "Win"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "hmk-view.json wins"
-    },
-    {
-      "id": "w2-1",
-      "d": "2026-11-18",
-      "tm": null,
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "الفريق",
-        "en": "Team"
-      },
-      "t": {
-        "ar": "تقرير المشاريع يقرأ البطاقات مباشرة",
-        "en": "Projects report reads the cards live"
-      },
-      "act": {
-        "ar": "إنجاز",
-        "en": "Win"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "hmk-view.json wins"
-    },
-    {
-      "id": "w3-0",
-      "d": "2026-11-19",
-      "tm": null,
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "الفريق",
-        "en": "Team"
-      },
-      "t": {
-        "ar": "تجهيز أدوات ذكاء اصطناعي مجانية على الجهاز الرئيسي",
-        "en": "Free AI tools prepared on the main PC"
-      },
-      "act": {
-        "ar": "إنجاز",
-        "en": "Win"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "hmk-view.json wins"
-    },
-    {
-      "id": "w3-1",
-      "d": "2026-11-19",
-      "tm": null,
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "الفريق",
-        "en": "Team"
-      },
-      "t": {
-        "ar": "صفحة مقارنة إعداد العمل قبل وبعد الجهاز الجديد",
-        "en": "Work-setup before-and-after page for the new PC"
-      },
-      "act": {
-        "ar": "إنجاز",
-        "en": "Win"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "hmk-view.json wins"
-    },
-    {
-      "id": "b6",
-      "d": "2026-11-20",
-      "tm": "20:15",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "التشغيل والأتمتة Shopify",
-        "en": "التشغيل والأتمتة Shopify"
-      },
-      "t": {
-        "ar": "shopify-ops-free-prep",
-        "en": "shopify-ops-free-prep"
-      },
-      "act": {
-        "ar": "تم التسليم · التالي: متجر Shopify",
-        "en": "Delivered · next: متجر Shopify"
-      },
-      "st": "delivered",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b7",
-      "d": "2026-11-20",
-      "tm": "20:15",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "النمو والتسويق Shopify",
-        "en": "النمو والتسويق Shopify"
-      },
-      "t": {
-        "ar": "shopify-growth-free-seo",
-        "en": "shopify-growth-free-seo"
-      },
-      "act": {
-        "ar": "تم التسليم · التالي: متجر Shopify",
-        "en": "Delivered · next: متجر Shopify"
-      },
-      "st": "delivered",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b8",
-      "d": "2026-11-20",
-      "tm": "20:15",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "المالية والتحصيل Shopify",
-        "en": "المالية والتحصيل Shopify"
-      },
-      "t": {
-        "ar": "shopify-finance-free-prep",
-        "en": "shopify-finance-free-prep"
-      },
-      "act": {
-        "ar": "تم التسليم · التالي: متجر Shopify",
-        "en": "Delivered · next: متجر Shopify"
-      },
-      "st": "delivered",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b9",
-      "d": "2026-11-20",
-      "tm": "20:15",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "Grok Bot",
-        "en": "Grok Bot"
-      },
-      "t": {
-        "ar": "tools-tuneup-2026-11-20",
-        "en": "tools-tuneup-2026-11-20"
-      },
-      "act": {
-        "ar": "منجز",
-        "en": "Done"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b10",
-      "d": "2026-11-20",
-      "tm": "20:30",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "Grok Bot",
-        "en": "Grok Bot"
-      },
-      "t": {
-        "ar": "box-runner-restart",
-        "en": "box-runner-restart"
-      },
-      "act": {
-        "ar": "منجز",
-        "en": "Done"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b11",
-      "d": "2026-11-20",
-      "tm": "20:30",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "Grok Bot",
-        "en": "Grok Bot"
-      },
-      "t": {
-        "ar": "newpc-docker-power",
-        "en": "newpc-docker-power"
-      },
-      "act": {
-        "ar": "جزئي",
-        "en": "Partial"
-      },
-      "st": "partial",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b12",
-      "d": "2026-11-20",
-      "tm": "20:30",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "Grok Bot",
-        "en": "Grok Bot"
-      },
-      "t": {
-        "ar": "box-pc-ollama",
-        "en": "box-pc-ollama"
-      },
-      "act": {
-        "ar": "جزئي",
-        "en": "Partial"
-      },
-      "st": "partial",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b13",
-      "d": "2026-11-20",
-      "tm": "20:45",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "Grok Bot",
-        "en": "Grok Bot"
-      },
-      "t": {
-        "ar": "excel-ideas-2026-11-20",
-        "en": "excel-ideas-2026-11-20"
-      },
-      "act": {
-        "ar": "منجز",
-        "en": "Done"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b23",
-      "d": "2026-11-20",
-      "tm": "21:35",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "مراجع التصميم",
-        "en": "مراجع التصميم"
-      },
-      "t": {
-        "ar": "bh-sd01-design-review",
-        "en": "bh-sd01-design-review"
-      },
-      "act": {
-        "ar": "تم التسليم",
-        "en": "Delivered"
-      },
-      "st": "delivered",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b24",
-      "d": "2026-11-20",
-      "tm": "21:35",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "الهندسة",
-        "en": "الهندسة"
-      },
-      "t": {
-        "ar": "bh-site-roof-eng",
-        "en": "bh-site-roof-eng"
-      },
-      "act": {
-        "ar": "تم التسليم",
-        "en": "Delivered"
-      },
-      "st": "delivered",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b27",
-      "d": "2026-11-20",
-      "tm": "21:35",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "التصميم الداخلي",
-        "en": "التصميم الداخلي"
-      },
-      "t": {
-        "ar": "bh-sd01-extend-rooms",
-        "en": "bh-sd01-extend-rooms"
-      },
-      "act": {
-        "ar": "تم التسليم",
-        "en": "Delivered"
-      },
-      "st": "delivered",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b5",
-      "d": "2026-11-20",
-      "tm": "21:51",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "Grok Bot",
-        "en": "Grok Bot"
-      },
-      "t": {
-        "ar": "accessibility-audit-co",
-        "en": "accessibility-audit-co"
-      },
-      "act": {
-        "ar": "منجز · التالي: CEO",
-        "en": "Done · next: CEO"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b28",
-      "d": "2026-11-20",
-      "tm": "21:51",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "البحث والأخبار",
-        "en": "البحث والأخبار"
-      },
-      "t": {
-        "ar": "research-backlog-2026-11-20",
-        "en": "research-backlog-2026-11-20"
-      },
-      "act": {
-        "ar": "منجز · التالي: CEO",
-        "en": "Done · next: CEO"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b30",
-      "d": "2026-11-20",
-      "tm": "22:05",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "Grok Bot",
-        "en": "Grok Bot"
-      },
-      "t": {
-        "ar": "usage-push-2026-11-20",
-        "en": "usage-push-2026-11-20"
-      },
-      "act": {
-        "ar": "منجز",
-        "en": "Done"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b31",
-      "d": "2026-11-20",
-      "tm": "22:05",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "Grok Bot",
-        "en": "Grok Bot"
-      },
-      "t": {
-        "ar": "usage-push-hmk-play",
-        "en": "usage-push-hmk-play"
-      },
-      "act": {
-        "ar": "جزئي",
-        "en": "Partial"
-      },
-      "st": "partial",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b32",
-      "d": "2026-11-20",
-      "tm": "22:05",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "Grok Bot",
-        "en": "Grok Bot"
-      },
-      "t": {
-        "ar": "usage-push-capacitor-apks",
-        "en": "usage-push-capacitor-apks"
-      },
-      "act": {
-        "ar": "منجز",
-        "en": "Done"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b15",
-      "d": "2026-11-20",
-      "tm": "23:49",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "Grok Bot",
-        "en": "Grok Bot"
-      },
-      "t": {
-        "ar": "scout-ollama-newpc",
-        "en": "scout-ollama-newpc"
-      },
-      "act": {
-        "ar": "منجز",
-        "en": "Done"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b16",
-      "d": "2026-11-20",
-      "tm": "23:49",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "Grok Bot",
-        "en": "Grok Bot"
-      },
-      "t": {
-        "ar": "scout-hermes-agent-browser",
-        "en": "scout-hermes-agent-browser"
-      },
-      "act": {
-        "ar": "منجز · التالي: CEO",
-        "en": "Done · next: CEO"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b17",
-      "d": "2026-11-20",
-      "tm": "23:49",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "Grok Bot",
-        "en": "Grok Bot"
-      },
-      "t": {
-        "ar": "find-skills-adapted",
-        "en": "find-skills-adapted"
-      },
-      "act": {
-        "ar": "منجز · التالي: CEO",
-        "en": "Done · next: CEO"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b18",
-      "d": "2026-11-20",
-      "tm": "23:49",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "Grok Bot",
-        "en": "Grok Bot"
-      },
-      "t": {
-        "ar": "shopify-scout-noon-prices",
-        "en": "shopify-scout-noon-prices"
-      },
-      "act": {
-        "ar": "تم التسليم · التالي: متجر Shopify",
-        "en": "Delivered · next: متجر Shopify"
-      },
-      "st": "delivered",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "w4-0",
-      "d": "2026-11-20",
-      "tm": null,
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "الفريق",
-        "en": "Team"
-      },
-      "t": {
-        "ar": "HMK 1.16q تحديث مباشر وعدّى الفحص",
-        "en": "HMK 1.16q live refresh passed the scan"
-      },
-      "act": {
-        "ar": "إنجاز",
-        "en": "Win"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "hmk-view.json wins"
-    },
-    {
-      "id": "w4-1",
-      "d": "2026-11-20",
-      "tm": null,
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "الفريق",
-        "en": "Team"
-      },
-      "t": {
-        "ar": "HMK 1.16r زر أضف المهارة وعدّى الفحص",
-        "en": "HMK 1.16r Add-skill passed the scan"
-      },
-      "act": {
-        "ar": "إنجاز",
-        "en": "Win"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "hmk-view.json wins"
-    },
-    {
-      "id": "w4-2",
-      "d": "2026-11-20",
-      "tm": null,
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "الفريق",
-        "en": "Team"
-      },
-      "t": {
-        "ar": "20 مهارة من ECC ومهارة ذوق التصميم في المكتبة",
-        "en": "20 ECC skills and taste-skill added to the library"
-      },
-      "act": {
-        "ar": "إنجاز",
-        "en": "Win"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "hmk-view.json wins"
-    },
-    {
-      "id": "w4-3",
-      "d": "2026-11-20",
-      "tm": null,
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "الفريق",
-        "en": "Team"
-      },
-      "t": {
-        "ar": "هيرمس مربوط ومعزول في دوكر مع طرفية",
-        "en": "Hermes connected, isolated in Docker, with a terminal"
-      },
-      "act": {
-        "ar": "إنجاز",
-        "en": "Win"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "hmk-view.json wins"
-    },
-    {
-      "id": "b33",
-      "d": "2026-11-21",
-      "tm": "00:55",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "Grok Bot",
-        "en": "Grok Bot"
-      },
-      "t": {
-        "ar": "scout2-gateway-refresh",
-        "en": "scout2-gateway-refresh"
-      },
-      "act": {
-        "ar": "منجز · التالي: CEO",
-        "en": "Done · next: CEO"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b34",
-      "d": "2026-11-21",
-      "tm": "00:55",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "Grok Bot",
-        "en": "Grok Bot"
-      },
-      "t": {
-        "ar": "scout2-skills-staged",
-        "en": "scout2-skills-staged"
-      },
-      "act": {
-        "ar": "منجز · التالي: CEO (UpdateSkill)",
-        "en": "Done · next: CEO (UpdateSkill)"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b37",
-      "d": "2026-11-21",
-      "tm": "00:55",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "Grok Bot (scout)",
-        "en": "Grok Bot (scout)"
-      },
-      "t": {
-        "ar": "kids-ai-literacy-pack",
-        "en": "kids-ai-literacy-pack"
-      },
-      "act": {
-        "ar": "مفتوح · التالي: Apps Replica / المحتوى",
-        "en": "Open · next: Apps Replica / المحتوى"
-      },
-      "st": "open",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b38",
-      "d": "2026-11-21",
-      "tm": "04:10",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "Grok Bot",
-        "en": "Grok Bot"
-      },
-      "t": {
-        "ar": "scout2-newpc-lfm3-audio",
-        "en": "scout2-newpc-lfm3-audio"
-      },
-      "act": {
-        "ar": "متوقف · التالي: CEO / next scout",
-        "en": "Blocked · next: CEO / next scout"
-      },
-      "st": "blocked",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b39",
-      "d": "2026-11-21",
-      "tm": "04:10",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "Grok Bot",
-        "en": "Grok Bot"
-      },
-      "t": {
-        "ar": "scout3-skills-staged",
-        "en": "scout3-skills-staged"
-      },
-      "act": {
-        "ar": "منجز · التالي: CEO (UpdateSkill)",
-        "en": "Done · next: CEO (UpdateSkill)"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b40",
-      "d": "2026-11-21",
-      "tm": "04:10",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "Grok Bot",
-        "en": "Grok Bot"
-      },
-      "t": {
-        "ar": "scout3-box-yt-tools",
-        "en": "scout3-box-yt-tools"
-      },
-      "act": {
-        "ar": "منجز · التالي: any bot",
-        "en": "Done · next: any bot"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b41",
-      "d": "2026-11-21",
-      "tm": "04:10",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "Grok Bot (scout 3)",
-        "en": "Grok Bot (scout 3)"
-      },
-      "t": {
-        "ar": "hazawi-own-voice-narration",
-        "en": "hazawi-own-voice-narration"
-      },
-      "act": {
-        "ar": "مفتوح · التالي: المحتوى والفيديو HQ-60",
-        "en": "Open · next: المحتوى والفيديو HQ-60"
-      },
-      "st": "open",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b43",
-      "d": "2026-11-21",
-      "tm": "04:10",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "Grok Bot (scout 3)",
-        "en": "Grok Bot (scout 3)"
-      },
-      "t": {
-        "ar": "hmk-family-chores-streaks",
-        "en": "hmk-family-chores-streaks"
-      },
-      "act": {
-        "ar": "مفتوح · التالي: الأسواق - HMK HQ-50 / HQ-70",
-        "en": "Open · next: الأسواق - HMK HQ-50 / HQ-70"
-      },
-      "st": "open",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b44",
-      "d": "2026-11-21",
-      "tm": "05:35",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-94 الخدمات الحكومية",
-        "en": "HQ-94 الخدمات الحكومية"
-      },
-      "t": {
-        "ar": "gov-services-intake",
-        "en": "gov-services-intake"
-      },
-      "act": {
-        "ar": "مفتوح",
-        "en": "Open"
-      },
-      "st": "open",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b45",
-      "d": "2026-11-21",
-      "tm": "05:36",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-97 خدمة العملاء",
-        "en": "HQ-97 خدمة العملاء"
-      },
-      "t": {
-        "ar": "customer-service-setup",
-        "en": "customer-service-setup"
-      },
-      "act": {
-        "ar": "منجز",
-        "en": "Done"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b46",
-      "d": "2026-11-21",
-      "tm": "05:36",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-91 CFO",
-        "en": "HQ-91 CFO"
-      },
-      "t": {
-        "ar": "cfo-baseline",
-        "en": "cfo-baseline"
-      },
-      "act": {
-        "ar": "منجز",
-        "en": "Done"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b48",
-      "d": "2026-11-21",
-      "tm": "05:36",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-90 القانوني",
-        "en": "HQ-90 القانوني"
-      },
-      "t": {
-        "ar": "legal-risk-sweep",
-        "en": "legal-risk-sweep"
-      },
-      "act": {
-        "ar": "تم التسليم · التالي: CEO",
-        "en": "Delivered · next: CEO"
-      },
-      "st": "delivered",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b49",
-      "d": "2026-11-21",
-      "tm": "05:40",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-92",
-        "en": "HQ-92"
-      },
-      "t": {
-        "ar": "security-baseline-2026-11-21",
-        "en": "security-baseline-2026-11-21"
-      },
-      "act": {
-        "ar": "منجز · التالي: CEO",
-        "en": "Done · next: CEO"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b52",
-      "d": "2026-11-21",
-      "tm": "05:40",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-90 القانوني والامتثال",
-        "en": "HQ-90 القانوني والامتثال"
-      },
-      "t": {
-        "ar": "legal-hmk-play",
-        "en": "legal-hmk-play"
-      },
-      "act": {
-        "ar": "تم التسليم · التالي: CEO / مدير الإصدارات",
-        "en": "Delivered · next: CEO / مدير الإصدارات"
-      },
-      "st": "delivered",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b54",
-      "d": "2026-11-21",
-      "tm": "05:40",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-95 تطوير الأعمال والشراكات",
-        "en": "HQ-95 تطوير الأعمال والشراكات"
-      },
-      "t": {
-        "ar": "bizdev-uae-programs",
-        "en": "bizdev-uae-programs"
-      },
-      "act": {
-        "ar": "منجز",
-        "en": "Done"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b50",
-      "d": "2026-11-21",
-      "tm": "05:41",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-96 محلل البيانات",
-        "en": "HQ-96 محلل البيانات"
-      },
-      "t": {
-        "ar": "data-dashboard",
-        "en": "data-dashboard"
-      },
-      "act": {
-        "ar": "منجز · التالي: CEO",
-        "en": "Done · next: CEO"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b58",
-      "d": "2026-11-21",
-      "tm": "06:06",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-90",
-        "en": "HQ-90"
-      },
-      "t": {
-        "ar": "bh-contract-clauses-legal-review",
-        "en": "bh-contract-clauses-legal-review"
-      },
-      "act": {
-        "ar": "تم التسليم",
-        "en": "Delivered"
-      },
-      "st": "delivered",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b56",
-      "d": "2026-11-21",
-      "tm": "06:10",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "العقود والتكاليف",
-        "en": "العقود والتكاليف"
-      },
-      "t": {
-        "ar": "bh-contract-clauses-occupancy",
-        "en": "bh-contract-clauses-occupancy"
-      },
-      "act": {
-        "ar": "تم التسليم · التالي: HQ-00 CEO",
-        "en": "Delivered · next: HQ-00 CEO"
-      },
-      "st": "delivered",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b35",
-      "d": "2026-11-21",
-      "tm": "06:12",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-50 · HMK · الأسواق",
-        "en": "HQ-50 · HMK · الأسواق"
-      },
-      "t": {
-        "ar": "hmk-play-org-account-trigger",
-        "en": "hmk-play-org-account-trigger"
-      },
-      "act": {
-        "ar": "draft · التالي: HQ-70",
-        "en": "Draft · next: HQ-70"
-      },
-      "st": "draft",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b36",
-      "d": "2026-11-21",
-      "tm": "06:12",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-50 · HMK · الأسواق",
-        "en": "HQ-50 · HMK · الأسواق"
-      },
-      "t": {
-        "ar": "hmk-play-store-drafts",
-        "en": "hmk-play-store-drafts"
-      },
-      "act": {
-        "ar": "drafts · التالي: HQ-70",
-        "en": "Drafts · next: HQ-70"
-      },
-      "st": "drafts",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b63",
-      "d": "2026-11-21",
-      "tm": "06:12",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-05",
-        "en": "HQ-05"
-      },
-      "t": {
-        "ar": "hq05-scout-vetting-2026-11-21",
-        "en": "hq05-scout-vetting-2026-11-21"
-      },
-      "act": {
-        "ar": "fixes · التالي: HQ-01",
-        "en": "Fixes · next: HQ-01"
-      },
-      "st": "fixes",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b25",
-      "d": "2026-11-21",
-      "tm": "06:20",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "العقود والتكاليف",
-        "en": "العقود والتكاليف"
-      },
-      "t": {
-        "ar": "bh-sd01-cost",
-        "en": "bh-sd01-cost"
-      },
-      "act": {
-        "ar": "تم التسليم",
-        "en": "Delivered"
-      },
-      "st": "delivered",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b70",
-      "d": "2026-11-21",
-      "tm": "07:18",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "Grok Bot",
-        "en": "Grok Bot"
-      },
-      "t": {
-        "ar": "backlog-s24-vs-s7",
-        "en": "backlog-s24-vs-s7"
-      },
-      "act": {
-        "ar": "منجز",
-        "en": "Done"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b68",
-      "d": "2026-11-21",
-      "tm": "07:20",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-40 التطبيق الإسلامي",
-        "en": "HQ-40 التطبيق الإسلامي"
-      },
-      "t": {
-        "ar": "islamic-app-v0.8-plan-DRAFT",
-        "en": "islamic-app-v0.8-plan-DRAFT"
-      },
-      "act": {
-        "ar": "draft",
-        "en": "Draft"
-      },
-      "st": "draft",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b65",
-      "d": "2026-11-21",
-      "tm": "11:00",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-60 · الإعلام والنمو",
-        "en": "HQ-60 · الإعلام والنمو"
-      },
-      "t": {
-        "ar": "eid-al-etihad-55-content",
-        "en": "eid-al-etihad-55-content"
-      },
-      "act": {
-        "ar": "videos · التالي: HQ-00 CEO",
-        "en": "Videos · next: HQ-00 CEO"
-      },
-      "st": "videos",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b66",
-      "d": "2026-11-21",
-      "tm": "12:35",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "التطبيق الإسلامي",
-        "en": "التطبيق الإسلامي"
-      },
-      "t": {
-        "ar": "quran-word-timings",
-        "en": "quran-word-timings"
-      },
-      "act": {
-        "ar": "منجز · التالي: HQ-40",
-        "en": "Done · next: HQ-40"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b67",
-      "d": "2026-11-21",
-      "tm": "12:35",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "متجر Shopify",
-        "en": "متجر Shopify"
-      },
-      "t": {
-        "ar": "shopify-uae-payment-stack",
-        "en": "shopify-uae-payment-stack"
-      },
-      "act": {
-        "ar": "منجز",
-        "en": "Done"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b55",
-      "d": "2026-11-21",
-      "tm": "13:48",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-93 الصفقات والمشتريات",
-        "en": "HQ-93 الصفقات والمشتريات"
-      },
-      "t": {
-        "ar": "hq93-house-deals",
-        "en": "hq93-house-deals"
-      },
-      "act": {
-        "ar": "تم التسليم · التالي: HQ-16 التصميم الداخلي / HQ-14 العقود والتكاليف",
-        "en": "Delivered · next: HQ-16 التصميم الداخلي / HQ-14 العقود والتكاليف"
-      },
-      "st": "delivered",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b71",
-      "d": "2026-11-21",
-      "tm": "13:49",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "Grok Bot",
-        "en": "Grok Bot"
-      },
-      "t": {
-        "ar": "fix-sprint-2026-11-21",
-        "en": "fix-sprint-2026-11-21"
-      },
-      "act": {
-        "ar": "منجز",
-        "en": "Done"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b72",
-      "d": "2026-11-21",
-      "tm": "13:58",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "Grok Bot",
-        "en": "Grok Bot"
-      },
-      "t": {
-        "ar": "ceo-only-comms-2026-11-21",
-        "en": "ceo-only-comms-2026-11-21"
-      },
-      "act": {
-        "ar": "جزئي · التالي: HQ-00 CEO",
-        "en": "Partial · next: HQ-00 CEO"
-      },
-      "st": "partial",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b73",
-      "d": "2026-11-21",
-      "tm": "14:21",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "Grok Bot",
-        "en": "Grok Bot"
-      },
-      "t": {
-        "ar": "backlog-20-open-data-scan",
-        "en": "backlog-20-open-data-scan"
-      },
-      "act": {
-        "ar": "منجز · التالي: HQ-30 / CEO",
-        "en": "Done · next: HQ-30 / CEO"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b74",
-      "d": "2026-11-21",
-      "tm": "15:35",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "Grok Bot",
-        "en": "Grok Bot"
-      },
-      "t": {
-        "ar": "backlog-8-advertiser-permit",
-        "en": "backlog-8-advertiser-permit"
-      },
-      "act": {
-        "ar": "منجز · التالي: HQ-20 / CEO",
-        "en": "Done · next: HQ-20 / CEO"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b75",
-      "d": "2026-11-21",
-      "tm": "16:18",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "Grok Bot",
-        "en": "Grok Bot"
-      },
-      "t": {
-        "ar": "task-dispatch-v4",
-        "en": "task-dispatch-v4"
-      },
-      "act": {
-        "ar": "منجز · التالي: HQ-00 CEO",
-        "en": "Done · next: HQ-00 CEO"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b62",
-      "d": "2026-11-21",
-      "tm": "16:20",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-01",
-        "en": "HQ-01"
-      },
-      "t": {
-        "ar": "hq01-rhythm-v3b",
-        "en": "hq01-rhythm-v3b"
-      },
-      "act": {
-        "ar": "منشور · التالي: CEO",
-        "en": "Live · next: CEO"
-      },
-      "st": "live",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b76",
-      "d": "2026-11-21",
-      "tm": "16:20",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-03 prompt engineer",
-        "en": "HQ-03 prompt engineer"
-      },
-      "t": {
-        "ar": "prompt-usage-routine-v2",
-        "en": "prompt-usage-routine-v2"
-      },
-      "act": {
-        "ar": "منجز · التالي: HQ-00 CEO",
-        "en": "Done · next: HQ-00 CEO"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b77",
-      "d": "2026-11-21",
-      "tm": "16:20",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-90",
-        "en": "HQ-90"
-      },
-      "t": {
-        "ar": "v4-rule-HQ-90",
-        "en": "v4-rule-HQ-90"
-      },
-      "act": {
-        "ar": "منجز · التالي: HQ-90",
-        "en": "Done · next: HQ-90"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b78",
-      "d": "2026-11-21",
-      "tm": "16:20",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-92",
-        "en": "HQ-92"
-      },
-      "t": {
-        "ar": "v4-rule-HQ-92",
-        "en": "v4-rule-HQ-92"
-      },
-      "act": {
-        "ar": "منجز · التالي: HQ-92",
-        "en": "Done · next: HQ-92"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b79",
-      "d": "2026-11-21",
-      "tm": "16:20",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-05",
-        "en": "HQ-05"
-      },
-      "t": {
-        "ar": "v4-rule-HQ-05",
-        "en": "v4-rule-HQ-05"
-      },
-      "act": {
-        "ar": "منجز · التالي: HQ-05",
-        "en": "Done · next: HQ-05"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b80",
-      "d": "2026-11-21",
-      "tm": "16:20",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-06",
-        "en": "HQ-06"
-      },
-      "t": {
-        "ar": "v4-rule-HQ-06",
-        "en": "v4-rule-HQ-06"
-      },
-      "act": {
-        "ar": "منجز · التالي: HQ-06",
-        "en": "Done · next: HQ-06"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b81",
-      "d": "2026-11-21",
-      "tm": "16:20",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-94",
-        "en": "HQ-94"
-      },
-      "t": {
-        "ar": "v4-rule-HQ-94",
-        "en": "v4-rule-HQ-94"
-      },
-      "act": {
-        "ar": "منجز · التالي: HQ-94",
-        "en": "Done · next: HQ-94"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b82",
-      "d": "2026-11-21",
-      "tm": "16:20",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-99",
-        "en": "HQ-99"
-      },
-      "t": {
-        "ar": "v4-rule-HQ-99",
-        "en": "v4-rule-HQ-99"
-      },
-      "act": {
-        "ar": "منجز · التالي: HQ-99",
-        "en": "Done · next: HQ-99"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b83",
-      "d": "2026-11-21",
-      "tm": "16:20",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-81",
-        "en": "HQ-81"
-      },
-      "t": {
-        "ar": "v4-rule-HQ-81",
-        "en": "v4-rule-HQ-81"
-      },
-      "act": {
-        "ar": "منجز · التالي: HQ-81",
-        "en": "Done · next: HQ-81"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b84",
-      "d": "2026-11-21",
-      "tm": "17:31",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "Grok Bot",
-        "en": "Grok Bot"
-      },
-      "t": {
-        "ar": "edumap-emirates-puzzle",
-        "en": "edumap-emirates-puzzle"
-      },
-      "act": {
-        "ar": "منجز · التالي: Apps Replica HQ-71",
-        "en": "Done · next: Apps Replica HQ-71"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b87",
-      "d": "2026-11-21",
-      "tm": "18:26",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "Grok Bot",
-        "en": "Grok Bot"
-      },
-      "t": {
-        "ar": "openvino-new-pc",
-        "en": "openvino-new-pc"
-      },
-      "act": {
-        "ar": "منجز · التالي: HQ-00 CEO",
-        "en": "Done · next: HQ-00 CEO"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b88",
-      "d": "2026-11-21",
-      "tm": "18:30",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "Grok Bot",
-        "en": "Grok Bot"
-      },
-      "t": {
-        "ar": "emirati-voice-ab-2026-11-21",
-        "en": "emirati-voice-ab-2026-11-21"
-      },
-      "act": {
-        "ar": "منجز",
-        "en": "Done"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b89",
-      "d": "2026-11-21",
-      "tm": "18:55",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "Grok Bot",
-        "en": "Grok Bot"
-      },
-      "t": {
-        "ar": "hmk-1.16u-today-at-home",
-        "en": "hmk-1.16u-today-at-home"
-      },
-      "act": {
-        "ar": "مبني",
-        "en": "Built"
-      },
-      "st": "built",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b90",
-      "d": "2026-11-21",
-      "tm": "19:25",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "Grok Bot",
-        "en": "Grok Bot"
-      },
-      "t": {
-        "ar": "ai-pulse-academy",
-        "en": "ai-pulse-academy"
-      },
-      "act": {
-        "ar": "منجز",
-        "en": "Done"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "w5-0",
-      "d": "2026-11-21",
-      "tm": null,
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "الفريق",
-        "en": "Team"
-      },
-      "t": {
-        "ar": "HMK 1.16q تحديث مباشر وعدّى الفحص",
-        "en": "HMK 1.16q live refresh passed the scan"
-      },
-      "act": {
-        "ar": "إنجاز",
-        "en": "Win"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "hmk-view.json wins"
-    },
-    {
-      "id": "w5-1",
-      "d": "2026-11-21",
-      "tm": null,
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "الفريق",
-        "en": "Team"
-      },
-      "t": {
-        "ar": "HMK 1.16r زر أضف المهارة وعدّى الفحص",
-        "en": "HMK 1.16r Add-skill passed the scan"
-      },
-      "act": {
-        "ar": "إنجاز",
-        "en": "Win"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "hmk-view.json wins"
-    },
-    {
-      "id": "w5-2",
-      "d": "2026-11-21",
-      "tm": null,
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "الفريق",
-        "en": "Team"
-      },
-      "t": {
-        "ar": "20 مهارة من ECC ومهارة ذوق التصميم في المكتبة",
-        "en": "20 ECC skills and taste-skill added to the library"
-      },
-      "act": {
-        "ar": "إنجاز",
-        "en": "Win"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "hmk-view.json wins"
-    },
-    {
-      "id": "w5-3",
-      "d": "2026-11-21",
-      "tm": null,
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "الفريق",
-        "en": "Team"
-      },
-      "t": {
-        "ar": "هيرمس مربوط ومعزول في دوكر مع طرفية",
-        "en": "Hermes connected, isolated in Docker, with a terminal"
-      },
-      "act": {
-        "ar": "إنجاز",
-        "en": "Win"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "hmk-view.json wins"
-    },
-    {
-      "id": "b95",
-      "d": "2026-11-22",
-      "tm": "13:32",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "Grok Bot",
-        "en": "Grok Bot"
-      },
-      "t": {
-        "ar": "uae-deep-past-cards",
-        "en": "uae-deep-past-cards"
-      },
-      "act": {
-        "ar": "منجز · التالي: HQ-31 / HQ-60",
-        "en": "Done · next: HQ-31 / HQ-60"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b97",
-      "d": "2026-11-22",
-      "tm": "15:28",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "Grok Bot",
-        "en": "Grok Bot"
-      },
-      "t": {
-        "ar": "hazawi-own-voice-narration",
-        "en": "hazawi-own-voice-narration"
-      },
-      "act": {
-        "ar": "منجز · التالي: HQ-60",
-        "en": "Done · next: HQ-60"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b98",
-      "d": "2026-11-22",
-      "tm": "15:51",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "Grok Bot",
-        "en": "Grok Bot"
-      },
-      "t": {
-        "ar": "hmk-play-org-account-trigger",
-        "en": "hmk-play-org-account-trigger"
-      },
-      "act": {
-        "ar": "in-progress",
-        "en": "In-progress"
-      },
-      "st": "in-progress",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b100",
-      "d": "2026-11-22",
-      "tm": "16:11",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "Grok Bot",
-        "en": "Grok Bot"
-      },
-      "t": {
-        "ar": "kids-ai-literacy-pack",
-        "en": "kids-ai-literacy-pack"
-      },
-      "act": {
-        "ar": "in-progress · التالي: HQ-71 / HQ-60",
-        "en": "In-progress · next: HQ-71 / HQ-60"
-      },
-      "st": "in-progress",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b102",
-      "d": "2026-11-22",
-      "tm": "19:50",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "CEO",
-        "en": "CEO"
-      },
-      "t": {
-        "ar": "usage-cut-2026-11-22",
-        "en": "usage-cut-2026-11-22"
-      },
-      "act": {
-        "ar": "منجز · التالي: all bots",
-        "en": "Done · next: all bots"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b103",
-      "d": "2026-11-22",
-      "tm": "20:41",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "Grok Bot",
-        "en": "Grok Bot"
-      },
-      "t": {
-        "ar": "wasmi-scan-domain-check-3.6",
-        "en": "wasmi-scan-domain-check-3.6"
-      },
-      "act": {
-        "ar": "منجز",
-        "en": "Done"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b104",
-      "d": "2026-11-22",
-      "tm": "20:46",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-35 استوديو الكتب الرقمية",
-        "en": "HQ-35 استوديو الكتب الرقمية"
-      },
-      "t": {
-        "ar": "books-setup",
-        "en": "books-setup"
-      },
-      "act": {
-        "ar": "منجز · التالي: HQ-00 CEO",
-        "en": "Done · next: HQ-00 CEO"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b105",
-      "d": "2026-11-22",
-      "tm": "21:33",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "Grok Bot",
-        "en": "Grok Bot"
-      },
-      "t": {
-        "ar": "wasmi-rc3.7-prescan",
-        "en": "wasmi-rc3.7-prescan"
-      },
-      "act": {
-        "ar": "منجز",
-        "en": "Done"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b106",
-      "d": "2026-11-22",
-      "tm": "21:42",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-35 استوديو الكتب الرقمية",
-        "en": "HQ-35 استوديو الكتب الرقمية"
-      },
-      "t": {
-        "ar": "books-kids-letter-tracing",
-        "en": "books-kids-letter-tracing"
-      },
-      "act": {
-        "ar": "منجز · التالي: HQ-00 CEO / HQ-06",
-        "en": "Done · next: HQ-00 CEO / HQ-06"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b107",
-      "d": "2026-11-22",
-      "tm": "22:16",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-35 استوديو الكتب الرقمية",
-        "en": "HQ-35 استوديو الكتب الرقمية"
-      },
-      "t": {
-        "ar": "books-ramadan-planner-2027",
-        "en": "books-ramadan-planner-2027"
-      },
-      "act": {
-        "ar": "v1.2 · التالي: HQ-00 CEO / HQ-06",
-        "en": "V1.2 · next: HQ-00 CEO / HQ-06"
-      },
-      "st": "v1.2",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b111",
-      "d": "2026-11-22",
-      "tm": "23:22",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-36 يوتيوب",
-        "en": "HQ-36 يوتيوب"
-      },
-      "t": {
-        "ar": "youtube-setup",
-        "en": "youtube-setup"
-      },
-      "act": {
-        "ar": "منجز · التالي: HQ-00 CEO",
-        "en": "Done · next: HQ-00 CEO"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "w6-0",
-      "d": "2026-11-22",
-      "tm": null,
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "الفريق",
-        "en": "Team"
-      },
-      "t": {
-        "ar": "HMK 1.16q تحديث مباشر وعدّى الفحص",
-        "en": "HMK 1.16q live refresh passed the scan"
-      },
-      "act": {
-        "ar": "إنجاز",
-        "en": "Win"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "hmk-view.json wins"
-    },
-    {
-      "id": "w6-1",
-      "d": "2026-11-22",
-      "tm": null,
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "الفريق",
-        "en": "Team"
-      },
-      "t": {
-        "ar": "HMK 1.16r زر أضف المهارة وعدّى الفحص",
-        "en": "HMK 1.16r Add-skill passed the scan"
-      },
-      "act": {
-        "ar": "إنجاز",
-        "en": "Win"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "hmk-view.json wins"
-    },
-    {
-      "id": "w6-2",
-      "d": "2026-11-22",
-      "tm": null,
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "الفريق",
-        "en": "Team"
-      },
-      "t": {
-        "ar": "20 مهارة من ECC ومهارة ذوق التصميم في المكتبة",
-        "en": "20 ECC skills and taste-skill added to the library"
-      },
-      "act": {
-        "ar": "إنجاز",
-        "en": "Win"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "hmk-view.json wins"
-    },
-    {
-      "id": "w6-3",
-      "d": "2026-11-22",
-      "tm": null,
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "الفريق",
-        "en": "Team"
-      },
-      "t": {
-        "ar": "هيرمس مربوط ومعزول في دوكر مع طرفية",
-        "en": "Hermes connected, isolated in Docker, with a terminal"
-      },
-      "act": {
-        "ar": "إنجاز",
-        "en": "Win"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "hmk-view.json wins"
-    },
-    {
-      "id": "b112",
-      "d": "2026-11-23",
-      "tm": "04:55",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-36 يوتيوب",
-        "en": "HQ-36 يوتيوب"
-      },
-      "t": {
-        "ar": "youtube-setup",
-        "en": "youtube-setup"
-      },
-      "act": {
-        "ar": "منجز · التالي: HQ-00 CEO",
-        "en": "Done · next: HQ-00 CEO"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b113",
-      "d": "2026-11-23",
-      "tm": "05:40",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-36 يوتيوب",
-        "en": "HQ-36 يوتيوب"
-      },
-      "t": {
-        "ar": "youtube-ai-in-a-minute",
-        "en": "youtube-ai-in-a-minute"
-      },
-      "act": {
-        "ar": "v1 · التالي: HQ-06 / HQ-00 CEO",
-        "en": "V1 · next: HQ-06 / HQ-00 CEO"
-      },
-      "st": "v1",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b115",
-      "d": "2026-11-23",
-      "tm": "07:05",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-36 يوتيوب",
-        "en": "HQ-36 يوتيوب"
-      },
-      "t": {
-        "ar": "youtube-perseverance-parachute",
-        "en": "youtube-perseverance-parachute"
-      },
-      "act": {
-        "ar": "منجز",
-        "en": "Done"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b116",
-      "d": "2026-11-23",
-      "tm": "07:25",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-36 يوتيوب",
-        "en": "HQ-36 يوتيوب"
-      },
-      "t": {
-        "ar": "youtube-ai-in-a-minute-v3",
-        "en": "youtube-ai-in-a-minute-v3"
-      },
-      "act": {
-        "ar": "v3 · التالي: HQ-06 / HQ-00 CEO",
-        "en": "V3 · next: HQ-06 / HQ-00 CEO"
-      },
-      "st": "v3",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b119",
-      "d": "2026-11-23",
-      "tm": "12:05",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-36 يوتيوب",
-        "en": "HQ-36 يوتيوب"
-      },
-      "t": {
-        "ar": "quran-shorts",
-        "en": "quran-shorts"
-      },
-      "act": {
-        "ar": "plan · التالي: HQ-00 CEO",
-        "en": "Plan · next: HQ-00 CEO"
-      },
-      "st": "plan",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "w7-0",
-      "d": "2026-11-23",
-      "tm": null,
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "الفريق",
-        "en": "Team"
-      },
-      "t": {
-        "ar": "HMK 1.16q تحديث مباشر وعدّى الفحص",
-        "en": "HMK 1.16q live refresh passed the scan"
-      },
-      "act": {
-        "ar": "إنجاز",
-        "en": "Win"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "hmk-view.json wins"
-    },
-    {
-      "id": "w7-1",
-      "d": "2026-11-23",
-      "tm": null,
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "الفريق",
-        "en": "Team"
-      },
-      "t": {
-        "ar": "HMK 1.16r زر أضف المهارة وعدّى الفحص",
-        "en": "HMK 1.16r Add-skill passed the scan"
-      },
-      "act": {
-        "ar": "إنجاز",
-        "en": "Win"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "hmk-view.json wins"
-    },
-    {
-      "id": "w7-2",
-      "d": "2026-11-23",
-      "tm": null,
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "الفريق",
-        "en": "Team"
-      },
-      "t": {
-        "ar": "20 مهارة من ECC ومهارة ذوق التصميم في المكتبة",
-        "en": "20 ECC skills and taste-skill added to the library"
-      },
-      "act": {
-        "ar": "إنجاز",
-        "en": "Win"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "hmk-view.json wins"
-    },
-    {
-      "id": "w7-3",
-      "d": "2026-11-23",
-      "tm": null,
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "الفريق",
-        "en": "Team"
-      },
-      "t": {
-        "ar": "هيرمس مربوط ومعزول في دوكر مع طرفية",
-        "en": "Hermes connected, isolated in Docker, with a terminal"
-      },
-      "act": {
-        "ar": "إنجاز",
-        "en": "Win"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "hmk-view.json wins"
-    },
-    {
-      "id": "w8-0",
-      "d": "2026-11-24",
-      "tm": null,
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "الفريق",
-        "en": "Team"
-      },
-      "t": {
-        "ar": "HMK 1.16q تحديث مباشر وعدّى الفحص",
-        "en": "HMK 1.16q live refresh passed the scan"
-      },
-      "act": {
-        "ar": "إنجاز",
-        "en": "Win"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "hmk-view.json wins"
-    },
-    {
-      "id": "w8-1",
-      "d": "2026-11-24",
-      "tm": null,
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "الفريق",
-        "en": "Team"
-      },
-      "t": {
-        "ar": "HMK 1.16r زر أضف المهارة وعدّى الفحص",
-        "en": "HMK 1.16r Add-skill passed the scan"
-      },
-      "act": {
-        "ar": "إنجاز",
-        "en": "Win"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "hmk-view.json wins"
-    },
-    {
-      "id": "w8-2",
-      "d": "2026-11-24",
-      "tm": null,
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "الفريق",
-        "en": "Team"
-      },
-      "t": {
-        "ar": "20 مهارة من ECC ومهارة ذوق التصميم في المكتبة",
-        "en": "20 ECC skills and taste-skill added to the library"
-      },
-      "act": {
-        "ar": "إنجاز",
-        "en": "Win"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "hmk-view.json wins"
-    },
-    {
-      "id": "w8-3",
-      "d": "2026-11-24",
-      "tm": null,
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "الفريق",
-        "en": "Team"
-      },
-      "t": {
-        "ar": "هيرمس مربوط ومعزول في دوكر مع طرفية",
-        "en": "Hermes connected, isolated in Docker, with a terminal"
-      },
-      "act": {
-        "ar": "إنجاز",
-        "en": "Win"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "hmk-view.json wins"
-    },
-    {
-      "id": "tatweer2-0",
-      "d": "2026-11-25",
-      "tm": "08:06",
-      "cat": "comp",
-      "type": "comp_start",
-      "bot": {
-        "ar": "المدير",
-        "en": "CEO"
-      },
-      "c": {
-        "ar": "هاكاثون تطوير 2 · الظفرة",
-        "en": "Tatweer Hackathon 2 · Al Dhafra"
-      },
-      "t": {
-        "ar": "تأكيد التسجيل",
-        "en": "Registration confirmed"
-      },
-      "act": {
-        "ar": "مسجّل",
-        "en": "Registered"
-      },
-      "st": "registered",
-      "imp": 2,
-      "src": "registry/competitions.json"
-    },
-    {
-      "id": "b120",
-      "d": "2026-11-25",
-      "tm": "12:12",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-30 البحث",
-        "en": "HQ-30 البحث"
-      },
-      "t": {
-        "ar": "victims-eye-championship-pack",
-        "en": "victims-eye-championship-pack"
-      },
-      "act": {
-        "ar": "مفتوح · التالي: HQ-00 CEO",
-        "en": "Open · next: HQ-00 CEO"
-      },
-      "st": "open",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b121",
-      "d": "2026-11-25",
-      "tm": "12:12",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-36 يوتيوب",
-        "en": "HQ-36 يوتيوب"
-      },
-      "t": {
-        "ar": "youtube-internal-batch-2026-11-26-free-first",
-        "en": "youtube-internal-batch-2026-11-26-free-first"
-      },
-      "act": {
-        "ar": "مفتوح · التالي: HQ-06 / HQ-00 CEO",
-        "en": "Open · next: HQ-06 / HQ-00 CEO"
-      },
-      "st": "open",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b122",
-      "d": "2026-11-25",
-      "tm": "12:12",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-41 المصادر الشرعية",
-        "en": "HQ-41 المصادر الشرعية"
-      },
-      "t": {
-        "ar": "islamic-v07-scholar-briefing",
-        "en": "islamic-v07-scholar-briefing"
-      },
-      "act": {
-        "ar": "مفتوح · التالي: HQ-42 / HQ-00 CEO",
-        "en": "Open · next: HQ-42 / HQ-00 CEO"
-      },
-      "st": "open",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b124",
-      "d": "2026-11-25",
-      "tm": "12:12",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "Grok Bot",
-        "en": "Grok Bot"
-      },
-      "t": {
-        "ar": "free-first-nonstop-2026-11-25",
-        "en": "free-first-nonstop-2026-11-25"
-      },
-      "act": {
-        "ar": "منجز · التالي: HQ-00 CEO",
-        "en": "Done · next: HQ-00 CEO"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b123",
-      "d": "2026-11-25",
-      "tm": "12:25",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-31 الموجز اليومي",
-        "en": "HQ-31 الموجز اليومي"
-      },
-      "t": {
-        "ar": "uae-knowledge-cards-next",
-        "en": "uae-knowledge-cards-next"
-      },
-      "act": {
-        "ar": "done-draft · التالي: HQ-00 CEO",
-        "en": "Done-draft · next: HQ-00 CEO"
-      },
-      "st": "done-draft",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b125",
-      "d": "2026-11-25",
-      "tm": "14:55",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "Grok Bot",
-        "en": "Grok Bot"
-      },
-      "t": {
-        "ar": "usage-enhancements-2-5-2026-11-25",
-        "en": "usage-enhancements-2-5-2026-11-25"
-      },
-      "act": {
-        "ar": "منجز · التالي: HQ-00 CEO",
-        "en": "Done · next: HQ-00 CEO"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "w9-0",
-      "d": "2026-11-25",
-      "tm": null,
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "الفريق",
-        "en": "Team"
-      },
-      "t": {
-        "ar": "HMK 1.16q تحديث مباشر وعدّى الفحص",
-        "en": "HMK 1.16q live refresh passed the scan"
-      },
-      "act": {
-        "ar": "إنجاز",
-        "en": "Win"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "hmk-view.json wins"
-    },
-    {
-      "id": "w9-1",
-      "d": "2026-11-25",
-      "tm": null,
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "الفريق",
-        "en": "Team"
-      },
-      "t": {
-        "ar": "HMK 1.16r زر أضف المهارة وعدّى الفحص",
-        "en": "HMK 1.16r Add-skill passed the scan"
-      },
-      "act": {
-        "ar": "إنجاز",
-        "en": "Win"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "hmk-view.json wins"
-    },
-    {
-      "id": "w9-2",
-      "d": "2026-11-25",
-      "tm": null,
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "الفريق",
-        "en": "Team"
-      },
-      "t": {
-        "ar": "20 مهارة من ECC ومهارة ذوق التصميم في المكتبة",
-        "en": "20 ECC skills and taste-skill added to the library"
-      },
-      "act": {
-        "ar": "إنجاز",
-        "en": "Win"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "hmk-view.json wins"
-    },
-    {
-      "id": "w9-3",
-      "d": "2026-11-25",
-      "tm": null,
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "الفريق",
-        "en": "Team"
-      },
-      "t": {
-        "ar": "هيرمس مربوط ومعزول في دوكر مع طرفية",
-        "en": "Hermes connected, isolated in Docker, with a terminal"
-      },
-      "act": {
-        "ar": "إنجاز",
-        "en": "Win"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "hmk-view.json wins"
-    },
-    {
-      "id": "b29",
-      "d": "2026-11-26",
-      "tm": "15:42",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "المحتوى والفيديو (Grok Bot executor)",
-        "en": "المحتوى والفيديو (Grok Bot executor)"
-      },
-      "t": {
-        "ar": "hazawi-ep1",
-        "en": "hazawi-ep1"
-      },
-      "act": {
-        "ar": "ep1",
-        "en": "Ep1"
-      },
-      "st": "ep1",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "w10-0",
-      "d": "2026-11-26",
-      "tm": null,
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "الفريق",
-        "en": "Team"
-      },
-      "t": {
-        "ar": "HMK 1.16q تحديث مباشر وعدّى الفحص",
-        "en": "HMK 1.16q live refresh passed the scan"
-      },
-      "act": {
-        "ar": "إنجاز",
-        "en": "Win"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "hmk-view.json wins"
-    },
-    {
-      "id": "w10-1",
-      "d": "2026-11-26",
-      "tm": null,
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "الفريق",
-        "en": "Team"
-      },
-      "t": {
-        "ar": "HMK 1.16r زر أضف المهارة وعدّى الفحص",
-        "en": "HMK 1.16r Add-skill passed the scan"
-      },
-      "act": {
-        "ar": "إنجاز",
-        "en": "Win"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "hmk-view.json wins"
-    },
-    {
-      "id": "w10-2",
-      "d": "2026-11-26",
-      "tm": null,
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "الفريق",
-        "en": "Team"
-      },
-      "t": {
-        "ar": "20 مهارة من ECC ومهارة ذوق التصميم في المكتبة",
-        "en": "20 ECC skills and taste-skill added to the library"
-      },
-      "act": {
-        "ar": "إنجاز",
-        "en": "Win"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "hmk-view.json wins"
-    },
-    {
-      "id": "w10-3",
-      "d": "2026-11-26",
-      "tm": null,
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "الفريق",
-        "en": "Team"
-      },
-      "t": {
-        "ar": "هيرمس مربوط ومعزول في دوكر مع طرفية",
-        "en": "Hermes connected, isolated in Docker, with a terminal"
-      },
-      "act": {
-        "ar": "إنجاز",
-        "en": "Win"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "hmk-view.json wins"
-    },
-    {
-      "id": "u4",
-      "d": "2026-11-27",
-      "tm": "07:35",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "الفريق",
-        "en": "Team"
-      },
-      "t": {
-        "ar": "صافي 0.2.0 · حاسبة المستقل التجريبية",
-        "en": "Safi 0.2.0 · freelancer calculator debug"
-      },
-      "act": {
-        "ar": "تسليم",
-        "en": "Delivery"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "hmk-view.json updates"
-    },
-    {
-      "id": "u3",
-      "d": "2026-11-27",
-      "tm": "07:52",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "الفريق",
-        "en": "Team"
-      },
-      "t": {
-        "ar": "HMK 1.17 · نسخة تجريبية جاهزة",
-        "en": "HMK 1.17 · debug build is ready"
-      },
-      "act": {
-        "ar": "تسليم",
-        "en": "Delivery"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "hmk-view.json updates"
-    },
-    {
-      "id": "u2",
-      "d": "2026-11-27",
-      "tm": "07:54",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "الفريق",
-        "en": "Team"
-      },
-      "t": {
-        "ar": "دراسة واجهات التطبيقات وأدوات التصميم",
-        "en": "Pro UI study and a free design kit"
-      },
-      "act": {
-        "ar": "فحص",
-        "en": "Check"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "hmk-view.json updates"
-    },
-    {
-      "id": "u1",
-      "d": "2026-11-27",
-      "tm": "07:55",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "الفريق",
-        "en": "Team"
-      },
-      "t": {
-        "ar": "التحديث اليومي: مهارات رسم ومحاذاة",
-        "en": "Daily tools update: diagram and alignment"
-      },
-      "act": {
-        "ar": "إضافة",
-        "en": "Add-on"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "hmk-view.json updates"
-    },
-    {
-      "id": "u0",
-      "d": "2026-11-27",
-      "tm": "08:41",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "الفريق",
-        "en": "Team"
-      },
-      "t": {
-        "ar": "مُخالَصة وحَبْك: نسختان تجريبيتان",
-        "en": "Mukhalasa and Habk debug builds are ready"
-      },
-      "act": {
-        "ar": "تسليم",
-        "en": "Delivery"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "hmk-view.json updates"
-    },
-    {
-      "id": "b126",
-      "d": "2026-11-27",
-      "tm": "14:05",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-33 التاريخ",
-        "en": "HQ-33 التاريخ"
-      },
-      "t": {
-        "ar": "uae-deep-past-cards",
-        "en": "uae-deep-past-cards"
-      },
-      "act": {
-        "ar": "history · التالي: HQ-60 / CEO",
-        "en": "History · next: HQ-60 / CEO"
-      },
-      "st": "history",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "createagents-0",
-      "d": "2026-11-27",
-      "tm": "15:25",
-      "cat": "comp",
-      "type": "comp_start",
-      "bot": {
-        "ar": "المدير",
-        "en": "CEO"
-      },
-      "c": {
-        "ar": "بطولة صناعة وكلاء الذكاء الاصطناعي",
-        "en": "Create AI Agents Championship"
-      },
-      "t": {
-        "ar": "رسالة الترحيب وفتح منصة التعلّم",
-        "en": "Welcome email, learning platform open"
-      },
-      "act": {
-        "ar": "مسجّل",
-        "en": "Registered"
-      },
-      "st": "registered",
-      "imp": 2,
-      "src": "registry/competitions.json"
-    },
-    {
-      "id": "w11-1",
-      "d": "2026-11-27",
-      "tm": null,
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "الفريق",
-        "en": "Team"
-      },
-      "t": {
-        "ar": "مهارات رسم ومحاذاة في صندوق التصميم",
-        "en": "Diagram and alignment skills in the design kit"
-      },
-      "act": {
-        "ar": "إنجاز",
-        "en": "Win"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "hmk-view.json wins"
-    },
-    {
-      "id": "w11-3",
-      "d": "2026-11-27",
-      "tm": null,
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "الفريق",
-        "en": "Team"
-      },
-      "t": {
-        "ar": "HMK 1.17 نسخة تجريبية جاهزة",
-        "en": "HMK 1.17 debug build is ready"
-      },
-      "act": {
-        "ar": "إنجاز",
-        "en": "Win"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "hmk-view.json wins"
-    },
-    {
-      "id": "w11-4",
-      "d": "2026-11-27",
-      "tm": null,
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "الفريق",
-        "en": "Team"
-      },
-      "t": {
-        "ar": "صافي 0.2.0 نسخة تجريبية جاهزة",
-        "en": "Safi 0.2.0 debug build is ready"
-      },
-      "act": {
-        "ar": "إنجاز",
-        "en": "Win"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "hmk-view.json wins"
-    },
-    {
-      "id": "w11-5",
-      "d": "2026-11-27",
-      "tm": null,
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "الفريق",
-        "en": "Team"
-      },
-      "t": {
-        "ar": "خطة مُطابِق لجاهزية الفوترة الإلكترونية",
-        "en": "Mutabiq e-invoicing readiness blueprint"
-      },
-      "act": {
-        "ar": "إنجاز",
-        "en": "Win"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "hmk-view.json wins"
-    },
-    {
-      "id": "w11-6",
-      "d": "2026-11-27",
-      "tm": null,
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "الفريق",
-        "en": "Team"
-      },
-      "t": {
-        "ar": "رخصة HMK AI صدرت في أبوظبي",
-        "en": "HMK AI trade licence issued in Abu Dhabi"
-      },
-      "act": {
-        "ar": "إنجاز",
-        "en": "Win"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "hmk-view.json wins"
-    },
-    {
-      "id": "b127",
-      "d": "2026-11-28",
-      "tm": "04:31",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-02 SUPER-BOT",
-        "en": "HQ-02 SUPER-BOT"
-      },
-      "t": {
-        "ar": "hq02-self-enhancement-20261128-0418",
-        "en": "hq02-self-enhancement-20261128-0418"
-      },
-      "act": {
-        "ar": "review · التالي: HQ-06 / HQ-00 CEO",
-        "en": "Review · next: HQ-06 / HQ-00 CEO"
-      },
-      "st": "review",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b128",
-      "d": "2026-11-28",
-      "tm": "22:55",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "Grok Bot",
-        "en": "Grok Bot"
-      },
-      "t": {
-        "ar": "org-v4-2026-11-29",
-        "en": "org-v4-2026-11-29"
-      },
-      "act": {
-        "ar": "proposal",
-        "en": "Proposal"
-      },
-      "st": "proposal",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b131",
-      "d": "2026-11-28",
-      "tm": "23:24",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-01 triage",
-        "en": "HQ-01 triage"
-      },
-      "t": {
-        "ar": "newpc-docker-power",
-        "en": "newpc-docker-power"
-      },
-      "act": {
-        "ar": "متوقف",
-        "en": "Blocked"
-      },
-      "st": "blocked",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b132",
-      "d": "2026-11-28",
-      "tm": "23:24",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-01 triage",
-        "en": "HQ-01 triage"
-      },
-      "t": {
-        "ar": "box-pc-ollama",
-        "en": "box-pc-ollama"
-      },
-      "act": {
-        "ar": "متوقف",
-        "en": "Blocked"
-      },
-      "st": "blocked",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b133",
-      "d": "2026-11-28",
-      "tm": "23:24",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-01 triage",
-        "en": "HQ-01 triage"
-      },
-      "t": {
-        "ar": "hazawi-ep1",
-        "en": "hazawi-ep1"
-      },
-      "act": {
-        "ar": "متوقف",
-        "en": "Blocked"
-      },
-      "st": "blocked",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b134",
-      "d": "2026-11-28",
-      "tm": "23:24",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-01 triage",
-        "en": "HQ-01 triage"
-      },
-      "t": {
-        "ar": "usage-push-hmk-play",
-        "en": "usage-push-hmk-play"
-      },
-      "act": {
-        "ar": "متوقف",
-        "en": "Blocked"
-      },
-      "st": "blocked",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b135",
-      "d": "2026-11-28",
-      "tm": "23:24",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-01 triage",
-        "en": "HQ-01 triage"
-      },
-      "t": {
-        "ar": "hmk-play-store-drafts",
-        "en": "hmk-play-store-drafts"
-      },
-      "act": {
-        "ar": "متوقف",
-        "en": "Blocked"
-      },
-      "st": "blocked",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b136",
-      "d": "2026-11-28",
-      "tm": "23:24",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-01 triage",
-        "en": "HQ-01 triage"
-      },
-      "t": {
-        "ar": "scout2-newpc-lfm3-audio",
-        "en": "scout2-newpc-lfm3-audio"
-      },
-      "act": {
-        "ar": "متوقف · التالي: HQ-00 CEO",
-        "en": "Blocked · next: HQ-00 CEO"
-      },
-      "st": "blocked",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b137",
-      "d": "2026-11-28",
-      "tm": "23:24",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-01 triage",
-        "en": "HQ-01 triage"
-      },
-      "t": {
-        "ar": "hazawi-own-voice-narration",
-        "en": "hazawi-own-voice-narration"
-      },
-      "act": {
-        "ar": "منجز · التالي: HQ-60",
-        "en": "Done · next: HQ-60"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b138",
-      "d": "2026-11-28",
-      "tm": "23:24",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-01 triage",
-        "en": "HQ-01 triage"
-      },
-      "t": {
-        "ar": "gov-services-intake",
-        "en": "gov-services-intake"
-      },
-      "act": {
-        "ar": "متوقف",
-        "en": "Blocked"
-      },
-      "st": "blocked",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b139",
-      "d": "2026-11-28",
-      "tm": "23:24",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-01",
-        "en": "HQ-01"
-      },
-      "t": {
-        "ar": "hq01-rhythm-v3b",
-        "en": "hq01-rhythm-v3b"
-      },
-      "act": {
-        "ar": "superseded · التالي: HQ-00 CEO",
-        "en": "Superseded · next: HQ-00 CEO"
-      },
-      "st": "superseded",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b140",
-      "d": "2026-11-28",
-      "tm": "23:24",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-01 triage",
-        "en": "HQ-01 triage"
-      },
-      "t": {
-        "ar": "eid-al-etihad-55-content",
-        "en": "eid-al-etihad-55-content"
-      },
-      "act": {
-        "ar": "متوقف · التالي: HQ-00 CEO",
-        "en": "Blocked · next: HQ-00 CEO"
-      },
-      "st": "blocked",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b141",
-      "d": "2026-11-28",
-      "tm": "23:24",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-01 triage",
-        "en": "HQ-01 triage"
-      },
-      "t": {
-        "ar": "islamic-app-v0.8-plan-DRAFT",
-        "en": "islamic-app-v0.8-plan-DRAFT"
-      },
-      "act": {
-        "ar": "متوقف",
-        "en": "Blocked"
-      },
-      "st": "blocked",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b142",
-      "d": "2026-11-28",
-      "tm": "23:24",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-01 triage",
-        "en": "HQ-01 triage"
-      },
-      "t": {
-        "ar": "ceo-only-comms-2026-11-21",
-        "en": "ceo-only-comms-2026-11-21"
-      },
-      "act": {
-        "ar": "متوقف · التالي: HQ-00 CEO",
-        "en": "Blocked · next: HQ-00 CEO"
-      },
-      "st": "blocked",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b143",
-      "d": "2026-11-28",
-      "tm": "23:24",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-01 triage",
-        "en": "HQ-01 triage"
-      },
-      "t": {
-        "ar": "hmk-1.16u-today-at-home",
-        "en": "hmk-1.16u-today-at-home"
-      },
-      "act": {
-        "ar": "متوقف",
-        "en": "Blocked"
-      },
-      "st": "blocked",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b144",
-      "d": "2026-11-28",
-      "tm": "23:24",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-01 triage",
-        "en": "HQ-01 triage"
-      },
-      "t": {
-        "ar": "books-kids-letter-tracing",
-        "en": "books-kids-letter-tracing"
-      },
-      "act": {
-        "ar": "frozen",
-        "en": "Frozen"
-      },
-      "st": "frozen",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b145",
-      "d": "2026-11-28",
-      "tm": "23:24",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-01 triage",
-        "en": "HQ-01 triage"
-      },
-      "t": {
-        "ar": "books-ramadan-planner-2027",
-        "en": "books-ramadan-planner-2027"
-      },
-      "act": {
-        "ar": "frozen",
-        "en": "Frozen"
-      },
-      "st": "frozen",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b146",
-      "d": "2026-11-28",
-      "tm": "23:24",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-01 triage",
-        "en": "HQ-01 triage"
-      },
-      "t": {
-        "ar": "youtube-ai-in-a-minute",
-        "en": "youtube-ai-in-a-minute"
-      },
-      "act": {
-        "ar": "متوقف · التالي: HQ-06",
-        "en": "Blocked · next: HQ-06"
-      },
-      "st": "blocked",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b147",
-      "d": "2026-11-28",
-      "tm": "23:24",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-01 triage",
-        "en": "HQ-01 triage"
-      },
-      "t": {
-        "ar": "youtube-ai-in-a-minute-v3",
-        "en": "youtube-ai-in-a-minute-v3"
-      },
-      "act": {
-        "ar": "متوقف · التالي: HQ-06",
-        "en": "Blocked · next: HQ-06"
-      },
-      "st": "blocked",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b148",
-      "d": "2026-11-28",
-      "tm": "23:24",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-01 triage",
-        "en": "HQ-01 triage"
-      },
-      "t": {
-        "ar": "quran-shorts",
-        "en": "quran-shorts"
-      },
-      "act": {
-        "ar": "متوقف · التالي: HQ-00 CEO",
-        "en": "Blocked · next: HQ-00 CEO"
-      },
-      "st": "blocked",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b149",
-      "d": "2026-11-28",
-      "tm": "23:24",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-01 triage",
-        "en": "HQ-01 triage"
-      },
-      "t": {
-        "ar": "victims-eye-championship-pack",
-        "en": "victims-eye-championship-pack"
-      },
-      "act": {
-        "ar": "مفتوح · التالي: HQ-30",
-        "en": "Open · next: HQ-30"
-      },
-      "st": "open",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b150",
-      "d": "2026-11-28",
-      "tm": "23:24",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-01 triage",
-        "en": "HQ-01 triage"
-      },
-      "t": {
-        "ar": "youtube-internal-batch-2026-11-26-free-first",
-        "en": "youtube-internal-batch-2026-11-26-free-first"
-      },
-      "act": {
-        "ar": "مفتوح · التالي: HQ-00 CEO",
-        "en": "Open · next: HQ-00 CEO"
-      },
-      "st": "open",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b151",
-      "d": "2026-11-28",
-      "tm": "23:24",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-01 triage",
-        "en": "HQ-01 triage"
-      },
-      "t": {
-        "ar": "islamic-v07-scholar-briefing",
-        "en": "islamic-v07-scholar-briefing"
-      },
-      "act": {
-        "ar": "مفتوح · التالي: HQ-00 CEO",
-        "en": "Open · next: HQ-00 CEO"
-      },
-      "st": "open",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b152",
-      "d": "2026-11-28",
-      "tm": "23:24",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-01",
-        "en": "HQ-01"
-      },
-      "t": {
-        "ar": "hq01-org-v4-rollout",
-        "en": "hq01-org-v4-rollout"
-      },
-      "act": {
-        "ar": "يعمل · التالي: HQ-00 CEO",
-        "en": "Running · next: HQ-00 CEO"
-      },
-      "st": "running",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b26",
-      "d": "2026-11-28",
-      "tm": "23:30",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-11 (from HQ-15, v4 merge)",
-        "en": "HQ-11 (from HQ-15, v4 merge)"
-      },
-      "t": {
-        "ar": "bh-permits-check",
-        "en": "bh-permits-check"
-      },
-      "act": {
-        "ar": "تم التسليم · التالي: HQ-10",
-        "en": "Delivered · next: HQ-10"
-      },
-      "st": "delivered",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b129",
-      "d": "2026-11-28",
-      "tm": "23:30",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-14 العقود والتكاليف",
-        "en": "HQ-14 العقود والتكاليف"
-      },
-      "t": {
-        "ar": "hq14-merge-to-hq11",
-        "en": "hq14-merge-to-hq11"
-      },
-      "act": {
-        "ar": "handed · التالي: HQ-11 / HQ-00 CEO",
-        "en": "Handed · next: HQ-11 / HQ-00 CEO"
-      },
-      "st": "handed",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b153",
-      "d": "2026-11-28",
-      "tm": "23:30",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-35 استوديو الكتب الرقمية",
-        "en": "HQ-35 استوديو الكتب الرقمية"
-      },
-      "t": {
-        "ar": "hq35-freeze-v4",
-        "en": "hq35-freeze-v4"
-      },
-      "act": {
-        "ar": "frozen · التالي: HQ-00 CEO",
-        "en": "Frozen · next: HQ-00 CEO"
-      },
-      "st": "frozen",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b155",
-      "d": "2026-11-28",
-      "tm": "23:36",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-22",
-        "en": "HQ-22"
-      },
-      "t": {
-        "ar": "hmk-site-landing-local",
-        "en": "hmk-site-landing-local"
-      },
-      "act": {
-        "ar": "draft · التالي: HQ-95 / CEO → HQ-13 + HQ-06 review",
-        "en": "Draft · next: HQ-95 / CEO → HQ-13 + HQ-06 review"
-      },
-      "st": "draft",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b156",
-      "d": "2026-11-28",
-      "tm": "23:36",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-21 المبيعات",
-        "en": "HQ-21 المبيعات"
-      },
-      "t": {
-        "ar": "hq21-hmk-price-sheet-v1",
-        "en": "hq21-hmk-price-sheet-v1"
-      },
-      "act": {
-        "ar": "منجز · التالي: HQ-95 / CEO",
-        "en": "Done · next: HQ-95 / CEO"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b154",
-      "d": "2026-11-28",
-      "tm": "23:45",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-95 الشراكات",
-        "en": "HQ-95 الشراكات"
-      },
-      "t": {
-        "ar": "hq95-sales-unit-v4",
-        "en": "hq95-sales-unit-v4"
-      },
-      "act": {
-        "ar": "week-1",
-        "en": "Week-1"
-      },
-      "st": "week-1",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b157",
-      "d": "2026-11-29",
-      "tm": "15:39",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "Grok Bot",
-        "en": "Grok Bot"
-      },
-      "t": {
-        "ar": "vladojoinee-applied",
-        "en": "vladojoinee-applied"
-      },
-      "act": {
-        "ar": "منجز",
-        "en": "Done"
-      },
-      "st": "done",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b159",
-      "d": "2026-11-29",
-      "tm": "19:55",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "Grok Bot",
-        "en": "Grok Bot"
-      },
-      "t": {
-        "ar": "quality-upgrade-2026-11",
-        "en": "quality-upgrade-2026-11"
-      },
-      "act": {
-        "ar": "phase",
-        "en": "Phase"
-      },
-      "st": "phase",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b160",
-      "d": "2026-11-29",
-      "tm": "20:30",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "Grok Bot",
-        "en": "Grok Bot"
-      },
-      "t": {
-        "ar": "gulf-agents-v2-design",
-        "en": "gulf-agents-v2-design"
-      },
-      "act": {
-        "ar": "review",
-        "en": "Review"
-      },
-      "st": "review",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "b161",
-      "d": "2026-11-30",
-      "tm": "07:36",
-      "cat": "bot",
-      "type": "bot_delivery",
-      "bot": {
-        "ar": "HQ-01",
-        "en": "HQ-01"
-      },
-      "t": {
-        "ar": "monday-card-2026-11-30",
-        "en": "monday-card-2026-11-30"
-      },
-      "act": {
-        "ar": "card · التالي: HQ-00 CEO",
-        "en": "Card · next: HQ-00 CEO"
-      },
-      "st": "card",
-      "imp": 1,
-      "src": "BOARD.md"
-    },
-    {
-      "id": "tatweer2-1",
-      "d": "2026-12-01",
-      "tm": "00:10",
-      "cat": "comp",
-      "type": "comp_start",
-      "bot": {
-        "ar": "المدير",
-        "en": "CEO"
-      },
-      "c": {
-        "ar": "هاكاثون تطوير 2 · الظفرة",
-        "en": "Tatweer Hackathon 2 · Al Dhafra"
-      },
-      "t": {
-        "ar": "انطلاق البناء والتحديات (19 يوماً)",
-        "en": "Build starts, challenges out (19 days)"
-      },
-      "act": {
-        "ar": "اختيار مكان ومشكلة واحدة",
-        "en": "Pick one place and one problem"
-      },
-      "st": "registered",
-      "imp": 2,
-      "src": "registry/competitions.json"
-    },
-    {
-      "id": "buildhybrid-0",
-      "d": "2026-12-01",
-      "tm": "02:00",
-      "cat": "comp",
-      "type": "comp_deadline",
-      "bot": {
-        "ar": "المدير",
-        "en": "CEO"
-      },
-      "c": {
-        "ar": "#BuildHybridAI 2026",
-        "en": "#BuildHybridAI 2026"
-      },
-      "t": {
-        "ar": "آخر موعد للتسليم",
-        "en": "Submission deadline"
-      },
-      "act": {
-        "ar": "التسليم غير مؤكّد",
-        "en": "Submission not confirmed"
-      },
-      "st": "registered",
-      "imp": 3,
-      "src": "registry/competitions.json"
-    },
-    {
-      "id": "createagents-1",
-      "d": "2026-12-01",
-      "tm": "15:00",
-      "cat": "comp",
-      "type": "comp_round",
-      "bot": {
-        "ar": "المدير",
-        "en": "CEO"
-      },
-      "c": {
-        "ar": "بطولة صناعة وكلاء الذكاء الاصطناعي",
-        "en": "Create AI Agents Championship"
-      },
-      "t": {
-        "ar": "ورشة 2: اختبار الوكيل تحت الضغط",
-        "en": "Workshop 2: test your agent under pressure"
-      },
-      "act": {
-        "ar": "اختياري · 3–5 مساءً",
-        "en": "Optional · 3–5 PM"
-      },
-      "st": "registered",
-      "imp": 3,
-      "src": "registry/competitions.json"
-    },
-    {
-      "id": "fairground-0",
-      "d": "2026-12-02",
-      "tm": "11:59",
-      "cat": "comp",
-      "type": "comp_deadline",
-      "bot": {
-        "ar": "المدير",
-        "en": "CEO"
-      },
-      "c": {
-        "ar": "مسابقة Fairground للرسوم المتحركة (CapCut)",
-        "en": "Fairground Animation Imagination (CapCut)"
-      },
-      "t": {
-        "ar": "آخر موعد لرفع العمل",
-        "en": "Upload deadline"
-      },
-      "act": {
-        "ar": "يحتاج قرارك قبل أي نشر",
-        "en": "Needs your OK before any upload"
-      },
-      "st": "registered",
-      "imp": 3,
-      "src": "registry/competitions.json"
-    },
-    {
-      "id": "createagents-3",
-      "d": "2026-12-04",
-      "tm": "15:00",
-      "cat": "comp",
-      "type": "comp_round",
-      "bot": {
-        "ar": "المدير",
-        "en": "CEO"
-      },
-      "c": {
-        "ar": "بطولة صناعة وكلاء الذكاء الاصطناعي",
-        "en": "Create AI Agents Championship"
-      },
-      "t": {
-        "ar": "اللقاء الأسبوعي للمجتمع 7",
-        "en": "Weekly community catch-up 7"
-      },
-      "act": {
-        "ar": "اختياري · أسئلة وتوجيه",
-        "en": "Optional · questions and guidance"
-      },
-      "st": "registered",
-      "imp": 3,
-      "src": "registry/competitions.json"
-    },
-    {
-      "id": "createagents-2",
-      "d": "2026-12-04",
-      "tm": null,
-      "cat": "comp",
-      "type": "comp_start",
-      "bot": {
-        "ar": "المدير",
-        "en": "CEO"
-      },
-      "c": {
-        "ar": "بطولة صناعة وكلاء الذكاء الاصطناعي",
-        "en": "Create AI Agents Championship"
-      },
-      "t": {
-        "ar": "فتح بوابة التسليم",
-        "en": "Submission portal opens"
-      },
-      "act": {
-        "ar": "تجهيز العرض والفيديو",
-        "en": "Prepare deck and demo video"
-      },
-      "st": "registered",
-      "imp": 2,
-      "src": "registry/competitions.json"
-    },
-    {
-      "id": "fairground-1",
-      "d": "2026-12-04",
-      "tm": null,
-      "cat": "comp",
-      "type": "comp_result",
-      "bot": {
-        "ar": "المدير",
-        "en": "CEO"
-      },
-      "c": {
-        "ar": "مسابقة Fairground للرسوم المتحركة (CapCut)",
-        "en": "Fairground Animation Imagination (CapCut)"
-      },
-      "t": {
-        "ar": "إعلان المتأهلين",
-        "en": "Finalists announced"
-      },
-      "act": {
-        "ar": "متابعة النتيجة",
-        "en": "Check the result"
-      },
-      "st": "registered",
-      "imp": 2,
-      "src": "registry/competitions.json"
-    },
-    {
-      "id": "tatweer2-2",
-      "d": "2026-12-05",
-      "tm": "23:59",
-      "cat": "comp",
-      "type": "comp_round",
-      "bot": {
-        "ar": "المدير",
-        "en": "CEO"
-      },
-      "c": {
-        "ar": "هاكاثون تطوير 2 · الظفرة",
-        "en": "Tatweer Hackathon 2 · Al Dhafra"
-      },
-      "t": {
-        "ar": "نقطة التحقق 1: الفريق والمسار والمشكلة",
-        "en": "Check-in 1: team, track and problem"
-      },
-      "act": {
-        "ar": "الرفع في لوحة المشاركين",
-        "en": "Submit on the dashboard"
-      },
-      "st": "registered",
-      "imp": 3,
-      "src": "registry/competitions.json"
-    },
-    {
-      "id": "deckpixels-0",
-      "d": "2026-12-08",
-      "tm": "01:00",
-      "cat": "comp",
-      "type": "comp_deadline",
-      "bot": {
-        "ar": "المدير",
-        "en": "CEO"
-      },
-      "c": {
-        "ar": "Deck the Pixels · Google × Adobe",
-        "en": "Deck the Pixels · Google × Adobe"
-      },
-      "t": {
-        "ar": "آخر موعد للتسليم",
-        "en": "Submission deadline"
-      },
-      "act": {
-        "ar": "تصميم السترة وبطاقة العيد",
-        "en": "Sweater design and holiday card"
-      },
-      "st": "registered",
-      "imp": 3,
-      "src": "registry/competitions.json"
-    },
-    {
-      "id": "redditgame-0",
-      "d": "2026-12-09",
-      "tm": "06:00",
-      "cat": "comp",
-      "type": "comp_deadline",
-      "bot": {
-        "ar": "المدير",
-        "en": "CEO"
-      },
-      "c": {
-        "ar": "هاكاثون لعبة اليوم من Reddit",
-        "en": "Reddit Game of the Day Hackathon"
-      },
-      "t": {
-        "ar": "آخر موعد للتسليم",
-        "en": "Submission deadline"
-      },
-      "act": {
-        "ar": "لعبة Devvit جاهزة",
-        "en": "Devvit game ready"
-      },
-      "st": "registered",
-      "imp": 3,
-      "src": "registry/competitions.json"
-    },
-    {
-      "id": "tatweer2-3",
-      "d": "2026-12-10",
-      "tm": "23:59",
-      "cat": "comp",
-      "type": "comp_round",
-      "bot": {
-        "ar": "المدير",
-        "en": "CEO"
-      },
-      "c": {
-        "ar": "هاكاثون تطوير 2 · الظفرة",
-        "en": "Tatweer Hackathon 2 · Al Dhafra"
-      },
-      "t": {
-        "ar": "نقطة التحقق 2: الخطة وأول عمل",
-        "en": "Check-in 2: plan and first work"
-      },
-      "act": {
-        "ar": "رفع الخطة وأول نسخة",
-        "en": "Submit plan and first piece of work"
-      },
-      "st": "registered",
-      "imp": 3,
-      "src": "registry/competitions.json"
-    },
-    {
-      "id": "fairground-2",
-      "d": "2026-12-10",
-      "tm": null,
-      "cat": "comp",
-      "type": "comp_result",
-      "bot": {
-        "ar": "المدير",
-        "en": "CEO"
-      },
-      "c": {
-        "ar": "مسابقة Fairground للرسوم المتحركة (CapCut)",
-        "en": "Fairground Animation Imagination (CapCut)"
-      },
-      "t": {
-        "ar": "إعلان الفائزين",
-        "en": "Winners announced"
-      },
-      "act": {
-        "ar": "متابعة النتيجة",
-        "en": "Check the result"
-      },
-      "st": "registered",
-      "imp": 2,
-      "src": "registry/competitions.json"
-    },
-    {
-      "id": "qnx-0",
-      "d": "2026-12-15",
-      "tm": "23:00",
-      "cat": "comp",
-      "type": "comp_deadline",
-      "bot": {
-        "ar": "المدير",
-        "en": "CEO"
-      },
-      "c": {
-        "ar": "هاكاثون QNX العالمي",
-        "en": "QNX Global Hackathon"
-      },
-      "t": {
-        "ar": "آخر موعد للتسليم",
-        "en": "Submission deadline"
-      },
-      "act": {
-        "ar": "مشروع ومقطع عرض",
-        "en": "Project and demo video"
-      },
-      "st": "registered",
-      "imp": 3,
-      "src": "registry/competitions.json"
-    },
-    {
-      "id": "tatweer2-4",
-      "d": "2026-12-15",
-      "tm": "23:59",
-      "cat": "comp",
-      "type": "comp_round",
-      "bot": {
-        "ar": "المدير",
-        "en": "CEO"
-      },
-      "c": {
-        "ar": "هاكاثون تطوير 2 · الظفرة",
-        "en": "Tatweer Hackathon 2 · Al Dhafra"
-      },
-      "t": {
-        "ar": "المرحلة 3: نواة تعمل ومجرّبة مع شخصين",
-        "en": "Milestone 3: working core tested with 2 people"
-      },
-      "act": {
-        "ar": "نجاح أو رسوب · اختبار مع شخصين",
-        "en": "Pass or fail · test with 2 real people"
-      },
-      "st": "registered",
-      "imp": 3,
-      "src": "registry/competitions.json"
-    },
-    {
-      "id": "tatweer2-5",
-      "d": "2026-12-19",
-      "tm": "23:59",
-      "cat": "comp",
-      "type": "comp_deadline",
-      "bot": {
-        "ar": "المدير",
-        "en": "CEO"
-      },
-      "c": {
-        "ar": "هاكاثون تطوير 2 · الظفرة",
-        "en": "Tatweer Hackathon 2 · Al Dhafra"
-      },
-      "t": {
-        "ar": "التسليم النهائي: نسخة تعمل وعرض وفيديو",
-        "en": "Final submission: MVP, deck and demo video"
-      },
-      "act": {
-        "ar": "مستودع GitHub · فيديو 3 دقائق · 8 شرائح",
-        "en": "GitHub repo · 3-min video · 8-slide deck"
-      },
-      "st": "registered",
-      "imp": 3,
-      "src": "registry/competitions.json"
-    },
-    {
-      "id": "codegeist-0",
-      "d": "2026-12-23",
-      "tm": "00:00",
-      "cat": "comp",
-      "type": "comp_deadline",
-      "bot": {
-        "ar": "المدير",
-        "en": "CEO"
-      },
-      "c": {
-        "ar": "Codegeist 2026 · Atlassian",
-        "en": "Codegeist 2026 · Atlassian"
-      },
-      "t": {
-        "ar": "آخر موعد للتسليم",
-        "en": "Submission deadline"
-      },
-      "act": {
-        "ar": "تطبيق Forge وفيديو",
-        "en": "Forge app and video"
-      },
-      "st": "registered",
-      "imp": 3,
-      "src": "registry/competitions.json"
-    },
-    {
-      "id": "tatweer2-6",
-      "d": "2026-12-23",
-      "tm": null,
-      "cat": "comp",
-      "type": "comp_result",
-      "bot": {
-        "ar": "المدير",
-        "en": "CEO"
-      },
-      "c": {
-        "ar": "هاكاثون تطوير 2 · الظفرة",
-        "en": "Tatweer Hackathon 2 · Al Dhafra"
-      },
-      "t": {
-        "ar": "نهاية مراجعة اللجنة (21–23 ديسمبر)",
-        "en": "Committee review ends (21–23 Dec)"
-      },
-      "act": {
-        "ar": "انتظار قائمة أفضل 10",
-        "en": "Wait for the top-10 list"
-      },
-      "st": "registered",
-      "imp": 2,
-      "src": "registry/competitions.json"
-    },
-    {
-      "id": "tatweer2-7",
-      "d": "2026-12-26",
-      "tm": null,
-      "cat": "comp",
-      "type": "comp_result",
-      "bot": {
-        "ar": "المدير",
-        "en": "CEO"
-      },
-      "c": {
-        "ar": "هاكاثون تطوير 2 · الظفرة",
-        "en": "Tatweer Hackathon 2 · Al Dhafra"
-      },
-      "t": {
-        "ar": "النهائيات في ليوا · مسار المجتمع",
-        "en": "Finals in Liwa · Community track"
-      },
-      "act": {
-        "ar": "للمتأهلين فقط · عرض مباشر",
-        "en": "Finalists only · live demo"
-      },
-      "st": "registered",
-      "imp": 2,
-      "src": "registry/competitions.json"
-    },
-    {
-      "id": "createagents-4",
-      "d": "2027-01-04",
-      "tm": "23:59",
-      "cat": "comp",
-      "type": "comp_deadline",
-      "bot": {
-        "ar": "المدير",
-        "en": "CEO"
-      },
-      "c": {
-        "ar": "بطولة صناعة وكلاء الذكاء الاصطناعي",
-        "en": "Create AI Agents Championship"
-      },
-      "t": {
-        "ar": "آخر موعد للتسليم",
-        "en": "Submission deadline"
-      },
-      "act": {
-        "ar": "نموذج أولي + عرض + فيديو",
-        "en": "Prototype, pitch deck and demo video"
-      },
-      "st": "registered",
-      "imp": 3,
-      "src": "registry/competitions.json"
-    },
-    {
-      "id": "chroma2-0",
-      "d": "2027-01-08",
-      "tm": "11:45",
-      "cat": "comp",
-      "type": "comp_deadline",
-      "bot": {
-        "ar": "المدير",
-        "en": "CEO"
-      },
-      "c": {
-        "ar": "جوائز Chroma الموسم 2",
-        "en": "Chroma Awards Season 2"
-      },
-      "t": {
-        "ar": "آخر موعد للتسليم",
-        "en": "Submission deadline"
-      },
-      "act": {
-        "ar": "تجهيز العمل قبل الموعد",
-        "en": "Prepare the entry before the deadline"
-      },
-      "st": "registered",
-      "imp": 3,
-      "src": "registry/competitions.json"
-    },
-    {
-      "id": "chroma2-1",
-      "d": "2027-02-11",
-      "tm": null,
-      "cat": "comp",
-      "type": "comp_result",
-      "bot": {
-        "ar": "المدير",
-        "en": "CEO"
-      },
-      "c": {
-        "ar": "جوائز Chroma الموسم 2",
-        "en": "Chroma Awards Season 2"
-      },
-      "t": {
-        "ar": "بث إعلان الفائزين (تقريبي)",
-        "en": "Winners livestream (approx.)"
-      },
-      "act": {
-        "ar": "متابعة النتيجة",
-        "en": "Check the result"
-      },
-      "st": "registered",
-      "imp": 2,
-      "src": "registry/competitions.json"
-    },
-    {
-      "id": "bm-0",
-      "d": "2027-03-02",
-      "tm": null,
-      "cat": "bot",
-      "type": "bot_due",
-      "bot": {
-        "ar": "متجر Shopify",
-        "en": "Shopify store"
-      },
-      "t": {
-        "ar": "انتهاء سعر Shopify الترويجي",
-        "en": "Shopify promo price ends"
-      },
-      "act": {
-        "ar": "يصبح 32 دولاراً شهرياً · قرّر قبله",
-        "en": "Becomes USD 32/month · decide before"
-      },
-      "st": "due",
-      "imp": 2,
-      "src": "registry/competitions.json"
-    },
-    {
-      "id": "createagents-5",
-      "d": "2027-05-06",
-      "tm": null,
-      "cat": "comp",
-      "type": "comp_result",
-      "bot": {
-        "ar": "المدير",
-        "en": "CEO"
-      },
-      "c": {
-        "ar": "بطولة صناعة وكلاء الذكاء الاصطناعي",
-        "en": "Create AI Agents Championship"
-      },
-      "t": {
-        "ar": "النهائي الكبير في دبي",
-        "en": "Grand Finale in Dubai"
-      },
-      "act": {
-        "ar": "12 متأهلاً · 4 فئات",
-        "en": "12 finalists · 4 categories"
-      },
-      "st": "registered",
-      "imp": 2,
-      "src": "registry/competitions.json"
-    }
-  ],
-  "routines": [
-    {
-      "id": "r0",
-      "bot": {
-        "ar": "المدير",
-        "en": "CEO"
-      },
-      "t": {
-        "ar": "التطور اليومي",
-        "en": "Daily evolution"
-      },
-      "rule": "daily",
-      "dow": null,
-      "tm": "07:30",
-      "st": "up",
-      "since": null,
-      "when": {
-        "ar": "يومي 7:30",
-        "en": "Daily 7:30"
-      },
-      "note": {
-        "ar": "",
-        "en": ""
-      },
-      "imp": 1
-    },
-    {
-      "id": "r1",
-      "bot": {
-        "ar": "الأسواق - HMK",
-        "en": "Markets - HMK"
-      },
-      "t": {
-        "ar": "التداول التجريبي الحلال",
-        "en": "Halal paper trading"
-      },
-      "rule": "daily",
-      "dow": null,
-      "tm": "08:00",
-      "st": "hold",
-      "since": "2026-11-17",
-      "when": {
-        "ar": "يومي 8:00",
-        "en": "Daily 8:00"
-      },
-      "note": {
-        "ar": "موقوف 17 نوفمبر",
-        "en": "Paused 17 Nov"
-      },
-      "imp": 1
-    },
-    {
-      "id": "r2",
-      "bot": {
-        "ar": "الأسواق - HMK",
-        "en": "Markets - HMK"
-      },
-      "t": {
-        "ar": "ملخص TradingView",
-        "en": "TradingView brief"
-      },
-      "rule": "weekly",
-      "dow": [
-        1,
-        2,
-        3,
-        4,
-        5
-      ],
-      "tm": "08:30",
-      "st": "hold",
-      "since": "2026-11-17",
-      "when": {
-        "ar": "أيام العمل 8:30",
-        "en": "Weekdays 8:30"
-      },
-      "note": {
-        "ar": "موقوف 17 نوفمبر",
-        "en": "Paused 17 Nov"
-      },
-      "imp": 1
-    },
-    {
-      "id": "r3",
-      "bot": {
-        "ar": "المدير",
-        "en": "CEO"
-      },
-      "t": {
-        "ar": "التقرير اليومي للمشاريع",
-        "en": "Daily projects report"
-      },
-      "rule": "daily",
-      "dow": null,
-      "tm": "09:00",
-      "st": "up",
-      "since": null,
-      "when": {
-        "ar": "يومي 9:00",
-        "en": "Daily 9:00"
-      },
-      "note": {
-        "ar": "",
-        "en": ""
-      },
-      "imp": 1
-    },
-    {
-      "id": "r4",
-      "bot": {
-        "ar": "المدير",
-        "en": "CEO"
-      },
-      "t": {
-        "ar": "أفكار الفرص الأسبوعية",
-        "en": "Weekly opportunity ideas"
-      },
-      "rule": "weekly",
-      "dow": [
-        0
-      ],
-      "tm": "13:30",
-      "st": "up",
-      "since": null,
-      "when": {
-        "ar": "الأحد 13:30",
-        "en": "Sun 13:30"
-      },
-      "note": {
-        "ar": "",
-        "en": ""
-      },
-      "imp": 2
-    },
-    {
-      "id": "r5",
-      "bot": {
-        "ar": "المدير",
-        "en": "CEO"
-      },
-      "t": {
-        "ar": "فحص الجودة الأسبوعي",
-        "en": "Weekly quality check"
-      },
-      "rule": "weekly",
-      "dow": [
-        5
-      ],
-      "tm": "17:30",
-      "st": "up",
-      "since": null,
-      "when": {
-        "ar": "الجمعة 17:30",
-        "en": "Fri 17:30"
-      },
-      "note": {
-        "ar": "لم يعمل بعد",
-        "en": "Never run yet"
-      },
-      "imp": 2
-    },
-    {
-      "id": "r6",
-      "bot": {
-        "ar": "المدير",
-        "en": "CEO"
-      },
-      "t": {
-        "ar": "المراجعة الأسبوعية",
-        "en": "Weekly review"
-      },
-      "rule": "weekly",
-      "dow": [
-        5
-      ],
-      "tm": "18:00",
-      "st": "up",
-      "since": null,
-      "when": {
-        "ar": "الجمعة 18:00",
-        "en": "Fri 18:00"
-      },
-      "note": {
-        "ar": "",
-        "en": ""
-      },
-      "imp": 2
-    },
-    {
-      "id": "r7",
-      "bot": {
-        "ar": "المدير",
-        "en": "CEO"
-      },
-      "t": {
-        "ar": "نشر IQRA اليومي",
-        "en": "Daily IQRA publish"
-      },
-      "rule": "daily",
-      "dow": null,
-      "tm": "18:00",
-      "st": "up",
-      "since": null,
-      "when": {
-        "ar": "يومي 18:00",
-        "en": "Daily 18:00"
-      },
-      "note": {
-        "ar": "",
-        "en": ""
-      },
-      "imp": 1
-    },
-    {
-      "id": "r8",
-      "bot": {
-        "ar": "Bridge Bot",
-        "en": "Bridge Bot"
-      },
-      "t": {
-        "ar": "Bridge Bot",
-        "en": "Bridge Bot"
-      },
-      "rule": "other",
-      "dow": null,
-      "tm": null,
-      "st": "up",
-      "since": null,
-      "when": {
-        "ar": "عند ورود طلب",
-        "en": "On request"
-      },
-      "note": {
-        "ar": "",
-        "en": ""
-      },
-      "imp": 1
-    },
-    {
-      "id": "r9",
-      "bot": {
-        "ar": "فاهم",
-        "en": "FAHEM"
-      },
-      "t": {
-        "ar": "مراقب فاهم",
-        "en": "FAHEM monitor"
-      },
-      "rule": "other",
-      "dow": null,
-      "tm": null,
-      "st": "hold",
-      "since": "2026-11-16",
-      "when": {
-        "ar": "كل 4 ساعات من 7 إلى 23",
-        "en": "Every 4 hours, 7–23"
-      },
-      "note": {
-        "ar": "موقوف 16 نوفمبر",
-        "en": "Stopped 16 Nov"
-      },
-      "imp": 1
-    },
-    {
-      "id": "r10",
-      "bot": {
-        "ar": "فاهم",
-        "en": "FAHEM"
-      },
-      "t": {
-        "ar": "طابور فاهم الموحد",
-        "en": "FAHEM unified queue"
-      },
-      "rule": "other",
-      "dow": null,
-      "tm": null,
-      "st": "hold",
-      "since": "2026-11-16",
-      "when": {
-        "ar": "متكرر",
-        "en": "Recurring"
-      },
-      "note": {
-        "ar": "موقوف 16 نوفمبر",
-        "en": "Stopped 16 Nov"
-      },
-      "imp": 1
-    },
-    {
-      "id": "r11",
-      "bot": {
-        "ar": "فاهم",
-        "en": "FAHEM"
-      },
-      "t": {
-        "ar": "حارس السكربت كل ساعة",
-        "en": "Hourly script guard"
-      },
-      "rule": "other",
-      "dow": null,
-      "tm": null,
-      "st": "hold",
-      "since": null,
-      "when": {
-        "ar": "كل ساعة",
-        "en": "Hourly"
-      },
-      "note": {
-        "ar": "موقوف",
-        "en": "Paused"
-      },
-      "imp": 1
-    },
-    {
-      "id": "r12",
-      "bot": {
-        "ar": "فاهم",
-        "en": "FAHEM"
-      },
-      "t": {
-        "ar": "طابور NotebookLM",
-        "en": "NotebookLM queue"
-      },
-      "rule": "other",
-      "dow": null,
-      "tm": null,
-      "st": "hold",
-      "since": null,
-      "when": {
-        "ar": "متكرر",
-        "en": "Recurring"
-      },
-      "note": {
-        "ar": "موقوف",
-        "en": "Paused"
-      },
-      "imp": 1
-    }
-  ],
-  "decisions": [
-    {
-      "id": "d7877e4f227",
-      "t": {
-        "ar": "اختيار أول تطبيق للنشر",
-        "en": "Choose the first app to publish"
-      },
-      "due": null,
-      "kind": "waiting",
-      "src": {
-        "ar": "بانتظار قرارك",
-        "en": "Awaiting your decision"
-      },
-      "since": "2026-12-02"
-    },
-    {
-      "id": "d07c5e9ce0d",
-      "t": {
-        "ar": "فحص وتثبيت النسخ التجريبية الجديدة",
-        "en": "Scan and install the new debug builds"
-      },
-      "due": null,
-      "kind": "waiting",
-      "src": {
-        "ar": "بانتظار قرارك",
-        "en": "Awaiting your decision"
-      },
-      "since": "2026-12-02"
-    },
-    {
-      "id": "db7ae393772",
-      "t": {
-        "ar": "موعد Google Play قرابة 28 نوفمبر",
-        "en": "Google Play date around 28 November"
-      },
-      "due": null,
-      "kind": "waiting",
-      "src": {
-        "ar": "بانتظار قرارك",
-        "en": "Awaiting your decision"
-      },
-      "since": "2026-12-02"
-    },
-    {
-      "id": "dfee65bd198",
-      "t": {
-        "ar": "قرار إنارة KNX/DALI",
-        "en": "KNX/DALI lighting decision"
-      },
-      "due": null,
-      "kind": "waiting",
-      "src": {
-        "ar": "بانتظار قرارك",
-        "en": "Awaiting your decision"
-      },
-      "since": "2026-12-02"
-    },
-    {
-      "id": "d2d3b67124e",
-      "t": {
-        "ar": "ميزانية متجر Shopify",
-        "en": "Shopify store budget"
-      },
-      "due": null,
-      "kind": "waiting",
-      "src": {
-        "ar": "بانتظار قرارك",
-        "en": "Awaiting your decision"
-      },
-      "since": "2026-12-02"
-    },
-    {
-      "id": "d6cd6913751",
-      "t": {
-        "ar": "قائمة تنظيف الصندوق",
-        "en": "Box cleanup list"
-      },
-      "due": null,
-      "kind": "waiting",
-      "src": {
-        "ar": "بانتظار قرارك",
-        "en": "Awaiting your decision"
-      },
-      "since": "2026-12-02"
-    },
-    {
-      "id": "dbdc6f1dedc",
-      "t": {
-        "ar": "box-runner-restart",
-        "en": "box-runner-restart"
-      },
-      "note": {
-        "ar": "done (FAHEM autostart blocked pending OK)",
-        "en": "done (FAHEM autostart blocked pending OK)"
-      },
-      "due": "2026-11-23",
-      "kind": "board",
-      "src": {
-        "ar": "لوحة المهام",
-        "en": "Task board"
-      },
-      "since": "2026-11-20"
-    },
-    {
-      "id": "df69fe6e3dd",
-      "t": {
-        "ar": "newpc-docker-power",
-        "en": "newpc-docker-power"
-      },
-      "note": {
-        "ar": "partial: power done; Docker needs VM Platform + reboot",
-        "en": "partial: power done; Docker needs VM Platform + reboot"
-      },
-      "due": "2026-11-23",
-      "kind": "board",
-      "src": {
-        "ar": "لوحة المهام",
-        "en": "Task board"
-      },
-      "since": "2026-11-20"
-    },
-    {
-      "id": "d9227e62d2d",
-      "t": {
-        "ar": "box-pc-ollama",
-        "en": "box-pc-ollama"
-      },
-      "note": {
-        "ar": "partial: PC side ok over tailnet; box blocked at platform proxy",
-        "en": "partial: PC side ok over tailnet; box blocked at platform proxy"
-      },
-      "due": "2026-11-23",
-      "kind": "board",
-      "src": {
-        "ar": "لوحة المهام",
-        "en": "Task board"
-      },
-      "since": "2026-11-20"
-    },
-    {
-      "id": "db836daa491",
-      "t": {
-        "ar": "usage-push-hmk-play",
-        "en": "usage-push-hmk-play"
-      },
-      "note": {
-        "ar": "partial: drafts done; needs name, targetSdk 36 OK, demo-data build",
-        "en": "partial: drafts done; needs name, targetSdk 36 OK, demo-data build"
-      },
-      "due": "2026-11-23",
-      "kind": "board",
-      "src": {
-        "ar": "لوحة المهام",
-        "en": "Task board"
-      },
-      "since": "2026-11-20"
-    },
-    {
-      "id": "d5c29519edc",
-      "t": {
-        "ar": "gov-services-intake",
-        "en": "gov-services-intake"
-      },
-      "note": {
-        "ar": "open (tracker.md built)",
-        "en": "open (tracker.md built)"
-      },
-      "due": "2026-11-24",
-      "kind": "board",
-      "src": {
-        "ar": "لوحة المهام",
-        "en": "Task board"
-      },
-      "since": "2026-11-21"
-    },
-    {
-      "id": "d986be5ac45",
-      "t": {
-        "ar": "hmk-1.16u-today-at-home",
-        "en": "hmk-1.16u-today-at-home"
-      },
-      "note": {
-        "ar": "built: 1.16u vc54 commit 1c1aa63 (not pushed), APK sha256 …6667; no-scroll 0 bad both sizes AR, 0 cut rows; scan NOT don",
-        "en": "built: 1.16u vc54 commit 1c1aa63 (not pushed), APK sha256 …6667; no-scroll 0 bad both sizes AR, 0 cut rows; scan NOT don"
-      },
-      "due": "2026-11-24",
-      "kind": "board",
-      "src": {
-        "ar": "لوحة المهام",
-        "en": "Task board"
-      },
-      "since": "2026-11-21"
-    },
-    {
-      "id": "dd94783e622",
-      "t": {
-        "ar": "hmk-play-org-account-trigger",
-        "en": "hmk-play-org-account-trigger"
-      },
-      "note": {
-        "ar": "in-progress (usage routine)",
-        "en": "in-progress (usage routine)"
-      },
-      "due": "2026-11-25",
-      "kind": "board",
-      "src": {
-        "ar": "لوحة المهام",
-        "en": "Task board"
-      },
-      "since": "2026-11-22"
-    },
-    {
-      "id": "d41ce67cb84",
-      "t": {
-        "ar": "wasmi-rc3.7-prescan",
-        "en": "wasmi-rc3.7-prescan"
-      },
-      "note": {
-        "ar": "done: 1.0.0-rc3.7 vc2 APK SHA-256 …; local official-detector pre-check OK (0 findings); official scan NOT run (need Hama",
-        "en": "done: 1.0.0-rc3.7 vc2 APK SHA-256 …; local official-detector pre-check OK (0 findings); official scan NOT run (need Hama"
-      },
-      "due": "2026-11-25",
-      "kind": "board",
-      "src": {
-        "ar": "لوحة المهام",
-        "en": "Task board"
-      },
-      "since": "2026-11-22"
-    },
-    {
-      "id": "d5bef4c78d8",
-      "t": {
-        "ar": "quality-upgrade-2026-11",
-        "en": "quality-upgrade-2026-11"
-      },
-      "note": {
-        "ar": "phase 1 done: audit 23 products, top3 Gulf agents AI Local site, 5 quick wins (handoffs)",
-        "en": "phase 1 done: audit 23 products, top3 Gulf agents AI Local site, 5 quick wins (handoffs)"
-      },
-      "due": "2026-12-02",
-      "kind": "board",
-      "src": {
-        "ar": "لوحة المهام",
-        "en": "Task board"
-      },
-      "since": "2026-11-29"
-    },
-    {
-      "id": "dd7cd63e919",
-      "t": {
-        "ar": "gulf-agents-v2-design",
-        "en": "gulf-agents-v2-design"
-      },
-      "note": {
-        "ar": "review: HMK B2B kit v1.1 + Gulf agents landing v2 & WhatsApp-style demo v2, voice note, Figma 4 frames; score 69→72→88 (",
-        "en": "review: HMK B2B kit v1.1 + Gulf agents landing v2 & WhatsApp-style demo v2, voice note, Figma 4 frames; score 69→72→88 ("
-      },
-      "due": "2026-12-02",
-      "kind": "board",
-      "src": {
-        "ar": "لوحة المهام",
-        "en": "Task board"
-      },
-      "since": "2026-11-29"
-    },
-    {
-      "id": "de3464012cc",
-      "t": {
-        "ar": "مسابقة Fairground للرسوم المتحركة (CapCut): آخر موعد لرفع العمل",
-        "en": "Fairground Animation Imagination (CapCut): Upload deadline"
-      },
-      "note": {
-        "ar": "يحتاج قرارك قبل أي نشر",
-        "en": "Needs your OK before any upload"
-      },
-      "due": "2026-12-02",
-      "tm": "11:59",
-      "kind": "event",
-      "src": {
-        "ar": "التقويم",
-        "en": "Calendar"
-      },
-      "since": "2026-12-02"
-    }
-  ],
-  "sources": [
-    "registry/competitions.json",
-    "team-usage.json rhythm",
-    "BOARD.md",
-    "hmk-view.json",
-    "decisions: waiting + BOARD next-owner + events needing your OK"
-  ]
+"built": "2026-12-02 11:31",
+"tz": "Asia/Dubai",
+"window_from": "2026-11-02",
+"counts": {
+"bot_delivery": 176,
+"comp_start": 4,
+"comp_deadline": 9,
+"comp_round": 5,
+"comp_result": 6,
+"bot_due": 1,
+"routines_plotted": 8,
+"routines_listed_only": 5
+},
+"events": [
+{
+"id": "w0-0",
+"d": "2026-11-16",
+"tm": null,
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الفريق",
+"en": "Team"
+},
+"t": {
+"ar": "HMK 1.16i عدّى الفحص",
+"en": "HMK 1.16i passed the scan"
+},
+"act": {
+"ar": "إنجاز",
+"en": "Win"
+},
+"st": "done",
+"imp": 1,
+"src": "hmk-view.json wins"
+},
+{
+"id": "w0-1",
+"d": "2026-11-16",
+"tm": null,
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الفريق",
+"en": "Team"
+},
+"t": {
+"ar": "HMK 1.16j عدّى الفحص",
+"en": "HMK 1.16j passed the scan"
+},
+"act": {
+"ar": "إنجاز",
+"en": "Win"
+},
+"st": "done",
+"imp": 1,
+"src": "hmk-view.json wins"
+},
+{
+"id": "w1-0",
+"d": "2026-11-17",
+"tm": null,
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الفريق",
+"en": "Team"
+},
+"t": {
+"ar": "HMK 1.16n عدّى الفحص",
+"en": "HMK 1.16n passed the scan"
+},
+"act": {
+"ar": "إنجاز",
+"en": "Win"
+},
+"st": "done",
+"imp": 1,
+"src": "hmk-view.json wins"
+},
+{
+"id": "w1-1",
+"d": "2026-11-17",
+"tm": null,
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الفريق",
+"en": "Team"
+},
+"t": {
+"ar": "11 مهارة موثّقة مثبّتة أو محدّثة",
+"en": "11 verified skills installed or updated"
+},
+"act": {
+"ar": "إنجاز",
+"en": "Win"
+},
+"st": "done",
+"imp": 1,
+"src": "hmk-view.json wins"
+},
+{
+"id": "w2-0",
+"d": "2026-11-18",
+"tm": null,
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الفريق",
+"en": "Team"
+},
+"t": {
+"ar": "4 مهارات خاصة للفريق",
+"en": "4 custom team skills built"
+},
+"act": {
+"ar": "إنجاز",
+"en": "Win"
+},
+"st": "done",
+"imp": 1,
+"src": "hmk-view.json wins"
+},
+{
+"id": "w2-1",
+"d": "2026-11-18",
+"tm": null,
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الفريق",
+"en": "Team"
+},
+"t": {
+"ar": "تقرير المشاريع يقرأ البطاقات مباشرة",
+"en": "Projects report reads the cards live"
+},
+"act": {
+"ar": "إنجاز",
+"en": "Win"
+},
+"st": "done",
+"imp": 1,
+"src": "hmk-view.json wins"
+},
+{
+"id": "w3-0",
+"d": "2026-11-19",
+"tm": null,
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الفريق",
+"en": "Team"
+},
+"t": {
+"ar": "تجهيز أدوات ذكاء اصطناعي مجانية على الجهاز الرئيسي",
+"en": "Free AI tools prepared on the main PC"
+},
+"act": {
+"ar": "إنجاز",
+"en": "Win"
+},
+"st": "done",
+"imp": 1,
+"src": "hmk-view.json wins"
+},
+{
+"id": "w3-1",
+"d": "2026-11-19",
+"tm": null,
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الفريق",
+"en": "Team"
+},
+"t": {
+"ar": "صفحة مقارنة إعداد العمل قبل وبعد الجهاز الجديد",
+"en": "Work-setup before-and-after page for the new PC"
+},
+"act": {
+"ar": "إنجاز",
+"en": "Win"
+},
+"st": "done",
+"imp": 1,
+"src": "hmk-view.json wins"
+},
+{
+"id": "b6",
+"d": "2026-11-20",
+"tm": "20:15",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "التشغيل والأتمتة Shopify",
+"en": "التشغيل والأتمتة Shopify"
+},
+"t": {
+"ar": "shopify-ops-free-prep",
+"en": "shopify-ops-free-prep"
+},
+"act": {
+"ar": "تم التسليم · التالي: متجر Shopify",
+"en": "Delivered · next: متجر Shopify"
+},
+"st": "delivered",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b7",
+"d": "2026-11-20",
+"tm": "20:15",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "النمو والتسويق Shopify",
+"en": "النمو والتسويق Shopify"
+},
+"t": {
+"ar": "shopify-growth-free-seo",
+"en": "shopify-growth-free-seo"
+},
+"act": {
+"ar": "تم التسليم · التالي: متجر Shopify",
+"en": "Delivered · next: متجر Shopify"
+},
+"st": "delivered",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b8",
+"d": "2026-11-20",
+"tm": "20:15",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "المالية والتحصيل Shopify",
+"en": "المالية والتحصيل Shopify"
+},
+"t": {
+"ar": "shopify-finance-free-prep",
+"en": "shopify-finance-free-prep"
+},
+"act": {
+"ar": "تم التسليم · التالي: متجر Shopify",
+"en": "Delivered · next: متجر Shopify"
+},
+"st": "delivered",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b9",
+"d": "2026-11-20",
+"tm": "20:15",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "Grok Bot",
+"en": "Grok Bot"
+},
+"t": {
+"ar": "tools-tuneup-2026-11-20",
+"en": "tools-tuneup-2026-11-20"
+},
+"act": {
+"ar": "منجز",
+"en": "Done"
+},
+"st": "done",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b10",
+"d": "2026-11-20",
+"tm": "20:30",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "Grok Bot",
+"en": "Grok Bot"
+},
+"t": {
+"ar": "box-runner-restart",
+"en": "box-runner-restart"
+},
+"act": {
+"ar": "منجز",
+"en": "Done"
+},
+"st": "done",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b11",
+"d": "2026-11-20",
+"tm": "20:30",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "Grok Bot",
+"en": "Grok Bot"
+},
+"t": {
+"ar": "newpc-docker-power",
+"en": "newpc-docker-power"
+},
+"act": {
+"ar": "جزئي",
+"en": "Partial"
+},
+"st": "partial",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b12",
+"d": "2026-11-20",
+"tm": "20:30",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "Grok Bot",
+"en": "Grok Bot"
+},
+"t": {
+"ar": "box-pc-ollama",
+"en": "box-pc-ollama"
+},
+"act": {
+"ar": "جزئي",
+"en": "Partial"
+},
+"st": "partial",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b13",
+"d": "2026-11-20",
+"tm": "20:45",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "Grok Bot",
+"en": "Grok Bot"
+},
+"t": {
+"ar": "excel-ideas-2026-11-20",
+"en": "excel-ideas-2026-11-20"
+},
+"act": {
+"ar": "منجز",
+"en": "Done"
+},
+"st": "done",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b23",
+"d": "2026-11-20",
+"tm": "21:35",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "مراجع التصميم",
+"en": "مراجع التصميم"
+},
+"t": {
+"ar": "bh-sd01-design-review",
+"en": "bh-sd01-design-review"
+},
+"act": {
+"ar": "تم التسليم",
+"en": "Delivered"
+},
+"st": "delivered",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b24",
+"d": "2026-11-20",
+"tm": "21:35",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الهندسة",
+"en": "الهندسة"
+},
+"t": {
+"ar": "bh-site-roof-eng",
+"en": "bh-site-roof-eng"
+},
+"act": {
+"ar": "تم التسليم",
+"en": "Delivered"
+},
+"st": "delivered",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b27",
+"d": "2026-11-20",
+"tm": "21:35",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "التصميم الداخلي",
+"en": "التصميم الداخلي"
+},
+"t": {
+"ar": "bh-sd01-extend-rooms",
+"en": "bh-sd01-extend-rooms"
+},
+"act": {
+"ar": "تم التسليم",
+"en": "Delivered"
+},
+"st": "delivered",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b5",
+"d": "2026-11-20",
+"tm": "21:51",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "Grok Bot",
+"en": "Grok Bot"
+},
+"t": {
+"ar": "accessibility-audit-co",
+"en": "accessibility-audit-co"
+},
+"act": {
+"ar": "منجز · التالي: CEO",
+"en": "Done · next: CEO"
+},
+"st": "done",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b28",
+"d": "2026-11-20",
+"tm": "21:51",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "البحث والأخبار",
+"en": "البحث والأخبار"
+},
+"t": {
+"ar": "research-backlog-2026-11-20",
+"en": "research-backlog-2026-11-20"
+},
+"act": {
+"ar": "منجز · التالي: CEO",
+"en": "Done · next: CEO"
+},
+"st": "done",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b30",
+"d": "2026-11-20",
+"tm": "22:05",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "Grok Bot",
+"en": "Grok Bot"
+},
+"t": {
+"ar": "usage-push-2026-11-20",
+"en": "usage-push-2026-11-20"
+},
+"act": {
+"ar": "منجز",
+"en": "Done"
+},
+"st": "done",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b31",
+"d": "2026-11-20",
+"tm": "22:05",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "Grok Bot",
+"en": "Grok Bot"
+},
+"t": {
+"ar": "usage-push-hmk-play",
+"en": "usage-push-hmk-play"
+},
+"act": {
+"ar": "جزئي",
+"en": "Partial"
+},
+"st": "partial",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b32",
+"d": "2026-11-20",
+"tm": "22:05",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "Grok Bot",
+"en": "Grok Bot"
+},
+"t": {
+"ar": "usage-push-capacitor-apks",
+"en": "usage-push-capacitor-apks"
+},
+"act": {
+"ar": "منجز",
+"en": "Done"
+},
+"st": "done",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b15",
+"d": "2026-11-20",
+"tm": "23:49",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "Grok Bot",
+"en": "Grok Bot"
+},
+"t": {
+"ar": "scout-ollama-newpc",
+"en": "scout-ollama-newpc"
+},
+"act": {
+"ar": "منجز",
+"en": "Done"
+},
+"st": "done",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b16",
+"d": "2026-11-20",
+"tm": "23:49",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "Grok Bot",
+"en": "Grok Bot"
+},
+"t": {
+"ar": "scout-hermes-agent-browser",
+"en": "scout-hermes-agent-browser"
+},
+"act": {
+"ar": "منجز · التالي: CEO",
+"en": "Done · next: CEO"
+},
+"st": "done",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b17",
+"d": "2026-11-20",
+"tm": "23:49",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "Grok Bot",
+"en": "Grok Bot"
+},
+"t": {
+"ar": "find-skills-adapted",
+"en": "find-skills-adapted"
+},
+"act": {
+"ar": "منجز · التالي: CEO",
+"en": "Done · next: CEO"
+},
+"st": "done",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b18",
+"d": "2026-11-20",
+"tm": "23:49",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "Grok Bot",
+"en": "Grok Bot"
+},
+"t": {
+"ar": "shopify-scout-noon-prices",
+"en": "shopify-scout-noon-prices"
+},
+"act": {
+"ar": "تم التسليم · التالي: متجر Shopify",
+"en": "Delivered · next: متجر Shopify"
+},
+"st": "delivered",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "w4-0",
+"d": "2026-11-20",
+"tm": null,
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الفريق",
+"en": "Team"
+},
+"t": {
+"ar": "HMK 1.16q تحديث مباشر وعدّى الفحص",
+"en": "HMK 1.16q live refresh passed the scan"
+},
+"act": {
+"ar": "إنجاز",
+"en": "Win"
+},
+"st": "done",
+"imp": 1,
+"src": "hmk-view.json wins"
+},
+{
+"id": "w4-1",
+"d": "2026-11-20",
+"tm": null,
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الفريق",
+"en": "Team"
+},
+"t": {
+"ar": "HMK 1.16r زر أضف المهارة وعدّى الفحص",
+"en": "HMK 1.16r Add-skill passed the scan"
+},
+"act": {
+"ar": "إنجاز",
+"en": "Win"
+},
+"st": "done",
+"imp": 1,
+"src": "hmk-view.json wins"
+},
+{
+"id": "w4-2",
+"d": "2026-11-20",
+"tm": null,
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الفريق",
+"en": "Team"
+},
+"t": {
+"ar": "20 مهارة من ECC ومهارة ذوق التصميم في المكتبة",
+"en": "20 ECC skills and taste-skill added to the library"
+},
+"act": {
+"ar": "إنجاز",
+"en": "Win"
+},
+"st": "done",
+"imp": 1,
+"src": "hmk-view.json wins"
+},
+{
+"id": "w4-3",
+"d": "2026-11-20",
+"tm": null,
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الفريق",
+"en": "Team"
+},
+"t": {
+"ar": "هيرمس مربوط ومعزول في دوكر مع طرفية",
+"en": "Hermes connected, isolated in Docker, with a terminal"
+},
+"act": {
+"ar": "إنجاز",
+"en": "Win"
+},
+"st": "done",
+"imp": 1,
+"src": "hmk-view.json wins"
+},
+{
+"id": "b33",
+"d": "2026-11-21",
+"tm": "00:55",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "Grok Bot",
+"en": "Grok Bot"
+},
+"t": {
+"ar": "scout2-gateway-refresh",
+"en": "scout2-gateway-refresh"
+},
+"act": {
+"ar": "منجز · التالي: CEO",
+"en": "Done · next: CEO"
+},
+"st": "done",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b34",
+"d": "2026-11-21",
+"tm": "00:55",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "Grok Bot",
+"en": "Grok Bot"
+},
+"t": {
+"ar": "scout2-skills-staged",
+"en": "scout2-skills-staged"
+},
+"act": {
+"ar": "منجز · التالي: CEO (UpdateSkill)",
+"en": "Done · next: CEO (UpdateSkill)"
+},
+"st": "done",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b37",
+"d": "2026-11-21",
+"tm": "00:55",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "Grok Bot (scout)",
+"en": "Grok Bot (scout)"
+},
+"t": {
+"ar": "kids-ai-literacy-pack",
+"en": "kids-ai-literacy-pack"
+},
+"act": {
+"ar": "مفتوح · التالي: Apps Replica / المحتوى",
+"en": "Open · next: Apps Replica / المحتوى"
+},
+"st": "open",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b38",
+"d": "2026-11-21",
+"tm": "04:10",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "Grok Bot",
+"en": "Grok Bot"
+},
+"t": {
+"ar": "scout2-newpc-lfm3-audio",
+"en": "scout2-newpc-lfm3-audio"
+},
+"act": {
+"ar": "متوقف · التالي: CEO / next scout",
+"en": "Blocked · next: CEO / next scout"
+},
+"st": "blocked",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b39",
+"d": "2026-11-21",
+"tm": "04:10",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "Grok Bot",
+"en": "Grok Bot"
+},
+"t": {
+"ar": "scout3-skills-staged",
+"en": "scout3-skills-staged"
+},
+"act": {
+"ar": "منجز · التالي: CEO (UpdateSkill)",
+"en": "Done · next: CEO (UpdateSkill)"
+},
+"st": "done",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b40",
+"d": "2026-11-21",
+"tm": "04:10",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "Grok Bot",
+"en": "Grok Bot"
+},
+"t": {
+"ar": "scout3-box-yt-tools",
+"en": "scout3-box-yt-tools"
+},
+"act": {
+"ar": "منجز · التالي: any bot",
+"en": "Done · next: any bot"
+},
+"st": "done",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b41",
+"d": "2026-11-21",
+"tm": "04:10",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "Grok Bot (scout 3)",
+"en": "Grok Bot (scout 3)"
+},
+"t": {
+"ar": "hazawi-own-voice-narration",
+"en": "hazawi-own-voice-narration"
+},
+"act": {
+"ar": "مفتوح · التالي: المحتوى والفيديو HQ-60",
+"en": "Open · next: المحتوى والفيديو HQ-60"
+},
+"st": "open",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b43",
+"d": "2026-11-21",
+"tm": "04:10",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "Grok Bot (scout 3)",
+"en": "Grok Bot (scout 3)"
+},
+"t": {
+"ar": "hmk-family-chores-streaks",
+"en": "hmk-family-chores-streaks"
+},
+"act": {
+"ar": "مفتوح · التالي: الأسواق - HMK HQ-50 / HQ-70",
+"en": "Open · next: الأسواق - HMK HQ-50 / HQ-70"
+},
+"st": "open",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b44",
+"d": "2026-11-21",
+"tm": "05:35",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-94 الخدمات الحكومية",
+"en": "HQ-94 الخدمات الحكومية"
+},
+"t": {
+"ar": "gov-services-intake",
+"en": "gov-services-intake"
+},
+"act": {
+"ar": "مفتوح",
+"en": "Open"
+},
+"st": "open",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b45",
+"d": "2026-11-21",
+"tm": "05:36",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-97 خدمة العملاء",
+"en": "HQ-97 خدمة العملاء"
+},
+"t": {
+"ar": "customer-service-setup",
+"en": "customer-service-setup"
+},
+"act": {
+"ar": "منجز",
+"en": "Done"
+},
+"st": "done",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b46",
+"d": "2026-11-21",
+"tm": "05:36",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-91 CFO",
+"en": "HQ-91 CFO"
+},
+"t": {
+"ar": "cfo-baseline",
+"en": "cfo-baseline"
+},
+"act": {
+"ar": "منجز",
+"en": "Done"
+},
+"st": "done",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b48",
+"d": "2026-11-21",
+"tm": "05:36",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-90 القانوني",
+"en": "HQ-90 القانوني"
+},
+"t": {
+"ar": "legal-risk-sweep",
+"en": "legal-risk-sweep"
+},
+"act": {
+"ar": "تم التسليم · التالي: CEO",
+"en": "Delivered · next: CEO"
+},
+"st": "delivered",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b49",
+"d": "2026-11-21",
+"tm": "05:40",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-92",
+"en": "HQ-92"
+},
+"t": {
+"ar": "security-baseline-2026-11-21",
+"en": "security-baseline-2026-11-21"
+},
+"act": {
+"ar": "منجز · التالي: CEO",
+"en": "Done · next: CEO"
+},
+"st": "done",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b52",
+"d": "2026-11-21",
+"tm": "05:40",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-90 القانوني والامتثال",
+"en": "HQ-90 القانوني والامتثال"
+},
+"t": {
+"ar": "legal-hmk-play",
+"en": "legal-hmk-play"
+},
+"act": {
+"ar": "تم التسليم · التالي: CEO / مدير الإصدارات",
+"en": "Delivered · next: CEO / مدير الإصدارات"
+},
+"st": "delivered",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b54",
+"d": "2026-11-21",
+"tm": "05:40",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-95 تطوير الأعمال والشراكات",
+"en": "HQ-95 تطوير الأعمال والشراكات"
+},
+"t": {
+"ar": "bizdev-uae-programs",
+"en": "bizdev-uae-programs"
+},
+"act": {
+"ar": "منجز",
+"en": "Done"
+},
+"st": "done",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b50",
+"d": "2026-11-21",
+"tm": "05:41",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-96 محلل البيانات",
+"en": "HQ-96 محلل البيانات"
+},
+"t": {
+"ar": "data-dashboard",
+"en": "data-dashboard"
+},
+"act": {
+"ar": "منجز · التالي: CEO",
+"en": "Done · next: CEO"
+},
+"st": "done",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b58",
+"d": "2026-11-21",
+"tm": "06:06",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-90",
+"en": "HQ-90"
+},
+"t": {
+"ar": "bh-contract-clauses-legal-review",
+"en": "bh-contract-clauses-legal-review"
+},
+"act": {
+"ar": "تم التسليم",
+"en": "Delivered"
+},
+"st": "delivered",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b56",
+"d": "2026-11-21",
+"tm": "06:10",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "العقود والتكاليف",
+"en": "العقود والتكاليف"
+},
+"t": {
+"ar": "bh-contract-clauses-occupancy",
+"en": "bh-contract-clauses-occupancy"
+},
+"act": {
+"ar": "تم التسليم · التالي: HQ-00 CEO",
+"en": "Delivered · next: HQ-00 CEO"
+},
+"st": "delivered",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b35",
+"d": "2026-11-21",
+"tm": "06:12",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-50 · HMK · الأسواق",
+"en": "HQ-50 · HMK · الأسواق"
+},
+"t": {
+"ar": "hmk-play-org-account-trigger",
+"en": "hmk-play-org-account-trigger"
+},
+"act": {
+"ar": "draft · التالي: HQ-70",
+"en": "Draft · next: HQ-70"
+},
+"st": "draft",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b36",
+"d": "2026-11-21",
+"tm": "06:12",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-50 · HMK · الأسواق",
+"en": "HQ-50 · HMK · الأسواق"
+},
+"t": {
+"ar": "hmk-play-store-drafts",
+"en": "hmk-play-store-drafts"
+},
+"act": {
+"ar": "drafts · التالي: HQ-70",
+"en": "Drafts · next: HQ-70"
+},
+"st": "drafts",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b63",
+"d": "2026-11-21",
+"tm": "06:12",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-05",
+"en": "HQ-05"
+},
+"t": {
+"ar": "hq05-scout-vetting-2026-11-21",
+"en": "hq05-scout-vetting-2026-11-21"
+},
+"act": {
+"ar": "fixes · التالي: HQ-01",
+"en": "Fixes · next: HQ-01"
+},
+"st": "fixes",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b25",
+"d": "2026-11-21",
+"tm": "06:20",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "العقود والتكاليف",
+"en": "العقود والتكاليف"
+},
+"t": {
+"ar": "bh-sd01-cost",
+"en": "bh-sd01-cost"
+},
+"act": {
+"ar": "تم التسليم",
+"en": "Delivered"
+},
+"st": "delivered",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b70",
+"d": "2026-11-21",
+"tm": "07:18",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "Grok Bot",
+"en": "Grok Bot"
+},
+"t": {
+"ar": "backlog-s24-vs-s7",
+"en": "backlog-s24-vs-s7"
+},
+"act": {
+"ar": "منجز",
+"en": "Done"
+},
+"st": "done",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b68",
+"d": "2026-11-21",
+"tm": "07:20",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-40 التطبيق الإسلامي",
+"en": "HQ-40 التطبيق الإسلامي"
+},
+"t": {
+"ar": "islamic-app-v0.8-plan-DRAFT",
+"en": "islamic-app-v0.8-plan-DRAFT"
+},
+"act": {
+"ar": "draft",
+"en": "Draft"
+},
+"st": "draft",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b65",
+"d": "2026-11-21",
+"tm": "11:00",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-60 · الإعلام والنمو",
+"en": "HQ-60 · الإعلام والنمو"
+},
+"t": {
+"ar": "eid-al-etihad-55-content",
+"en": "eid-al-etihad-55-content"
+},
+"act": {
+"ar": "videos · التالي: HQ-00 CEO",
+"en": "Videos · next: HQ-00 CEO"
+},
+"st": "videos",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b66",
+"d": "2026-11-21",
+"tm": "12:35",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "التطبيق الإسلامي",
+"en": "التطبيق الإسلامي"
+},
+"t": {
+"ar": "quran-word-timings",
+"en": "quran-word-timings"
+},
+"act": {
+"ar": "منجز · التالي: HQ-40",
+"en": "Done · next: HQ-40"
+},
+"st": "done",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b67",
+"d": "2026-11-21",
+"tm": "12:35",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "متجر Shopify",
+"en": "متجر Shopify"
+},
+"t": {
+"ar": "shopify-uae-payment-stack",
+"en": "shopify-uae-payment-stack"
+},
+"act": {
+"ar": "منجز",
+"en": "Done"
+},
+"st": "done",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b55",
+"d": "2026-11-21",
+"tm": "13:48",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-93 الصفقات والمشتريات",
+"en": "HQ-93 الصفقات والمشتريات"
+},
+"t": {
+"ar": "hq93-house-deals",
+"en": "hq93-house-deals"
+},
+"act": {
+"ar": "تم التسليم · التالي: HQ-16 التصميم الداخلي / HQ-14 العقود والتكاليف",
+"en": "Delivered · next: HQ-16 التصميم الداخلي / HQ-14 العقود والتكاليف"
+},
+"st": "delivered",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b71",
+"d": "2026-11-21",
+"tm": "13:49",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "Grok Bot",
+"en": "Grok Bot"
+},
+"t": {
+"ar": "fix-sprint-2026-11-21",
+"en": "fix-sprint-2026-11-21"
+},
+"act": {
+"ar": "منجز",
+"en": "Done"
+},
+"st": "done",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b72",
+"d": "2026-11-21",
+"tm": "13:58",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "Grok Bot",
+"en": "Grok Bot"
+},
+"t": {
+"ar": "ceo-only-comms-2026-11-21",
+"en": "ceo-only-comms-2026-11-21"
+},
+"act": {
+"ar": "جزئي · التالي: HQ-00 CEO",
+"en": "Partial · next: HQ-00 CEO"
+},
+"st": "partial",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b73",
+"d": "2026-11-21",
+"tm": "14:21",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "Grok Bot",
+"en": "Grok Bot"
+},
+"t": {
+"ar": "backlog-20-open-data-scan",
+"en": "backlog-20-open-data-scan"
+},
+"act": {
+"ar": "منجز · التالي: HQ-30 / CEO",
+"en": "Done · next: HQ-30 / CEO"
+},
+"st": "done",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b74",
+"d": "2026-11-21",
+"tm": "15:35",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "Grok Bot",
+"en": "Grok Bot"
+},
+"t": {
+"ar": "backlog-8-advertiser-permit",
+"en": "backlog-8-advertiser-permit"
+},
+"act": {
+"ar": "منجز · التالي: HQ-20 / CEO",
+"en": "Done · next: HQ-20 / CEO"
+},
+"st": "done",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b75",
+"d": "2026-11-21",
+"tm": "16:18",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "Grok Bot",
+"en": "Grok Bot"
+},
+"t": {
+"ar": "task-dispatch-v4",
+"en": "task-dispatch-v4"
+},
+"act": {
+"ar": "منجز · التالي: HQ-00 CEO",
+"en": "Done · next: HQ-00 CEO"
+},
+"st": "done",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b62",
+"d": "2026-11-21",
+"tm": "16:20",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-01",
+"en": "HQ-01"
+},
+"t": {
+"ar": "hq01-rhythm-v3b",
+"en": "hq01-rhythm-v3b"
+},
+"act": {
+"ar": "منشور · التالي: CEO",
+"en": "Live · next: CEO"
+},
+"st": "live",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b76",
+"d": "2026-11-21",
+"tm": "16:20",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-03 prompt engineer",
+"en": "HQ-03 prompt engineer"
+},
+"t": {
+"ar": "prompt-usage-routine-v2",
+"en": "prompt-usage-routine-v2"
+},
+"act": {
+"ar": "منجز · التالي: HQ-00 CEO",
+"en": "Done · next: HQ-00 CEO"
+},
+"st": "done",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b77",
+"d": "2026-11-21",
+"tm": "16:20",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-90",
+"en": "HQ-90"
+},
+"t": {
+"ar": "v4-rule-HQ-90",
+"en": "v4-rule-HQ-90"
+},
+"act": {
+"ar": "منجز · التالي: HQ-90",
+"en": "Done · next: HQ-90"
+},
+"st": "done",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b78",
+"d": "2026-11-21",
+"tm": "16:20",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-92",
+"en": "HQ-92"
+},
+"t": {
+"ar": "v4-rule-HQ-92",
+"en": "v4-rule-HQ-92"
+},
+"act": {
+"ar": "منجز · التالي: HQ-92",
+"en": "Done · next: HQ-92"
+},
+"st": "done",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b79",
+"d": "2026-11-21",
+"tm": "16:20",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-05",
+"en": "HQ-05"
+},
+"t": {
+"ar": "v4-rule-HQ-05",
+"en": "v4-rule-HQ-05"
+},
+"act": {
+"ar": "منجز · التالي: HQ-05",
+"en": "Done · next: HQ-05"
+},
+"st": "done",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b80",
+"d": "2026-11-21",
+"tm": "16:20",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-06",
+"en": "HQ-06"
+},
+"t": {
+"ar": "v4-rule-HQ-06",
+"en": "v4-rule-HQ-06"
+},
+"act": {
+"ar": "منجز · التالي: HQ-06",
+"en": "Done · next: HQ-06"
+},
+"st": "done",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b81",
+"d": "2026-11-21",
+"tm": "16:20",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-94",
+"en": "HQ-94"
+},
+"t": {
+"ar": "v4-rule-HQ-94",
+"en": "v4-rule-HQ-94"
+},
+"act": {
+"ar": "منجز · التالي: HQ-94",
+"en": "Done · next: HQ-94"
+},
+"st": "done",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b82",
+"d": "2026-11-21",
+"tm": "16:20",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-99",
+"en": "HQ-99"
+},
+"t": {
+"ar": "v4-rule-HQ-99",
+"en": "v4-rule-HQ-99"
+},
+"act": {
+"ar": "منجز · التالي: HQ-99",
+"en": "Done · next: HQ-99"
+},
+"st": "done",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b83",
+"d": "2026-11-21",
+"tm": "16:20",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-81",
+"en": "HQ-81"
+},
+"t": {
+"ar": "v4-rule-HQ-81",
+"en": "v4-rule-HQ-81"
+},
+"act": {
+"ar": "منجز · التالي: HQ-81",
+"en": "Done · next: HQ-81"
+},
+"st": "done",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b84",
+"d": "2026-11-21",
+"tm": "17:31",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "Grok Bot",
+"en": "Grok Bot"
+},
+"t": {
+"ar": "edumap-emirates-puzzle",
+"en": "edumap-emirates-puzzle"
+},
+"act": {
+"ar": "منجز · التالي: Apps Replica HQ-71",
+"en": "Done · next: Apps Replica HQ-71"
+},
+"st": "done",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b87",
+"d": "2026-11-21",
+"tm": "18:26",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "Grok Bot",
+"en": "Grok Bot"
+},
+"t": {
+"ar": "openvino-new-pc",
+"en": "openvino-new-pc"
+},
+"act": {
+"ar": "منجز · التالي: HQ-00 CEO",
+"en": "Done · next: HQ-00 CEO"
+},
+"st": "done",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b88",
+"d": "2026-11-21",
+"tm": "18:30",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "Grok Bot",
+"en": "Grok Bot"
+},
+"t": {
+"ar": "emirati-voice-ab-2026-11-21",
+"en": "emirati-voice-ab-2026-11-21"
+},
+"act": {
+"ar": "منجز",
+"en": "Done"
+},
+"st": "done",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b89",
+"d": "2026-11-21",
+"tm": "18:55",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "Grok Bot",
+"en": "Grok Bot"
+},
+"t": {
+"ar": "hmk-1.16u-today-at-home",
+"en": "hmk-1.16u-today-at-home"
+},
+"act": {
+"ar": "مبني",
+"en": "Built"
+},
+"st": "built",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b90",
+"d": "2026-11-21",
+"tm": "19:25",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "Grok Bot",
+"en": "Grok Bot"
+},
+"t": {
+"ar": "ai-pulse-academy",
+"en": "ai-pulse-academy"
+},
+"act": {
+"ar": "منجز",
+"en": "Done"
+},
+"st": "done",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "w5-0",
+"d": "2026-11-21",
+"tm": null,
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الفريق",
+"en": "Team"
+},
+"t": {
+"ar": "HMK 1.16q تحديث مباشر وعدّى الفحص",
+"en": "HMK 1.16q live refresh passed the scan"
+},
+"act": {
+"ar": "إنجاز",
+"en": "Win"
+},
+"st": "done",
+"imp": 1,
+"src": "hmk-view.json wins"
+},
+{
+"id": "w5-1",
+"d": "2026-11-21",
+"tm": null,
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الفريق",
+"en": "Team"
+},
+"t": {
+"ar": "HMK 1.16r زر أضف المهارة وعدّى الفحص",
+"en": "HMK 1.16r Add-skill passed the scan"
+},
+"act": {
+"ar": "إنجاز",
+"en": "Win"
+},
+"st": "done",
+"imp": 1,
+"src": "hmk-view.json wins"
+},
+{
+"id": "w5-2",
+"d": "2026-11-21",
+"tm": null,
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الفريق",
+"en": "Team"
+},
+"t": {
+"ar": "20 مهارة من ECC ومهارة ذوق التصميم في المكتبة",
+"en": "20 ECC skills and taste-skill added to the library"
+},
+"act": {
+"ar": "إنجاز",
+"en": "Win"
+},
+"st": "done",
+"imp": 1,
+"src": "hmk-view.json wins"
+},
+{
+"id": "w5-3",
+"d": "2026-11-21",
+"tm": null,
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الفريق",
+"en": "Team"
+},
+"t": {
+"ar": "هيرمس مربوط ومعزول في دوكر مع طرفية",
+"en": "Hermes connected, isolated in Docker, with a terminal"
+},
+"act": {
+"ar": "إنجاز",
+"en": "Win"
+},
+"st": "done",
+"imp": 1,
+"src": "hmk-view.json wins"
+},
+{
+"id": "b95",
+"d": "2026-11-22",
+"tm": "13:32",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "Grok Bot",
+"en": "Grok Bot"
+},
+"t": {
+"ar": "uae-deep-past-cards",
+"en": "uae-deep-past-cards"
+},
+"act": {
+"ar": "منجز · التالي: HQ-31 / HQ-60",
+"en": "Done · next: HQ-31 / HQ-60"
+},
+"st": "done",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b97",
+"d": "2026-11-22",
+"tm": "15:28",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "Grok Bot",
+"en": "Grok Bot"
+},
+"t": {
+"ar": "hazawi-own-voice-narration",
+"en": "hazawi-own-voice-narration"
+},
+"act": {
+"ar": "منجز · التالي: HQ-60",
+"en": "Done · next: HQ-60"
+},
+"st": "done",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b98",
+"d": "2026-11-22",
+"tm": "15:51",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "Grok Bot",
+"en": "Grok Bot"
+},
+"t": {
+"ar": "hmk-play-org-account-trigger",
+"en": "hmk-play-org-account-trigger"
+},
+"act": {
+"ar": "in-progress",
+"en": "In-progress"
+},
+"st": "in-progress",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b100",
+"d": "2026-11-22",
+"tm": "16:11",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "Grok Bot",
+"en": "Grok Bot"
+},
+"t": {
+"ar": "kids-ai-literacy-pack",
+"en": "kids-ai-literacy-pack"
+},
+"act": {
+"ar": "in-progress · التالي: HQ-71 / HQ-60",
+"en": "In-progress · next: HQ-71 / HQ-60"
+},
+"st": "in-progress",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b102",
+"d": "2026-11-22",
+"tm": "19:50",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "CEO",
+"en": "CEO"
+},
+"t": {
+"ar": "usage-cut-2026-11-22",
+"en": "usage-cut-2026-11-22"
+},
+"act": {
+"ar": "منجز · التالي: all bots",
+"en": "Done · next: all bots"
+},
+"st": "done",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b103",
+"d": "2026-11-22",
+"tm": "20:41",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "Grok Bot",
+"en": "Grok Bot"
+},
+"t": {
+"ar": "wasmi-scan-domain-check-3.6",
+"en": "wasmi-scan-domain-check-3.6"
+},
+"act": {
+"ar": "منجز",
+"en": "Done"
+},
+"st": "done",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b104",
+"d": "2026-11-22",
+"tm": "20:46",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-35 استوديو الكتب الرقمية",
+"en": "HQ-35 استوديو الكتب الرقمية"
+},
+"t": {
+"ar": "books-setup",
+"en": "books-setup"
+},
+"act": {
+"ar": "منجز · التالي: HQ-00 CEO",
+"en": "Done · next: HQ-00 CEO"
+},
+"st": "done",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b105",
+"d": "2026-11-22",
+"tm": "21:33",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "Grok Bot",
+"en": "Grok Bot"
+},
+"t": {
+"ar": "wasmi-rc3.7-prescan",
+"en": "wasmi-rc3.7-prescan"
+},
+"act": {
+"ar": "منجز",
+"en": "Done"
+},
+"st": "done",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b106",
+"d": "2026-11-22",
+"tm": "21:42",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-35 استوديو الكتب الرقمية",
+"en": "HQ-35 استوديو الكتب الرقمية"
+},
+"t": {
+"ar": "books-kids-letter-tracing",
+"en": "books-kids-letter-tracing"
+},
+"act": {
+"ar": "منجز · التالي: HQ-00 CEO / HQ-06",
+"en": "Done · next: HQ-00 CEO / HQ-06"
+},
+"st": "done",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b107",
+"d": "2026-11-22",
+"tm": "22:16",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-35 استوديو الكتب الرقمية",
+"en": "HQ-35 استوديو الكتب الرقمية"
+},
+"t": {
+"ar": "books-ramadan-planner-2027",
+"en": "books-ramadan-planner-2027"
+},
+"act": {
+"ar": "v1.2 · التالي: HQ-00 CEO / HQ-06",
+"en": "V1.2 · next: HQ-00 CEO / HQ-06"
+},
+"st": "v1.2",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b111",
+"d": "2026-11-22",
+"tm": "23:22",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-36 يوتيوب",
+"en": "HQ-36 يوتيوب"
+},
+"t": {
+"ar": "youtube-setup",
+"en": "youtube-setup"
+},
+"act": {
+"ar": "منجز · التالي: HQ-00 CEO",
+"en": "Done · next: HQ-00 CEO"
+},
+"st": "done",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "w6-0",
+"d": "2026-11-22",
+"tm": null,
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الفريق",
+"en": "Team"
+},
+"t": {
+"ar": "HMK 1.16q تحديث مباشر وعدّى الفحص",
+"en": "HMK 1.16q live refresh passed the scan"
+},
+"act": {
+"ar": "إنجاز",
+"en": "Win"
+},
+"st": "done",
+"imp": 1,
+"src": "hmk-view.json wins"
+},
+{
+"id": "w6-1",
+"d": "2026-11-22",
+"tm": null,
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الفريق",
+"en": "Team"
+},
+"t": {
+"ar": "HMK 1.16r زر أضف المهارة وعدّى الفحص",
+"en": "HMK 1.16r Add-skill passed the scan"
+},
+"act": {
+"ar": "إنجاز",
+"en": "Win"
+},
+"st": "done",
+"imp": 1,
+"src": "hmk-view.json wins"
+},
+{
+"id": "w6-2",
+"d": "2026-11-22",
+"tm": null,
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الفريق",
+"en": "Team"
+},
+"t": {
+"ar": "20 مهارة من ECC ومهارة ذوق التصميم في المكتبة",
+"en": "20 ECC skills and taste-skill added to the library"
+},
+"act": {
+"ar": "إنجاز",
+"en": "Win"
+},
+"st": "done",
+"imp": 1,
+"src": "hmk-view.json wins"
+},
+{
+"id": "w6-3",
+"d": "2026-11-22",
+"tm": null,
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الفريق",
+"en": "Team"
+},
+"t": {
+"ar": "هيرمس مربوط ومعزول في دوكر مع طرفية",
+"en": "Hermes connected, isolated in Docker, with a terminal"
+},
+"act": {
+"ar": "إنجاز",
+"en": "Win"
+},
+"st": "done",
+"imp": 1,
+"src": "hmk-view.json wins"
+},
+{
+"id": "b112",
+"d": "2026-11-23",
+"tm": "04:55",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-36 يوتيوب",
+"en": "HQ-36 يوتيوب"
+},
+"t": {
+"ar": "youtube-setup",
+"en": "youtube-setup"
+},
+"act": {
+"ar": "منجز · التالي: HQ-00 CEO",
+"en": "Done · next: HQ-00 CEO"
+},
+"st": "done",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b113",
+"d": "2026-11-23",
+"tm": "05:40",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-36 يوتيوب",
+"en": "HQ-36 يوتيوب"
+},
+"t": {
+"ar": "youtube-ai-in-a-minute",
+"en": "youtube-ai-in-a-minute"
+},
+"act": {
+"ar": "v1 · التالي: HQ-06 / HQ-00 CEO",
+"en": "V1 · next: HQ-06 / HQ-00 CEO"
+},
+"st": "v1",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b115",
+"d": "2026-11-23",
+"tm": "07:05",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-36 يوتيوب",
+"en": "HQ-36 يوتيوب"
+},
+"t": {
+"ar": "youtube-perseverance-parachute",
+"en": "youtube-perseverance-parachute"
+},
+"act": {
+"ar": "منجز",
+"en": "Done"
+},
+"st": "done",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b116",
+"d": "2026-11-23",
+"tm": "07:25",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-36 يوتيوب",
+"en": "HQ-36 يوتيوب"
+},
+"t": {
+"ar": "youtube-ai-in-a-minute-v3",
+"en": "youtube-ai-in-a-minute-v3"
+},
+"act": {
+"ar": "v3 · التالي: HQ-06 / HQ-00 CEO",
+"en": "V3 · next: HQ-06 / HQ-00 CEO"
+},
+"st": "v3",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b119",
+"d": "2026-11-23",
+"tm": "12:05",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-36 يوتيوب",
+"en": "HQ-36 يوتيوب"
+},
+"t": {
+"ar": "quran-shorts",
+"en": "quran-shorts"
+},
+"act": {
+"ar": "plan · التالي: HQ-00 CEO",
+"en": "Plan · next: HQ-00 CEO"
+},
+"st": "plan",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "w7-0",
+"d": "2026-11-23",
+"tm": null,
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الفريق",
+"en": "Team"
+},
+"t": {
+"ar": "HMK 1.16q تحديث مباشر وعدّى الفحص",
+"en": "HMK 1.16q live refresh passed the scan"
+},
+"act": {
+"ar": "إنجاز",
+"en": "Win"
+},
+"st": "done",
+"imp": 1,
+"src": "hmk-view.json wins"
+},
+{
+"id": "w7-1",
+"d": "2026-11-23",
+"tm": null,
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الفريق",
+"en": "Team"
+},
+"t": {
+"ar": "HMK 1.16r زر أضف المهارة وعدّى الفحص",
+"en": "HMK 1.16r Add-skill passed the scan"
+},
+"act": {
+"ar": "إنجاز",
+"en": "Win"
+},
+"st": "done",
+"imp": 1,
+"src": "hmk-view.json wins"
+},
+{
+"id": "w7-2",
+"d": "2026-11-23",
+"tm": null,
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الفريق",
+"en": "Team"
+},
+"t": {
+"ar": "20 مهارة من ECC ومهارة ذوق التصميم في المكتبة",
+"en": "20 ECC skills and taste-skill added to the library"
+},
+"act": {
+"ar": "إنجاز",
+"en": "Win"
+},
+"st": "done",
+"imp": 1,
+"src": "hmk-view.json wins"
+},
+{
+"id": "w7-3",
+"d": "2026-11-23",
+"tm": null,
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الفريق",
+"en": "Team"
+},
+"t": {
+"ar": "هيرمس مربوط ومعزول في دوكر مع طرفية",
+"en": "Hermes connected, isolated in Docker, with a terminal"
+},
+"act": {
+"ar": "إنجاز",
+"en": "Win"
+},
+"st": "done",
+"imp": 1,
+"src": "hmk-view.json wins"
+},
+{
+"id": "w8-0",
+"d": "2026-11-24",
+"tm": null,
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الفريق",
+"en": "Team"
+},
+"t": {
+"ar": "HMK 1.16q تحديث مباشر وعدّى الفحص",
+"en": "HMK 1.16q live refresh passed the scan"
+},
+"act": {
+"ar": "إنجاز",
+"en": "Win"
+},
+"st": "done",
+"imp": 1,
+"src": "hmk-view.json wins"
+},
+{
+"id": "w8-1",
+"d": "2026-11-24",
+"tm": null,
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الفريق",
+"en": "Team"
+},
+"t": {
+"ar": "HMK 1.16r زر أضف المهارة وعدّى الفحص",
+"en": "HMK 1.16r Add-skill passed the scan"
+},
+"act": {
+"ar": "إنجاز",
+"en": "Win"
+},
+"st": "done",
+"imp": 1,
+"src": "hmk-view.json wins"
+},
+{
+"id": "w8-2",
+"d": "2026-11-24",
+"tm": null,
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الفريق",
+"en": "Team"
+},
+"t": {
+"ar": "20 مهارة من ECC ومهارة ذوق التصميم في المكتبة",
+"en": "20 ECC skills and taste-skill added to the library"
+},
+"act": {
+"ar": "إنجاز",
+"en": "Win"
+},
+"st": "done",
+"imp": 1,
+"src": "hmk-view.json wins"
+},
+{
+"id": "w8-3",
+"d": "2026-11-24",
+"tm": null,
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الفريق",
+"en": "Team"
+},
+"t": {
+"ar": "هيرمس مربوط ومعزول في دوكر مع طرفية",
+"en": "Hermes connected, isolated in Docker, with a terminal"
+},
+"act": {
+"ar": "إنجاز",
+"en": "Win"
+},
+"st": "done",
+"imp": 1,
+"src": "hmk-view.json wins"
+},
+{
+"id": "tatweer2-0",
+"d": "2026-11-25",
+"tm": "08:06",
+"cat": "comp",
+"type": "comp_start",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"c": {
+"ar": "هاكاثون تطوير 2 · الظفرة",
+"en": "Tatweer Hackathon 2 · Al Dhafra"
+},
+"t": {
+"ar": "تأكيد التسجيل",
+"en": "Registration confirmed"
+},
+"act": {
+"ar": "مسجّل",
+"en": "Registered"
+},
+"st": "registered",
+"imp": 2,
+"src": "registry/competitions.json"
+},
+{
+"id": "b120",
+"d": "2026-11-25",
+"tm": "12:12",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-30 البحث",
+"en": "HQ-30 البحث"
+},
+"t": {
+"ar": "victims-eye-championship-pack",
+"en": "victims-eye-championship-pack"
+},
+"act": {
+"ar": "مفتوح · التالي: HQ-00 CEO",
+"en": "Open · next: HQ-00 CEO"
+},
+"st": "open",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b121",
+"d": "2026-11-25",
+"tm": "12:12",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-36 يوتيوب",
+"en": "HQ-36 يوتيوب"
+},
+"t": {
+"ar": "youtube-internal-batch-2026-11-26-free-first",
+"en": "youtube-internal-batch-2026-11-26-free-first"
+},
+"act": {
+"ar": "مفتوح · التالي: HQ-06 / HQ-00 CEO",
+"en": "Open · next: HQ-06 / HQ-00 CEO"
+},
+"st": "open",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b122",
+"d": "2026-11-25",
+"tm": "12:12",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-41 المصادر الشرعية",
+"en": "HQ-41 المصادر الشرعية"
+},
+"t": {
+"ar": "islamic-v07-scholar-briefing",
+"en": "islamic-v07-scholar-briefing"
+},
+"act": {
+"ar": "مفتوح · التالي: HQ-42 / HQ-00 CEO",
+"en": "Open · next: HQ-42 / HQ-00 CEO"
+},
+"st": "open",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b124",
+"d": "2026-11-25",
+"tm": "12:12",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "Grok Bot",
+"en": "Grok Bot"
+},
+"t": {
+"ar": "free-first-nonstop-2026-11-25",
+"en": "free-first-nonstop-2026-11-25"
+},
+"act": {
+"ar": "منجز · التالي: HQ-00 CEO",
+"en": "Done · next: HQ-00 CEO"
+},
+"st": "done",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b123",
+"d": "2026-11-25",
+"tm": "12:25",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-31 الموجز اليومي",
+"en": "HQ-31 الموجز اليومي"
+},
+"t": {
+"ar": "uae-knowledge-cards-next",
+"en": "uae-knowledge-cards-next"
+},
+"act": {
+"ar": "done-draft · التالي: HQ-00 CEO",
+"en": "Done-draft · next: HQ-00 CEO"
+},
+"st": "done-draft",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b125",
+"d": "2026-11-25",
+"tm": "14:55",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "Grok Bot",
+"en": "Grok Bot"
+},
+"t": {
+"ar": "usage-enhancements-2-5-2026-11-25",
+"en": "usage-enhancements-2-5-2026-11-25"
+},
+"act": {
+"ar": "منجز · التالي: HQ-00 CEO",
+"en": "Done · next: HQ-00 CEO"
+},
+"st": "done",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "w9-0",
+"d": "2026-11-25",
+"tm": null,
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الفريق",
+"en": "Team"
+},
+"t": {
+"ar": "HMK 1.16q تحديث مباشر وعدّى الفحص",
+"en": "HMK 1.16q live refresh passed the scan"
+},
+"act": {
+"ar": "إنجاز",
+"en": "Win"
+},
+"st": "done",
+"imp": 1,
+"src": "hmk-view.json wins"
+},
+{
+"id": "w9-1",
+"d": "2026-11-25",
+"tm": null,
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الفريق",
+"en": "Team"
+},
+"t": {
+"ar": "HMK 1.16r زر أضف المهارة وعدّى الفحص",
+"en": "HMK 1.16r Add-skill passed the scan"
+},
+"act": {
+"ar": "إنجاز",
+"en": "Win"
+},
+"st": "done",
+"imp": 1,
+"src": "hmk-view.json wins"
+},
+{
+"id": "w9-2",
+"d": "2026-11-25",
+"tm": null,
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الفريق",
+"en": "Team"
+},
+"t": {
+"ar": "20 مهارة من ECC ومهارة ذوق التصميم في المكتبة",
+"en": "20 ECC skills and taste-skill added to the library"
+},
+"act": {
+"ar": "إنجاز",
+"en": "Win"
+},
+"st": "done",
+"imp": 1,
+"src": "hmk-view.json wins"
+},
+{
+"id": "w9-3",
+"d": "2026-11-25",
+"tm": null,
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الفريق",
+"en": "Team"
+},
+"t": {
+"ar": "هيرمس مربوط ومعزول في دوكر مع طرفية",
+"en": "Hermes connected, isolated in Docker, with a terminal"
+},
+"act": {
+"ar": "إنجاز",
+"en": "Win"
+},
+"st": "done",
+"imp": 1,
+"src": "hmk-view.json wins"
+},
+{
+"id": "b29",
+"d": "2026-11-26",
+"tm": "15:42",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "المحتوى والفيديو (Grok Bot executor)",
+"en": "المحتوى والفيديو (Grok Bot executor)"
+},
+"t": {
+"ar": "hazawi-ep1",
+"en": "hazawi-ep1"
+},
+"act": {
+"ar": "ep1",
+"en": "Ep1"
+},
+"st": "ep1",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "w10-0",
+"d": "2026-11-26",
+"tm": null,
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الفريق",
+"en": "Team"
+},
+"t": {
+"ar": "HMK 1.16q تحديث مباشر وعدّى الفحص",
+"en": "HMK 1.16q live refresh passed the scan"
+},
+"act": {
+"ar": "إنجاز",
+"en": "Win"
+},
+"st": "done",
+"imp": 1,
+"src": "hmk-view.json wins"
+},
+{
+"id": "w10-1",
+"d": "2026-11-26",
+"tm": null,
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الفريق",
+"en": "Team"
+},
+"t": {
+"ar": "HMK 1.16r زر أضف المهارة وعدّى الفحص",
+"en": "HMK 1.16r Add-skill passed the scan"
+},
+"act": {
+"ar": "إنجاز",
+"en": "Win"
+},
+"st": "done",
+"imp": 1,
+"src": "hmk-view.json wins"
+},
+{
+"id": "w10-2",
+"d": "2026-11-26",
+"tm": null,
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الفريق",
+"en": "Team"
+},
+"t": {
+"ar": "20 مهارة من ECC ومهارة ذوق التصميم في المكتبة",
+"en": "20 ECC skills and taste-skill added to the library"
+},
+"act": {
+"ar": "إنجاز",
+"en": "Win"
+},
+"st": "done",
+"imp": 1,
+"src": "hmk-view.json wins"
+},
+{
+"id": "w10-3",
+"d": "2026-11-26",
+"tm": null,
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الفريق",
+"en": "Team"
+},
+"t": {
+"ar": "هيرمس مربوط ومعزول في دوكر مع طرفية",
+"en": "Hermes connected, isolated in Docker, with a terminal"
+},
+"act": {
+"ar": "إنجاز",
+"en": "Win"
+},
+"st": "done",
+"imp": 1,
+"src": "hmk-view.json wins"
+},
+{
+"id": "u4",
+"d": "2026-11-27",
+"tm": "07:35",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الفريق",
+"en": "Team"
+},
+"t": {
+"ar": "صافي 0.2.0 · حاسبة المستقل التجريبية",
+"en": "Safi 0.2.0 · freelancer calculator debug"
+},
+"act": {
+"ar": "تسليم",
+"en": "Delivery"
+},
+"st": "done",
+"imp": 1,
+"src": "hmk-view.json updates"
+},
+{
+"id": "u3",
+"d": "2026-11-27",
+"tm": "07:52",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الفريق",
+"en": "Team"
+},
+"t": {
+"ar": "HMK 1.17 · نسخة تجريبية جاهزة",
+"en": "HMK 1.17 · debug build is ready"
+},
+"act": {
+"ar": "تسليم",
+"en": "Delivery"
+},
+"st": "done",
+"imp": 1,
+"src": "hmk-view.json updates"
+},
+{
+"id": "u2",
+"d": "2026-11-27",
+"tm": "07:54",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الفريق",
+"en": "Team"
+},
+"t": {
+"ar": "دراسة واجهات التطبيقات وأدوات التصميم",
+"en": "Pro UI study and a free design kit"
+},
+"act": {
+"ar": "فحص",
+"en": "Check"
+},
+"st": "done",
+"imp": 1,
+"src": "hmk-view.json updates"
+},
+{
+"id": "u1",
+"d": "2026-11-27",
+"tm": "07:55",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الفريق",
+"en": "Team"
+},
+"t": {
+"ar": "التحديث اليومي: مهارات رسم ومحاذاة",
+"en": "Daily tools update: diagram and alignment"
+},
+"act": {
+"ar": "إضافة",
+"en": "Add-on"
+},
+"st": "done",
+"imp": 1,
+"src": "hmk-view.json updates"
+},
+{
+"id": "u0",
+"d": "2026-11-27",
+"tm": "08:41",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الفريق",
+"en": "Team"
+},
+"t": {
+"ar": "مُخالَصة وحَبْك: نسختان تجريبيتان",
+"en": "Mukhalasa and Habk debug builds are ready"
+},
+"act": {
+"ar": "تسليم",
+"en": "Delivery"
+},
+"st": "done",
+"imp": 1,
+"src": "hmk-view.json updates"
+},
+{
+"id": "b126",
+"d": "2026-11-27",
+"tm": "14:05",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-33 التاريخ",
+"en": "HQ-33 التاريخ"
+},
+"t": {
+"ar": "uae-deep-past-cards",
+"en": "uae-deep-past-cards"
+},
+"act": {
+"ar": "history · التالي: HQ-60 / CEO",
+"en": "History · next: HQ-60 / CEO"
+},
+"st": "history",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "createagents-0",
+"d": "2026-11-27",
+"tm": "15:25",
+"cat": "comp",
+"type": "comp_start",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"c": {
+"ar": "بطولة صناعة وكلاء الذكاء الاصطناعي",
+"en": "Create AI Agents Championship"
+},
+"t": {
+"ar": "رسالة الترحيب وفتح منصة التعلّم",
+"en": "Welcome email, learning platform open"
+},
+"act": {
+"ar": "مسجّل",
+"en": "Registered"
+},
+"st": "registered",
+"imp": 2,
+"src": "registry/competitions.json"
+},
+{
+"id": "w11-1",
+"d": "2026-11-27",
+"tm": null,
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الفريق",
+"en": "Team"
+},
+"t": {
+"ar": "مهارات رسم ومحاذاة في صندوق التصميم",
+"en": "Diagram and alignment skills in the design kit"
+},
+"act": {
+"ar": "إنجاز",
+"en": "Win"
+},
+"st": "done",
+"imp": 1,
+"src": "hmk-view.json wins"
+},
+{
+"id": "w11-3",
+"d": "2026-11-27",
+"tm": null,
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الفريق",
+"en": "Team"
+},
+"t": {
+"ar": "HMK 1.17 نسخة تجريبية جاهزة",
+"en": "HMK 1.17 debug build is ready"
+},
+"act": {
+"ar": "إنجاز",
+"en": "Win"
+},
+"st": "done",
+"imp": 1,
+"src": "hmk-view.json wins"
+},
+{
+"id": "w11-4",
+"d": "2026-11-27",
+"tm": null,
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الفريق",
+"en": "Team"
+},
+"t": {
+"ar": "صافي 0.2.0 نسخة تجريبية جاهزة",
+"en": "Safi 0.2.0 debug build is ready"
+},
+"act": {
+"ar": "إنجاز",
+"en": "Win"
+},
+"st": "done",
+"imp": 1,
+"src": "hmk-view.json wins"
+},
+{
+"id": "w11-5",
+"d": "2026-11-27",
+"tm": null,
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الفريق",
+"en": "Team"
+},
+"t": {
+"ar": "خطة مُطابِق لجاهزية الفوترة الإلكترونية",
+"en": "Mutabiq e-invoicing readiness blueprint"
+},
+"act": {
+"ar": "إنجاز",
+"en": "Win"
+},
+"st": "done",
+"imp": 1,
+"src": "hmk-view.json wins"
+},
+{
+"id": "w11-6",
+"d": "2026-11-27",
+"tm": null,
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الفريق",
+"en": "Team"
+},
+"t": {
+"ar": "رخصة HMK AI صدرت في أبوظبي",
+"en": "HMK AI trade licence issued in Abu Dhabi"
+},
+"act": {
+"ar": "إنجاز",
+"en": "Win"
+},
+"st": "done",
+"imp": 1,
+"src": "hmk-view.json wins"
+},
+{
+"id": "b127",
+"d": "2026-11-28",
+"tm": "04:31",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-02 SUPER-BOT",
+"en": "HQ-02 SUPER-BOT"
+},
+"t": {
+"ar": "hq02-self-enhancement-20261128-0418",
+"en": "hq02-self-enhancement-20261128-0418"
+},
+"act": {
+"ar": "review · التالي: HQ-06 / HQ-00 CEO",
+"en": "Review · next: HQ-06 / HQ-00 CEO"
+},
+"st": "review",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b128",
+"d": "2026-11-28",
+"tm": "22:55",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "Grok Bot",
+"en": "Grok Bot"
+},
+"t": {
+"ar": "org-v4-2026-11-29",
+"en": "org-v4-2026-11-29"
+},
+"act": {
+"ar": "proposal",
+"en": "Proposal"
+},
+"st": "proposal",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b131",
+"d": "2026-11-28",
+"tm": "23:24",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-01 triage",
+"en": "HQ-01 triage"
+},
+"t": {
+"ar": "newpc-docker-power",
+"en": "newpc-docker-power"
+},
+"act": {
+"ar": "متوقف",
+"en": "Blocked"
+},
+"st": "blocked",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b132",
+"d": "2026-11-28",
+"tm": "23:24",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-01 triage",
+"en": "HQ-01 triage"
+},
+"t": {
+"ar": "box-pc-ollama",
+"en": "box-pc-ollama"
+},
+"act": {
+"ar": "متوقف",
+"en": "Blocked"
+},
+"st": "blocked",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b133",
+"d": "2026-11-28",
+"tm": "23:24",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-01 triage",
+"en": "HQ-01 triage"
+},
+"t": {
+"ar": "hazawi-ep1",
+"en": "hazawi-ep1"
+},
+"act": {
+"ar": "متوقف",
+"en": "Blocked"
+},
+"st": "blocked",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b134",
+"d": "2026-11-28",
+"tm": "23:24",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-01 triage",
+"en": "HQ-01 triage"
+},
+"t": {
+"ar": "usage-push-hmk-play",
+"en": "usage-push-hmk-play"
+},
+"act": {
+"ar": "متوقف",
+"en": "Blocked"
+},
+"st": "blocked",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b135",
+"d": "2026-11-28",
+"tm": "23:24",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-01 triage",
+"en": "HQ-01 triage"
+},
+"t": {
+"ar": "hmk-play-store-drafts",
+"en": "hmk-play-store-drafts"
+},
+"act": {
+"ar": "متوقف",
+"en": "Blocked"
+},
+"st": "blocked",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b136",
+"d": "2026-11-28",
+"tm": "23:24",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-01 triage",
+"en": "HQ-01 triage"
+},
+"t": {
+"ar": "scout2-newpc-lfm3-audio",
+"en": "scout2-newpc-lfm3-audio"
+},
+"act": {
+"ar": "متوقف · التالي: HQ-00 CEO",
+"en": "Blocked · next: HQ-00 CEO"
+},
+"st": "blocked",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b137",
+"d": "2026-11-28",
+"tm": "23:24",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-01 triage",
+"en": "HQ-01 triage"
+},
+"t": {
+"ar": "hazawi-own-voice-narration",
+"en": "hazawi-own-voice-narration"
+},
+"act": {
+"ar": "منجز · التالي: HQ-60",
+"en": "Done · next: HQ-60"
+},
+"st": "done",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b138",
+"d": "2026-11-28",
+"tm": "23:24",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-01 triage",
+"en": "HQ-01 triage"
+},
+"t": {
+"ar": "gov-services-intake",
+"en": "gov-services-intake"
+},
+"act": {
+"ar": "متوقف",
+"en": "Blocked"
+},
+"st": "blocked",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b139",
+"d": "2026-11-28",
+"tm": "23:24",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-01",
+"en": "HQ-01"
+},
+"t": {
+"ar": "hq01-rhythm-v3b",
+"en": "hq01-rhythm-v3b"
+},
+"act": {
+"ar": "superseded · التالي: HQ-00 CEO",
+"en": "Superseded · next: HQ-00 CEO"
+},
+"st": "superseded",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b140",
+"d": "2026-11-28",
+"tm": "23:24",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-01 triage",
+"en": "HQ-01 triage"
+},
+"t": {
+"ar": "eid-al-etihad-55-content",
+"en": "eid-al-etihad-55-content"
+},
+"act": {
+"ar": "متوقف · التالي: HQ-00 CEO",
+"en": "Blocked · next: HQ-00 CEO"
+},
+"st": "blocked",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b141",
+"d": "2026-11-28",
+"tm": "23:24",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-01 triage",
+"en": "HQ-01 triage"
+},
+"t": {
+"ar": "islamic-app-v0.8-plan-DRAFT",
+"en": "islamic-app-v0.8-plan-DRAFT"
+},
+"act": {
+"ar": "متوقف",
+"en": "Blocked"
+},
+"st": "blocked",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b142",
+"d": "2026-11-28",
+"tm": "23:24",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-01 triage",
+"en": "HQ-01 triage"
+},
+"t": {
+"ar": "ceo-only-comms-2026-11-21",
+"en": "ceo-only-comms-2026-11-21"
+},
+"act": {
+"ar": "متوقف · التالي: HQ-00 CEO",
+"en": "Blocked · next: HQ-00 CEO"
+},
+"st": "blocked",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b143",
+"d": "2026-11-28",
+"tm": "23:24",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-01 triage",
+"en": "HQ-01 triage"
+},
+"t": {
+"ar": "hmk-1.16u-today-at-home",
+"en": "hmk-1.16u-today-at-home"
+},
+"act": {
+"ar": "متوقف",
+"en": "Blocked"
+},
+"st": "blocked",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b144",
+"d": "2026-11-28",
+"tm": "23:24",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-01 triage",
+"en": "HQ-01 triage"
+},
+"t": {
+"ar": "books-kids-letter-tracing",
+"en": "books-kids-letter-tracing"
+},
+"act": {
+"ar": "frozen",
+"en": "Frozen"
+},
+"st": "frozen",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b145",
+"d": "2026-11-28",
+"tm": "23:24",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-01 triage",
+"en": "HQ-01 triage"
+},
+"t": {
+"ar": "books-ramadan-planner-2027",
+"en": "books-ramadan-planner-2027"
+},
+"act": {
+"ar": "frozen",
+"en": "Frozen"
+},
+"st": "frozen",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b146",
+"d": "2026-11-28",
+"tm": "23:24",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-01 triage",
+"en": "HQ-01 triage"
+},
+"t": {
+"ar": "youtube-ai-in-a-minute",
+"en": "youtube-ai-in-a-minute"
+},
+"act": {
+"ar": "متوقف · التالي: HQ-06",
+"en": "Blocked · next: HQ-06"
+},
+"st": "blocked",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b147",
+"d": "2026-11-28",
+"tm": "23:24",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-01 triage",
+"en": "HQ-01 triage"
+},
+"t": {
+"ar": "youtube-ai-in-a-minute-v3",
+"en": "youtube-ai-in-a-minute-v3"
+},
+"act": {
+"ar": "متوقف · التالي: HQ-06",
+"en": "Blocked · next: HQ-06"
+},
+"st": "blocked",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b148",
+"d": "2026-11-28",
+"tm": "23:24",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-01 triage",
+"en": "HQ-01 triage"
+},
+"t": {
+"ar": "quran-shorts",
+"en": "quran-shorts"
+},
+"act": {
+"ar": "متوقف · التالي: HQ-00 CEO",
+"en": "Blocked · next: HQ-00 CEO"
+},
+"st": "blocked",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b149",
+"d": "2026-11-28",
+"tm": "23:24",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-01 triage",
+"en": "HQ-01 triage"
+},
+"t": {
+"ar": "victims-eye-championship-pack",
+"en": "victims-eye-championship-pack"
+},
+"act": {
+"ar": "مفتوح · التالي: HQ-30",
+"en": "Open · next: HQ-30"
+},
+"st": "open",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b150",
+"d": "2026-11-28",
+"tm": "23:24",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-01 triage",
+"en": "HQ-01 triage"
+},
+"t": {
+"ar": "youtube-internal-batch-2026-11-26-free-first",
+"en": "youtube-internal-batch-2026-11-26-free-first"
+},
+"act": {
+"ar": "مفتوح · التالي: HQ-00 CEO",
+"en": "Open · next: HQ-00 CEO"
+},
+"st": "open",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b151",
+"d": "2026-11-28",
+"tm": "23:24",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-01 triage",
+"en": "HQ-01 triage"
+},
+"t": {
+"ar": "islamic-v07-scholar-briefing",
+"en": "islamic-v07-scholar-briefing"
+},
+"act": {
+"ar": "مفتوح · التالي: HQ-00 CEO",
+"en": "Open · next: HQ-00 CEO"
+},
+"st": "open",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b152",
+"d": "2026-11-28",
+"tm": "23:24",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-01",
+"en": "HQ-01"
+},
+"t": {
+"ar": "hq01-org-v4-rollout",
+"en": "hq01-org-v4-rollout"
+},
+"act": {
+"ar": "يعمل · التالي: HQ-00 CEO",
+"en": "Running · next: HQ-00 CEO"
+},
+"st": "running",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b26",
+"d": "2026-11-28",
+"tm": "23:30",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-11 (from HQ-15, v4 merge)",
+"en": "HQ-11 (from HQ-15, v4 merge)"
+},
+"t": {
+"ar": "bh-permits-check",
+"en": "bh-permits-check"
+},
+"act": {
+"ar": "تم التسليم · التالي: HQ-10",
+"en": "Delivered · next: HQ-10"
+},
+"st": "delivered",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b129",
+"d": "2026-11-28",
+"tm": "23:30",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-14 العقود والتكاليف",
+"en": "HQ-14 العقود والتكاليف"
+},
+"t": {
+"ar": "hq14-merge-to-hq11",
+"en": "hq14-merge-to-hq11"
+},
+"act": {
+"ar": "handed · التالي: HQ-11 / HQ-00 CEO",
+"en": "Handed · next: HQ-11 / HQ-00 CEO"
+},
+"st": "handed",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b153",
+"d": "2026-11-28",
+"tm": "23:30",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-35 استوديو الكتب الرقمية",
+"en": "HQ-35 استوديو الكتب الرقمية"
+},
+"t": {
+"ar": "hq35-freeze-v4",
+"en": "hq35-freeze-v4"
+},
+"act": {
+"ar": "frozen · التالي: HQ-00 CEO",
+"en": "Frozen · next: HQ-00 CEO"
+},
+"st": "frozen",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b155",
+"d": "2026-11-28",
+"tm": "23:36",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-22",
+"en": "HQ-22"
+},
+"t": {
+"ar": "hmk-site-landing-local",
+"en": "hmk-site-landing-local"
+},
+"act": {
+"ar": "draft · التالي: HQ-95 / CEO → HQ-13 + HQ-06 review",
+"en": "Draft · next: HQ-95 / CEO → HQ-13 + HQ-06 review"
+},
+"st": "draft",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b156",
+"d": "2026-11-28",
+"tm": "23:36",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-21 المبيعات",
+"en": "HQ-21 المبيعات"
+},
+"t": {
+"ar": "hq21-hmk-price-sheet-v1",
+"en": "hq21-hmk-price-sheet-v1"
+},
+"act": {
+"ar": "منجز · التالي: HQ-95 / CEO",
+"en": "Done · next: HQ-95 / CEO"
+},
+"st": "done",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b154",
+"d": "2026-11-28",
+"tm": "23:45",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-95 الشراكات",
+"en": "HQ-95 الشراكات"
+},
+"t": {
+"ar": "hq95-sales-unit-v4",
+"en": "hq95-sales-unit-v4"
+},
+"act": {
+"ar": "week-1",
+"en": "Week-1"
+},
+"st": "week-1",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b157",
+"d": "2026-11-29",
+"tm": "15:39",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "Grok Bot",
+"en": "Grok Bot"
+},
+"t": {
+"ar": "vladojoinee-applied",
+"en": "vladojoinee-applied"
+},
+"act": {
+"ar": "منجز",
+"en": "Done"
+},
+"st": "done",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b159",
+"d": "2026-11-29",
+"tm": "19:55",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "Grok Bot",
+"en": "Grok Bot"
+},
+"t": {
+"ar": "quality-upgrade-2026-11",
+"en": "quality-upgrade-2026-11"
+},
+"act": {
+"ar": "phase",
+"en": "Phase"
+},
+"st": "phase",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b160",
+"d": "2026-11-29",
+"tm": "20:30",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "Grok Bot",
+"en": "Grok Bot"
+},
+"t": {
+"ar": "gulf-agents-v2-design",
+"en": "gulf-agents-v2-design"
+},
+"act": {
+"ar": "review",
+"en": "Review"
+},
+"st": "review",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b161",
+"d": "2026-11-30",
+"tm": "07:36",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-01",
+"en": "HQ-01"
+},
+"t": {
+"ar": "monday-card-2026-11-30",
+"en": "monday-card-2026-11-30"
+},
+"act": {
+"ar": "card · التالي: HQ-00 CEO",
+"en": "Card · next: HQ-00 CEO"
+},
+"st": "card",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "tatweer2-1",
+"d": "2026-12-01",
+"tm": "00:10",
+"cat": "comp",
+"type": "comp_start",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"c": {
+"ar": "هاكاثون تطوير 2 · الظفرة",
+"en": "Tatweer Hackathon 2 · Al Dhafra"
+},
+"t": {
+"ar": "انطلاق البناء والتحديات (19 يوماً)",
+"en": "Build starts, challenges out (19 days)"
+},
+"act": {
+"ar": "اختيار مكان ومشكلة واحدة",
+"en": "Pick one place and one problem"
+},
+"st": "registered",
+"imp": 2,
+"src": "registry/competitions.json"
+},
+{
+"id": "buildhybrid-0",
+"d": "2026-12-01",
+"tm": "02:00",
+"cat": "comp",
+"type": "comp_deadline",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"c": {
+"ar": "#BuildHybridAI 2026",
+"en": "#BuildHybridAI 2026"
+},
+"t": {
+"ar": "آخر موعد للتسليم",
+"en": "Submission deadline"
+},
+"act": {
+"ar": "التسليم غير مؤكّد",
+"en": "Submission not confirmed"
+},
+"st": "registered",
+"imp": 3,
+"src": "registry/competitions.json"
+},
+{
+"id": "createagents-1",
+"d": "2026-12-01",
+"tm": "15:00",
+"cat": "comp",
+"type": "comp_round",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"c": {
+"ar": "بطولة صناعة وكلاء الذكاء الاصطناعي",
+"en": "Create AI Agents Championship"
+},
+"t": {
+"ar": "ورشة 2: اختبار الوكيل تحت الضغط",
+"en": "Workshop 2: test your agent under pressure"
+},
+"act": {
+"ar": "اختياري · 3–5 مساءً",
+"en": "Optional · 3–5 PM"
+},
+"st": "registered",
+"imp": 3,
+"src": "registry/competitions.json"
+},
+{
+"id": "b162",
+"d": "2026-12-02",
+"tm": "10:55",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-60 المحتوى المرئي",
+"en": "HQ-60 المحتوى المرئي"
+},
+"t": {
+"ar": "produce-clips-2-10-islamic-20261202-1055",
+"en": "produce-clips-2-10-islamic-20261202-1055"
+},
+"act": {
+"ar": "جاهز · التالي: CEO",
+"en": "Ready · next: CEO"
+},
+"st": "ready",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b163",
+"d": "2026-12-02",
+"tm": "10:55",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-60 المحتوى المرئي",
+"en": "HQ-60 المحتوى المرئي"
+},
+"t": {
+"ar": "make-techminutear-shorts-style-reference-20261202-1055",
+"en": "make-techminutear-shorts-style-reference-20261202-1055"
+},
+"act": {
+"ar": "جاهز · التالي: CEO",
+"en": "Ready · next: CEO"
+},
+"st": "ready",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b164",
+"d": "2026-12-02",
+"tm": "10:55",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-60 المحتوى المرئي",
+"en": "HQ-60 المحتوى المرئي"
+},
+"t": {
+"ar": "prepare-repost-pack-all-youtube-20261202-1055",
+"en": "prepare-repost-pack-all-youtube-20261202-1055"
+},
+"act": {
+"ar": "في الطابور · التالي: CEO",
+"en": "Queued · next: CEO"
+},
+"st": "queued",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b165",
+"d": "2026-12-02",
+"tm": "10:55",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-40 تطبيق إسلامي",
+"en": "HQ-40 تطبيق إسلامي"
+},
+"t": {
+"ar": "verify-prayer-time-accuracy-app-20261202-1055",
+"en": "verify-prayer-time-accuracy-app-20261202-1055"
+},
+"act": {
+"ar": "جاهز · التالي: CEO",
+"en": "Ready · next: CEO"
+},
+"st": "ready",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b166",
+"d": "2026-12-02",
+"tm": "10:55",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-02 النماذج الأولية",
+"en": "HQ-02 النماذج الأولية"
+},
+"t": {
+"ar": "fill-tatweer-hackathon-al-dhafra-20261202-1055",
+"en": "fill-tatweer-hackathon-al-dhafra-20261202-1055"
+},
+"act": {
+"ar": "جاهز · التالي: CEO",
+"en": "Ready · next: CEO"
+},
+"st": "ready",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "fairground-0",
+"d": "2026-12-02",
+"tm": "11:59",
+"cat": "comp",
+"type": "comp_deadline",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"c": {
+"ar": "مسابقة Fairground للرسوم المتحركة (CapCut)",
+"en": "Fairground Animation Imagination (CapCut)"
+},
+"t": {
+"ar": "آخر موعد لرفع العمل",
+"en": "Upload deadline"
+},
+"act": {
+"ar": "يحتاج قرارك قبل أي نشر",
+"en": "Needs your OK before any upload"
+},
+"st": "registered",
+"imp": 3,
+"src": "registry/competitions.json"
+},
+{
+"id": "createagents-3",
+"d": "2026-12-04",
+"tm": "15:00",
+"cat": "comp",
+"type": "comp_round",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"c": {
+"ar": "بطولة صناعة وكلاء الذكاء الاصطناعي",
+"en": "Create AI Agents Championship"
+},
+"t": {
+"ar": "اللقاء الأسبوعي للمجتمع 7",
+"en": "Weekly community catch-up 7"
+},
+"act": {
+"ar": "اختياري · أسئلة وتوجيه",
+"en": "Optional · questions and guidance"
+},
+"st": "registered",
+"imp": 3,
+"src": "registry/competitions.json"
+},
+{
+"id": "createagents-2",
+"d": "2026-12-04",
+"tm": null,
+"cat": "comp",
+"type": "comp_start",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"c": {
+"ar": "بطولة صناعة وكلاء الذكاء الاصطناعي",
+"en": "Create AI Agents Championship"
+},
+"t": {
+"ar": "فتح بوابة التسليم",
+"en": "Submission portal opens"
+},
+"act": {
+"ar": "تجهيز العرض والفيديو",
+"en": "Prepare deck and demo video"
+},
+"st": "registered",
+"imp": 2,
+"src": "registry/competitions.json"
+},
+{
+"id": "fairground-1",
+"d": "2026-12-04",
+"tm": null,
+"cat": "comp",
+"type": "comp_result",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"c": {
+"ar": "مسابقة Fairground للرسوم المتحركة (CapCut)",
+"en": "Fairground Animation Imagination (CapCut)"
+},
+"t": {
+"ar": "إعلان المتأهلين",
+"en": "Finalists announced"
+},
+"act": {
+"ar": "متابعة النتيجة",
+"en": "Check the result"
+},
+"st": "registered",
+"imp": 2,
+"src": "registry/competitions.json"
+},
+{
+"id": "tatweer2-2",
+"d": "2026-12-05",
+"tm": "23:59",
+"cat": "comp",
+"type": "comp_round",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"c": {
+"ar": "هاكاثون تطوير 2 · الظفرة",
+"en": "Tatweer Hackathon 2 · Al Dhafra"
+},
+"t": {
+"ar": "نقطة التحقق 1: الفريق والمسار والمشكلة",
+"en": "Check-in 1: team, track and problem"
+},
+"act": {
+"ar": "الرفع في لوحة المشاركين",
+"en": "Submit on the dashboard"
+},
+"st": "registered",
+"imp": 3,
+"src": "registry/competitions.json"
+},
+{
+"id": "deckpixels-0",
+"d": "2026-12-08",
+"tm": "01:00",
+"cat": "comp",
+"type": "comp_deadline",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"c": {
+"ar": "Deck the Pixels · Google × Adobe",
+"en": "Deck the Pixels · Google × Adobe"
+},
+"t": {
+"ar": "آخر موعد للتسليم",
+"en": "Submission deadline"
+},
+"act": {
+"ar": "تصميم السترة وبطاقة العيد",
+"en": "Sweater design and holiday card"
+},
+"st": "registered",
+"imp": 3,
+"src": "registry/competitions.json"
+},
+{
+"id": "redditgame-0",
+"d": "2026-12-09",
+"tm": "06:00",
+"cat": "comp",
+"type": "comp_deadline",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"c": {
+"ar": "هاكاثون لعبة اليوم من Reddit",
+"en": "Reddit Game of the Day Hackathon"
+},
+"t": {
+"ar": "آخر موعد للتسليم",
+"en": "Submission deadline"
+},
+"act": {
+"ar": "لعبة Devvit جاهزة",
+"en": "Devvit game ready"
+},
+"st": "registered",
+"imp": 3,
+"src": "registry/competitions.json"
+},
+{
+"id": "tatweer2-3",
+"d": "2026-12-10",
+"tm": "23:59",
+"cat": "comp",
+"type": "comp_round",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"c": {
+"ar": "هاكاثون تطوير 2 · الظفرة",
+"en": "Tatweer Hackathon 2 · Al Dhafra"
+},
+"t": {
+"ar": "نقطة التحقق 2: الخطة وأول عمل",
+"en": "Check-in 2: plan and first work"
+},
+"act": {
+"ar": "رفع الخطة وأول نسخة",
+"en": "Submit plan and first piece of work"
+},
+"st": "registered",
+"imp": 3,
+"src": "registry/competitions.json"
+},
+{
+"id": "fairground-2",
+"d": "2026-12-10",
+"tm": null,
+"cat": "comp",
+"type": "comp_result",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"c": {
+"ar": "مسابقة Fairground للرسوم المتحركة (CapCut)",
+"en": "Fairground Animation Imagination (CapCut)"
+},
+"t": {
+"ar": "إعلان الفائزين",
+"en": "Winners announced"
+},
+"act": {
+"ar": "متابعة النتيجة",
+"en": "Check the result"
+},
+"st": "registered",
+"imp": 2,
+"src": "registry/competitions.json"
+},
+{
+"id": "qnx-0",
+"d": "2026-12-15",
+"tm": "23:00",
+"cat": "comp",
+"type": "comp_deadline",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"c": {
+"ar": "هاكاثون QNX العالمي",
+"en": "QNX Global Hackathon"
+},
+"t": {
+"ar": "آخر موعد للتسليم",
+"en": "Submission deadline"
+},
+"act": {
+"ar": "مشروع ومقطع عرض",
+"en": "Project and demo video"
+},
+"st": "registered",
+"imp": 3,
+"src": "registry/competitions.json"
+},
+{
+"id": "tatweer2-4",
+"d": "2026-12-15",
+"tm": "23:59",
+"cat": "comp",
+"type": "comp_round",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"c": {
+"ar": "هاكاثون تطوير 2 · الظفرة",
+"en": "Tatweer Hackathon 2 · Al Dhafra"
+},
+"t": {
+"ar": "المرحلة 3: نواة تعمل ومجرّبة مع شخصين",
+"en": "Milestone 3: working core tested with 2 people"
+},
+"act": {
+"ar": "نجاح أو رسوب · اختبار مع شخصين",
+"en": "Pass or fail · test with 2 real people"
+},
+"st": "registered",
+"imp": 3,
+"src": "registry/competitions.json"
+},
+{
+"id": "tatweer2-5",
+"d": "2026-12-19",
+"tm": "23:59",
+"cat": "comp",
+"type": "comp_deadline",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"c": {
+"ar": "هاكاثون تطوير 2 · الظفرة",
+"en": "Tatweer Hackathon 2 · Al Dhafra"
+},
+"t": {
+"ar": "التسليم النهائي: نسخة تعمل وعرض وفيديو",
+"en": "Final submission: MVP, deck and demo video"
+},
+"act": {
+"ar": "مستودع GitHub · فيديو 3 دقائق · 8 شرائح",
+"en": "GitHub repo · 3-min video · 8-slide deck"
+},
+"st": "registered",
+"imp": 3,
+"src": "registry/competitions.json"
+},
+{
+"id": "codegeist-0",
+"d": "2026-12-23",
+"tm": "00:00",
+"cat": "comp",
+"type": "comp_deadline",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"c": {
+"ar": "Codegeist 2026 · Atlassian",
+"en": "Codegeist 2026 · Atlassian"
+},
+"t": {
+"ar": "آخر موعد للتسليم",
+"en": "Submission deadline"
+},
+"act": {
+"ar": "تطبيق Forge وفيديو",
+"en": "Forge app and video"
+},
+"st": "registered",
+"imp": 3,
+"src": "registry/competitions.json"
+},
+{
+"id": "tatweer2-6",
+"d": "2026-12-23",
+"tm": null,
+"cat": "comp",
+"type": "comp_result",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"c": {
+"ar": "هاكاثون تطوير 2 · الظفرة",
+"en": "Tatweer Hackathon 2 · Al Dhafra"
+},
+"t": {
+"ar": "نهاية مراجعة اللجنة (21–23 ديسمبر)",
+"en": "Committee review ends (21–23 Dec)"
+},
+"act": {
+"ar": "انتظار قائمة أفضل 10",
+"en": "Wait for the top-10 list"
+},
+"st": "registered",
+"imp": 2,
+"src": "registry/competitions.json"
+},
+{
+"id": "tatweer2-7",
+"d": "2026-12-26",
+"tm": null,
+"cat": "comp",
+"type": "comp_result",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"c": {
+"ar": "هاكاثون تطوير 2 · الظفرة",
+"en": "Tatweer Hackathon 2 · Al Dhafra"
+},
+"t": {
+"ar": "النهائيات في ليوا · مسار المجتمع",
+"en": "Finals in Liwa · Community track"
+},
+"act": {
+"ar": "للمتأهلين فقط · عرض مباشر",
+"en": "Finalists only · live demo"
+},
+"st": "registered",
+"imp": 2,
+"src": "registry/competitions.json"
+},
+{
+"id": "createagents-4",
+"d": "2027-01-04",
+"tm": "23:59",
+"cat": "comp",
+"type": "comp_deadline",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"c": {
+"ar": "بطولة صناعة وكلاء الذكاء الاصطناعي",
+"en": "Create AI Agents Championship"
+},
+"t": {
+"ar": "آخر موعد للتسليم",
+"en": "Submission deadline"
+},
+"act": {
+"ar": "نموذج أولي + عرض + فيديو",
+"en": "Prototype, pitch deck and demo video"
+},
+"st": "registered",
+"imp": 3,
+"src": "registry/competitions.json"
+},
+{
+"id": "chroma2-0",
+"d": "2027-01-08",
+"tm": "11:45",
+"cat": "comp",
+"type": "comp_deadline",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"c": {
+"ar": "جوائز Chroma الموسم 2",
+"en": "Chroma Awards Season 2"
+},
+"t": {
+"ar": "آخر موعد للتسليم",
+"en": "Submission deadline"
+},
+"act": {
+"ar": "تجهيز العمل قبل الموعد",
+"en": "Prepare the entry before the deadline"
+},
+"st": "registered",
+"imp": 3,
+"src": "registry/competitions.json"
+},
+{
+"id": "chroma2-1",
+"d": "2027-02-11",
+"tm": null,
+"cat": "comp",
+"type": "comp_result",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"c": {
+"ar": "جوائز Chroma الموسم 2",
+"en": "Chroma Awards Season 2"
+},
+"t": {
+"ar": "بث إعلان الفائزين (تقريبي)",
+"en": "Winners livestream (approx.)"
+},
+"act": {
+"ar": "متابعة النتيجة",
+"en": "Check the result"
+},
+"st": "registered",
+"imp": 2,
+"src": "registry/competitions.json"
+},
+{
+"id": "bm-0",
+"d": "2027-03-02",
+"tm": null,
+"cat": "bot",
+"type": "bot_due",
+"bot": {
+"ar": "متجر Shopify",
+"en": "Shopify store"
+},
+"t": {
+"ar": "انتهاء سعر Shopify الترويجي",
+"en": "Shopify promo price ends"
+},
+"act": {
+"ar": "يصبح 32 دولاراً شهرياً · قرّر قبله",
+"en": "Becomes USD 32/month · decide before"
+},
+"st": "due",
+"imp": 2,
+"src": "registry/competitions.json"
+},
+{
+"id": "createagents-5",
+"d": "2027-05-06",
+"tm": null,
+"cat": "comp",
+"type": "comp_result",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"c": {
+"ar": "بطولة صناعة وكلاء الذكاء الاصطناعي",
+"en": "Create AI Agents Championship"
+},
+"t": {
+"ar": "النهائي الكبير في دبي",
+"en": "Grand Finale in Dubai"
+},
+"act": {
+"ar": "12 متأهلاً · 4 فئات",
+"en": "12 finalists · 4 categories"
+},
+"st": "registered",
+"imp": 2,
+"src": "registry/competitions.json"
+}
+],
+"routines": [
+{
+"id": "r0",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"t": {
+"ar": "التطور اليومي",
+"en": "Daily evolution"
+},
+"rule": "daily",
+"dow": null,
+"tm": "07:30",
+"st": "up",
+"since": null,
+"when": {
+"ar": "يومي 7:30",
+"en": "Daily 7:30"
+},
+"note": {
+"ar": "",
+"en": ""
+},
+"imp": 1
+},
+{
+"id": "r1",
+"bot": {
+"ar": "الأسواق - HMK",
+"en": "Markets - HMK"
+},
+"t": {
+"ar": "التداول التجريبي الحلال",
+"en": "Halal paper trading"
+},
+"rule": "daily",
+"dow": null,
+"tm": "08:00",
+"st": "hold",
+"since": "2026-11-17",
+"when": {
+"ar": "يومي 8:00",
+"en": "Daily 8:00"
+},
+"note": {
+"ar": "موقوف 17 نوفمبر",
+"en": "Paused 17 Nov"
+},
+"imp": 1
+},
+{
+"id": "r2",
+"bot": {
+"ar": "الأسواق - HMK",
+"en": "Markets - HMK"
+},
+"t": {
+"ar": "ملخص TradingView",
+"en": "TradingView brief"
+},
+"rule": "weekly",
+"dow": [
+1,
+2,
+3,
+4,
+5
+],
+"tm": "08:30",
+"st": "hold",
+"since": "2026-11-17",
+"when": {
+"ar": "أيام العمل 8:30",
+"en": "Weekdays 8:30"
+},
+"note": {
+"ar": "موقوف 17 نوفمبر",
+"en": "Paused 17 Nov"
+},
+"imp": 1
+},
+{
+"id": "r3",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"t": {
+"ar": "التقرير اليومي للمشاريع",
+"en": "Daily projects report"
+},
+"rule": "daily",
+"dow": null,
+"tm": "09:00",
+"st": "up",
+"since": null,
+"when": {
+"ar": "يومي 9:00",
+"en": "Daily 9:00"
+},
+"note": {
+"ar": "",
+"en": ""
+},
+"imp": 1
+},
+{
+"id": "r4",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"t": {
+"ar": "أفكار الفرص الأسبوعية",
+"en": "Weekly opportunity ideas"
+},
+"rule": "weekly",
+"dow": [
+0
+],
+"tm": "13:30",
+"st": "up",
+"since": null,
+"when": {
+"ar": "الأحد 13:30",
+"en": "Sun 13:30"
+},
+"note": {
+"ar": "",
+"en": ""
+},
+"imp": 2
+},
+{
+"id": "r5",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"t": {
+"ar": "فحص الجودة الأسبوعي",
+"en": "Weekly quality check"
+},
+"rule": "weekly",
+"dow": [
+5
+],
+"tm": "17:30",
+"st": "up",
+"since": null,
+"when": {
+"ar": "الجمعة 17:30",
+"en": "Fri 17:30"
+},
+"note": {
+"ar": "لم يعمل بعد",
+"en": "Never run yet"
+},
+"imp": 2
+},
+{
+"id": "r6",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"t": {
+"ar": "المراجعة الأسبوعية",
+"en": "Weekly review"
+},
+"rule": "weekly",
+"dow": [
+5
+],
+"tm": "18:00",
+"st": "up",
+"since": null,
+"when": {
+"ar": "الجمعة 18:00",
+"en": "Fri 18:00"
+},
+"note": {
+"ar": "",
+"en": ""
+},
+"imp": 2
+},
+{
+"id": "r7",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"t": {
+"ar": "نشر IQRA اليومي",
+"en": "Daily IQRA publish"
+},
+"rule": "daily",
+"dow": null,
+"tm": "18:00",
+"st": "up",
+"since": null,
+"when": {
+"ar": "يومي 18:00",
+"en": "Daily 18:00"
+},
+"note": {
+"ar": "",
+"en": ""
+},
+"imp": 1
+},
+{
+"id": "r8",
+"bot": {
+"ar": "Bridge Bot",
+"en": "Bridge Bot"
+},
+"t": {
+"ar": "Bridge Bot",
+"en": "Bridge Bot"
+},
+"rule": "other",
+"dow": null,
+"tm": null,
+"st": "up",
+"since": null,
+"when": {
+"ar": "عند ورود طلب",
+"en": "On request"
+},
+"note": {
+"ar": "",
+"en": ""
+},
+"imp": 1
+},
+{
+"id": "r9",
+"bot": {
+"ar": "فاهم",
+"en": "FAHEM"
+},
+"t": {
+"ar": "مراقب فاهم",
+"en": "FAHEM monitor"
+},
+"rule": "other",
+"dow": null,
+"tm": null,
+"st": "hold",
+"since": "2026-11-16",
+"when": {
+"ar": "كل 4 ساعات من 7 إلى 23",
+"en": "Every 4 hours, 7–23"
+},
+"note": {
+"ar": "موقوف 16 نوفمبر",
+"en": "Stopped 16 Nov"
+},
+"imp": 1
+},
+{
+"id": "r10",
+"bot": {
+"ar": "فاهم",
+"en": "FAHEM"
+},
+"t": {
+"ar": "طابور فاهم الموحد",
+"en": "FAHEM unified queue"
+},
+"rule": "other",
+"dow": null,
+"tm": null,
+"st": "hold",
+"since": "2026-11-16",
+"when": {
+"ar": "متكرر",
+"en": "Recurring"
+},
+"note": {
+"ar": "موقوف 16 نوفمبر",
+"en": "Stopped 16 Nov"
+},
+"imp": 1
+},
+{
+"id": "r11",
+"bot": {
+"ar": "فاهم",
+"en": "FAHEM"
+},
+"t": {
+"ar": "حارس السكربت كل ساعة",
+"en": "Hourly script guard"
+},
+"rule": "other",
+"dow": null,
+"tm": null,
+"st": "hold",
+"since": null,
+"when": {
+"ar": "كل ساعة",
+"en": "Hourly"
+},
+"note": {
+"ar": "موقوف",
+"en": "Paused"
+},
+"imp": 1
+},
+{
+"id": "r12",
+"bot": {
+"ar": "فاهم",
+"en": "FAHEM"
+},
+"t": {
+"ar": "طابور NotebookLM",
+"en": "NotebookLM queue"
+},
+"rule": "other",
+"dow": null,
+"tm": null,
+"st": "hold",
+"since": null,
+"when": {
+"ar": "متكرر",
+"en": "Recurring"
+},
+"note": {
+"ar": "موقوف",
+"en": "Paused"
+},
+"imp": 1
+}
+],
+"decisions": [
+{
+"id": "d7877e4f227",
+"t": {
+"ar": "اختيار أول تطبيق للنشر",
+"en": "Choose the first app to publish"
+},
+"due": null,
+"kind": "waiting",
+"src": {
+"ar": "بانتظار قرارك",
+"en": "Awaiting your decision"
+},
+"since": "2026-12-02"
+},
+{
+"id": "d07c5e9ce0d",
+"t": {
+"ar": "فحص وتثبيت النسخ التجريبية الجديدة",
+"en": "Scan and install the new debug builds"
+},
+"due": null,
+"kind": "waiting",
+"src": {
+"ar": "بانتظار قرارك",
+"en": "Awaiting your decision"
+},
+"since": "2026-12-02"
+},
+{
+"id": "db7ae393772",
+"t": {
+"ar": "موعد Google Play قرابة 28 نوفمبر",
+"en": "Google Play date around 28 November"
+},
+"due": null,
+"kind": "waiting",
+"src": {
+"ar": "بانتظار قرارك",
+"en": "Awaiting your decision"
+},
+"since": "2026-12-02"
+},
+{
+"id": "dfee65bd198",
+"t": {
+"ar": "قرار إنارة KNX/DALI",
+"en": "KNX/DALI lighting decision"
+},
+"due": null,
+"kind": "waiting",
+"src": {
+"ar": "بانتظار قرارك",
+"en": "Awaiting your decision"
+},
+"since": "2026-12-02"
+},
+{
+"id": "d2d3b67124e",
+"t": {
+"ar": "ميزانية متجر Shopify",
+"en": "Shopify store budget"
+},
+"due": null,
+"kind": "waiting",
+"src": {
+"ar": "بانتظار قرارك",
+"en": "Awaiting your decision"
+},
+"since": "2026-12-02"
+},
+{
+"id": "d6cd6913751",
+"t": {
+"ar": "قائمة تنظيف الصندوق",
+"en": "Box cleanup list"
+},
+"due": null,
+"kind": "waiting",
+"src": {
+"ar": "بانتظار قرارك",
+"en": "Awaiting your decision"
+},
+"since": "2026-12-02"
+},
+{
+"id": "dbdc6f1dedc",
+"t": {
+"ar": "box-runner-restart",
+"en": "box-runner-restart"
+},
+"note": {
+"ar": "done (FAHEM autostart blocked pending OK)",
+"en": "done (FAHEM autostart blocked pending OK)"
+},
+"due": "2026-11-23",
+"kind": "board",
+"src": {
+"ar": "لوحة المهام",
+"en": "Task board"
+},
+"since": "2026-11-20"
+},
+{
+"id": "df69fe6e3dd",
+"t": {
+"ar": "newpc-docker-power",
+"en": "newpc-docker-power"
+},
+"note": {
+"ar": "partial: power done; Docker needs VM Platform + reboot",
+"en": "partial: power done; Docker needs VM Platform + reboot"
+},
+"due": "2026-11-23",
+"kind": "board",
+"src": {
+"ar": "لوحة المهام",
+"en": "Task board"
+},
+"since": "2026-11-20"
+},
+{
+"id": "d9227e62d2d",
+"t": {
+"ar": "box-pc-ollama",
+"en": "box-pc-ollama"
+},
+"note": {
+"ar": "partial: PC side ok over tailnet; box blocked at platform proxy",
+"en": "partial: PC side ok over tailnet; box blocked at platform proxy"
+},
+"due": "2026-11-23",
+"kind": "board",
+"src": {
+"ar": "لوحة المهام",
+"en": "Task board"
+},
+"since": "2026-11-20"
+},
+{
+"id": "db836daa491",
+"t": {
+"ar": "usage-push-hmk-play",
+"en": "usage-push-hmk-play"
+},
+"note": {
+"ar": "partial: drafts done; needs name, targetSdk 36 OK, demo-data build",
+"en": "partial: drafts done; needs name, targetSdk 36 OK, demo-data build"
+},
+"due": "2026-11-23",
+"kind": "board",
+"src": {
+"ar": "لوحة المهام",
+"en": "Task board"
+},
+"since": "2026-11-20"
+},
+{
+"id": "d5c29519edc",
+"t": {
+"ar": "gov-services-intake",
+"en": "gov-services-intake"
+},
+"note": {
+"ar": "open (tracker.md built)",
+"en": "open (tracker.md built)"
+},
+"due": "2026-11-24",
+"kind": "board",
+"src": {
+"ar": "لوحة المهام",
+"en": "Task board"
+},
+"since": "2026-11-21"
+},
+{
+"id": "d986be5ac45",
+"t": {
+"ar": "hmk-1.16u-today-at-home",
+"en": "hmk-1.16u-today-at-home"
+},
+"note": {
+"ar": "built: 1.16u vc54 commit 1c1aa63 (not pushed), APK sha256 …6667; no-scroll 0 bad both sizes AR, 0 cut rows; scan NOT don",
+"en": "built: 1.16u vc54 commit 1c1aa63 (not pushed), APK sha256 …6667; no-scroll 0 bad both sizes AR, 0 cut rows; scan NOT don"
+},
+"due": "2026-11-24",
+"kind": "board",
+"src": {
+"ar": "لوحة المهام",
+"en": "Task board"
+},
+"since": "2026-11-21"
+},
+{
+"id": "dd94783e622",
+"t": {
+"ar": "hmk-play-org-account-trigger",
+"en": "hmk-play-org-account-trigger"
+},
+"note": {
+"ar": "in-progress (usage routine)",
+"en": "in-progress (usage routine)"
+},
+"due": "2026-11-25",
+"kind": "board",
+"src": {
+"ar": "لوحة المهام",
+"en": "Task board"
+},
+"since": "2026-11-22"
+},
+{
+"id": "d41ce67cb84",
+"t": {
+"ar": "wasmi-rc3.7-prescan",
+"en": "wasmi-rc3.7-prescan"
+},
+"note": {
+"ar": "done: 1.0.0-rc3.7 vc2 APK SHA-256 …; local official-detector pre-check OK (0 findings); official scan NOT run (need Hama",
+"en": "done: 1.0.0-rc3.7 vc2 APK SHA-256 …; local official-detector pre-check OK (0 findings); official scan NOT run (need Hama"
+},
+"due": "2026-11-25",
+"kind": "board",
+"src": {
+"ar": "لوحة المهام",
+"en": "Task board"
+},
+"since": "2026-11-22"
+},
+{
+"id": "d5bef4c78d8",
+"t": {
+"ar": "quality-upgrade-2026-11",
+"en": "quality-upgrade-2026-11"
+},
+"note": {
+"ar": "phase 1 done: audit 23 products, top3 Gulf agents AI Local site, 5 quick wins (handoffs)",
+"en": "phase 1 done: audit 23 products, top3 Gulf agents AI Local site, 5 quick wins (handoffs)"
+},
+"due": "2026-12-02",
+"kind": "board",
+"src": {
+"ar": "لوحة المهام",
+"en": "Task board"
+},
+"since": "2026-11-29"
+},
+{
+"id": "dd7cd63e919",
+"t": {
+"ar": "gulf-agents-v2-design",
+"en": "gulf-agents-v2-design"
+},
+"note": {
+"ar": "review: HMK B2B kit v1.1 + Gulf agents landing v2 & WhatsApp-style demo v2, voice note, Figma 4 frames; score 69→72→88 (",
+"en": "review: HMK B2B kit v1.1 + Gulf agents landing v2 & WhatsApp-style demo v2, voice note, Figma 4 frames; score 69→72→88 ("
+},
+"due": "2026-12-02",
+"kind": "board",
+"src": {
+"ar": "لوحة المهام",
+"en": "Task board"
+},
+"since": "2026-11-29"
+},
+{
+"id": "de3464012cc",
+"t": {
+"ar": "مسابقة Fairground للرسوم المتحركة (CapCut): آخر موعد لرفع العمل",
+"en": "Fairground Animation Imagination (CapCut): Upload deadline"
+},
+"note": {
+"ar": "يحتاج قرارك قبل أي نشر",
+"en": "Needs your OK before any upload"
+},
+"due": "2026-12-02",
+"tm": "11:59",
+"kind": "event",
+"src": {
+"ar": "التقويم",
+"en": "Calendar"
+},
+"since": "2026-12-02"
+}
+],
+"sources": [
+"registry/competitions.json",
+"team-usage.json rhythm",
+"BOARD.md",
+"hmk-view.json",
+"decisions: waiting + BOARD next-owner + events needing your OK"
+]
 }

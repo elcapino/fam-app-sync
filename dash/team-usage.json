@@ -1,16 +1,16 @@
 {
   "label": {
-    "ar": "حصة كل بوت من استهلاك الأسبوع · حتى 2 ديسمبر",
-    "en": "Each bot's share of this week's usage · to 2 Dec"
+    "ar": "الأسبوع الحالي حتى 24 نوفمبر",
+    "en": "Current week as of 24 Nov"
   },
-  "weekly_used_pct": 44.8,
+  "weekly_used_pct": 41,
   "weekly_note": {
     "ar": "مشترك مع تطبيقات أخرى · رصيد إضافي 0 دولار",
     "en": "Shared with other apps · extra credits $0"
   },
   "reset_label": {
-    "ar": "الأحد 6 ديسمبر 13:02 دبي",
-    "en": "Sun 6 Dec 13:02 Dubai"
+    "ar": "الأحد 29 نوفمبر 13:02 دبي",
+    "en": "Sun 29 Nov 13:02 Dubai"
   },
   "ondemand_label": {
     "ar": "<1%",
@@ -238,8 +238,8 @@
     }
   ],
   "weekly_asof": {
-    "ar": "حتى 2 ديسمبر",
-    "en": "as of 2 Dec"
+    "ar": "حتى 24 نوفمبر",
+    "en": "as of 24 Nov"
   },
   "bots_asof": {
     "ar": "حصص البوتات من لقطة اليوم",

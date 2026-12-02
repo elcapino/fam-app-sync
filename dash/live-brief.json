@@ -1,7 +1,7 @@
 {
  "ok": true,
  "version": 1,
- "updated_at": "2026-12-02T15:30:00+04:00",
+ "updated_at": "2026-12-02T17:36:09+04:00",
  "timezone": "Asia/Dubai",
  "source": {
   "ar": "مكتب أبوظبي الإعلامي (RSS رسمي)",
@@ -15,9 +15,9 @@
  "errors": [
   "ar/government-affairs: URLError",
   "en/government-affairs: URLError",
-  "ar/technology: URLError",
   "en/technology: URLError",
-  "ar/sport: URLError"
+  "ar/sport: URLError",
+  "en/sport: URLError"
  ],
  "items": [
   {

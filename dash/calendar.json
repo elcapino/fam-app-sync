@@ -1,12 +1,12 @@
 {
-"built": "2026-12-02 12:47",
+"built": "2026-12-02 12:53",
 "tz": "Asia/Dubai",
 "window_from": "2026-11-02",
 "counts": {
 "bot_delivery": 176,
-"comp_start": 3,
+"comp_start": 8,
 "comp_deadline": 23,
-"comp_round": 6,
+"comp_round": 8,
 "comp_result": 12,
 "routines_plotted": 8,
 "routines_listed_only": 5
@@ -4015,6 +4015,136 @@
 "src": "registry/registrations.json"
 },
 {
+"id": "akool-film-2026-0",
+"d": "2026-12-02",
+"tm": null,
+"cat": "comp",
+"type": "comp_start",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"c": {
+"ar": "تحدي أفلام AKOOL للذكاء الاصطناعي",
+"en": "AKOOL AI Film Challenge"
+},
+"t": {
+"ar": "إنشاء الحساب",
+"en": "Account created"
+},
+"act": {
+"ar": "الحساب جاهز · التسليم بفيلم فقط · لم يُرفع عمل بعد",
+"en": "Account created · entry by film only · no entry submitted yet"
+},
+"st": "account_created",
+"imp": 2,
+"src": "registry/registrations.json"
+},
+{
+"id": "twilio-voice-ai-0",
+"d": "2026-12-02",
+"tm": null,
+"cat": "comp",
+"type": "comp_start",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"c": {
+"ar": "هاكاثون تويليو للوكلاء الصوتيين",
+"en": "Twilio Voice AI Hackathon"
+},
+"t": {
+"ar": "التسجيل في هاكاثون تويليو",
+"en": "Registered for the Twilio Voice AI Hackathon"
+},
+"act": {
+"ar": "مسجّل على ديفبوست",
+"en": "Registered on Devpost"
+},
+"st": "registered",
+"imp": 2,
+"src": "registry/registrations.json"
+},
+{
+"id": "pele-kaggle-0",
+"d": "2026-12-02",
+"tm": null,
+"cat": "comp",
+"type": "comp_start",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"c": {
+"ar": "اختبار الهندسة الأخير · جوجل على كاجل",
+"en": "Google Physical-Engineering's Last Exam (Kaggle)"
+},
+"t": {
+"ar": "إنشاء حساب كاجل · اختبار الهندسة الأخير · لم يُضمّ بعد",
+"en": "Kaggle account created for Physical-Engineering's Last Exam · not joined yet"
+},
+"act": {
+"ar": "متوقف على تحقق الجوال في كاجل",
+"en": "Blocked by Kaggle phone verification"
+},
+"st": "account_created",
+"imp": 2,
+"src": "registry/registrations.json"
+},
+{
+"id": "open-agentic-web-0",
+"d": "2026-12-02",
+"tm": null,
+"cat": "comp",
+"type": "comp_start",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"c": {
+"ar": "تحدي الويب الوكيلي المفتوح",
+"en": "Open Agentic Web Challenge"
+},
+"t": {
+"ar": "التسجيل في تحدي الويب الوكيلي المفتوح",
+"en": "Registered for the Open Agentic Web Challenge"
+},
+"act": {
+"ar": "مسجّل على ديفبوست",
+"en": "Registered on Devpost"
+},
+"st": "registered",
+"imp": 2,
+"src": "registry/registrations.json"
+},
+{
+"id": "name-that-llm-0",
+"d": "2026-12-02",
+"tm": null,
+"cat": "comp",
+"type": "comp_start",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"c": {
+"ar": "مسابقة كاجل: عرّف النموذج",
+"en": "Name That LLM (Kaggle)"
+},
+"t": {
+"ar": "إنشاء حساب كاجل · عرّف النموذج · لم يُضمّ بعد",
+"en": "Kaggle account created for Name That LLM · not joined yet"
+},
+"act": {
+"ar": "متوقف على تحقق الجوال في كاجل",
+"en": "Blocked by Kaggle phone verification"
+},
+"st": "account_created",
+"imp": 2,
+"src": "registry/registrations.json"
+},
+{
 "id": "createagents-3",
 "d": "2026-12-04",
 "tm": "15:00",
@@ -4327,7 +4457,7 @@
 "src": "registry/registrations.json"
 },
 {
-"id": "akool-film-2026-0",
+"id": "akool-film-2026-1",
 "d": "2026-12-20",
 "tm": null,
 "cat": "comp",
@@ -4341,14 +4471,14 @@
 "en": "AKOOL AI Film Challenge"
 },
 "t": {
-"ar": "آخر موعد للتسليم (اليوم منشور بلا ساعة)",
-"en": "Submission deadline (no clock on the official page)"
+"ar": "آخر موعد للتسليم بفيلم فقط",
+"en": "Film-only submission deadline"
 },
 "act": {
-"ar": "مرشّح فقط · لا تسجيل تلقائي · يلزم حساب AKOOL وموافقة قبل أي نشر",
-"en": "Candidate only · no auto-register · AKOOL account and approval before any public post"
+"ar": "التسليم بفيلم فقط · يلزم موافقة قبل أي منشور عام · اليوم بلا ساعة على الصفحة الرسمية",
+"en": "Entry by film only · approval required before any public post · no clock on the official page"
 },
-"st": "candidate",
+"st": "account_created",
 "imp": 3,
 "src": "registry/registrations.json"
 },
@@ -4509,6 +4639,58 @@
 "src": "registry/registrations.json"
 },
 {
+"id": "pele-kaggle-1",
+"d": "2027-01-02",
+"tm": null,
+"cat": "comp",
+"type": "comp_round",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"c": {
+"ar": "اختبار الهندسة الأخير · جوجل على كاجل",
+"en": "Google Physical-Engineering's Last Exam (Kaggle)"
+},
+"t": {
+"ar": "تذكير لاختبار الهندسة الأخير: إغلاق تقريبي خلال شهر · الموعد النهائي غير مؤكد",
+"en": "Reminder for Physical-Engineering's Last Exam: roughly one month to close · exact date TBD"
+},
+"act": {
+"ar": "الحساب جاهز ولم يُضمّ بعد · متوقف على تحقق الجوال · أكد الصفحة الرسمية",
+"en": "Account created, not joined · blocked by phone verification · confirm the official page"
+},
+"st": "account_created",
+"imp": 2,
+"src": "registry/registrations.json"
+},
+{
+"id": "name-that-llm-1",
+"d": "2027-01-02",
+"tm": null,
+"cat": "comp",
+"type": "comp_round",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"c": {
+"ar": "مسابقة كاجل: عرّف النموذج",
+"en": "Name That LLM (Kaggle)"
+},
+"t": {
+"ar": "تذكير لـ«عرّف النموذج»: إغلاق تقريبي خلال شهر · الموعد النهائي غير مؤكد",
+"en": "Reminder for Name That LLM: roughly one month to close · exact date TBD"
+},
+"act": {
+"ar": "الحساب جاهز ولم يُضمّ بعد · متوقف على تحقق الجوال · أكد الصفحة الرسمية",
+"en": "Account created, not joined · blocked by phone verification · confirm the official page"
+},
+"st": "account_created",
+"imp": 2,
+"src": "registry/registrations.json"
+},
+{
 "id": "createagents-4",
 "d": "2027-01-04",
 "tm": "23:59",
@@ -4535,7 +4717,7 @@
 "src": "registry/competitions.json"
 },
 {
-"id": "pele-kaggle-0",
+"id": "pele-kaggle-2",
 "d": "2027-01-06",
 "tm": "03:59",
 "cat": "comp",
@@ -4549,19 +4731,19 @@
 "en": "Google Physical-Engineering's Last Exam (Kaggle)"
 },
 "t": {
-"ar": "آخر موعد للتسليم",
-"en": "Submission deadline"
+"ar": "آخر موعد للتسليم (من البحث، يحتاج تأكيد)",
+"en": "Submission deadline (from research, confirm)"
 },
 "act": {
-"ar": "مرشّح فقط · لا تسجيل تلقائي · 5 يناير 23:59 بالتوقيت العالمي",
-"en": "Candidate only · no auto-register · 5 Jan 23:59 UTC"
+"ar": "لم يُضمّ بعد · متوقف على تحقق الجوال · 5 يناير 23:59 بالتوقيت العالمي · أكد الصفحة الرسمية",
+"en": "Not joined · blocked by phone verification · 5 Jan 23:59 UTC · confirm the official page"
 },
-"st": "candidate",
+"st": "account_created",
 "imp": 3,
 "src": "registry/registrations.json"
 },
 {
-"id": "name-that-llm-0",
+"id": "name-that-llm-2",
 "d": "2027-01-07",
 "tm": "03:59",
 "cat": "comp",
@@ -4575,14 +4757,14 @@
 "en": "Name That LLM (Kaggle)"
 },
 "t": {
-"ar": "آخر موعد لقبول القواعد",
-"en": "Deadline to accept the rules"
+"ar": "آخر موعد لقبول القواعد (من البحث، يحتاج تأكيد)",
+"en": "Deadline to accept the rules (from research, confirm)"
 },
 "act": {
-"ar": "مرشّح فقط · 6 يناير 23:59 بالتوقيت العالمي",
-"en": "Candidate only · 6 Jan 23:59 UTC"
+"ar": "لم يُضمّ بعد · متوقف على تحقق الجوال · 6 يناير 23:59 بالتوقيت العالمي · أكد الصفحة الرسمية",
+"en": "Not joined · blocked by phone verification · 6 Jan 23:59 UTC · confirm the official page"
 },
-"st": "candidate",
+"st": "account_created",
 "imp": 2,
 "src": "registry/registrations.json"
 },
@@ -4613,7 +4795,7 @@
 "src": "registry/competitions.json"
 },
 {
-"id": "open-agentic-web-0",
+"id": "open-agentic-web-1",
 "d": "2027-01-11",
 "tm": "20:00",
 "cat": "comp",
@@ -4631,10 +4813,10 @@
 "en": "Submission deadline"
 },
 "act": {
-"ar": "مرشّح فقط · لا تسجيل تلقائي · 11 يناير 16:00 بالتوقيت العالمي",
-"en": "Candidate only · no auto-register · 11 Jan 16:00 UTC"
+"ar": "آخر موعد 11 يناير 20:00 بتوقيت الإمارات",
+"en": "Deadline 11 Jan 20:00 Dubai"
 },
-"st": "candidate",
+"st": "registered",
 "imp": 3,
 "src": "registry/registrations.json"
 },
@@ -4665,7 +4847,7 @@
 "src": "registry/registrations.json"
 },
 {
-"id": "name-that-llm-1",
+"id": "name-that-llm-3",
 "d": "2027-01-14",
 "tm": "03:59",
 "cat": "comp",
@@ -4679,19 +4861,19 @@
 "en": "Name That LLM (Kaggle)"
 },
 "t": {
-"ar": "آخر موعد للتسليم النهائي",
-"en": "Final submission deadline"
+"ar": "آخر موعد للتسليم النهائي (من البحث، يحتاج تأكيد)",
+"en": "Final submission deadline (from research, confirm)"
 },
 "act": {
-"ar": "مرشّح فقط · لا تسجيل تلقائي · 13 يناير 23:59 بالتوقيت العالمي",
-"en": "Candidate only · no auto-register · 13 Jan 23:59 UTC"
+"ar": "لم يُضمّ بعد · متوقف على تحقق الجوال · 13 يناير 23:59 بالتوقيت العالمي · أكد الصفحة الرسمية",
+"en": "Not joined · blocked by phone verification · 13 Jan 23:59 UTC · confirm the official page"
 },
-"st": "candidate",
+"st": "account_created",
 "imp": 3,
 "src": "registry/registrations.json"
 },
 {
-"id": "akool-film-2026-1",
+"id": "akool-film-2026-2",
 "d": "2027-01-15",
 "tm": null,
 "cat": "comp",
@@ -4712,12 +4894,12 @@
 "ar": "متابعة النتيجة",
 "en": "Check the result"
 },
-"st": "candidate",
+"st": "account_created",
 "imp": 2,
 "src": "registry/registrations.json"
 },
 {
-"id": "open-agentic-web-1",
+"id": "open-agentic-web-2",
 "d": "2027-01-19",
 "tm": null,
 "cat": "comp",
@@ -4738,12 +4920,12 @@
 "ar": "متابعة النتيجة",
 "en": "Check the result"
 },
-"st": "candidate",
+"st": "registered",
 "imp": 2,
 "src": "registry/registrations.json"
 },
 {
-"id": "twilio-voice-ai-0",
+"id": "twilio-voice-ai-1",
 "d": "2027-01-26",
 "tm": "05:00",
 "cat": "comp",
@@ -4757,14 +4939,14 @@
 "en": "Twilio Voice AI Hackathon"
 },
 "t": {
-"ar": "آخر موعد للتسجيل والتسليم",
-"en": "Registration and submission deadline"
+"ar": "آخر موعد للتسليم",
+"en": "Submission deadline"
 },
 "act": {
-"ar": "مرشّح فقط · لا تسجيل تلقائي · 26 يناير 05:00 بتوقيت الإمارات (25 يناير 17:00 بتوقيت المحيط الهادئ)",
-"en": "Candidate only · no auto-register · 26 Jan 05:00 Dubai (25 Jan 17:00 PT)"
+"ar": "يلزم مستودع عام وفيديو عرض أقل من 3 دقائق · 26 يناير 05:00 بتوقيت الإمارات (25 يناير 17:00 بتوقيت المحيط الهادئ)",
+"en": "Public repo and a demo video under 3 minutes · 26 Jan 05:00 Dubai (25 Jan 17:00 PT)"
 },
-"st": "candidate",
+"st": "registered",
 "imp": 3,
 "src": "registry/registrations.json"
 },
@@ -4847,7 +5029,7 @@
 "src": "registry/competitions.json"
 },
 {
-"id": "twilio-voice-ai-1",
+"id": "twilio-voice-ai-2",
 "d": "2027-02-20",
 "tm": "02:00",
 "cat": "comp",
@@ -4868,7 +5050,7 @@
 "ar": "19 فبراير 14:00 بتوقيت المحيط الهادئ",
 "en": "19 Feb 14:00 PT"
 },
-"st": "candidate",
+"st": "registered",
 "imp": 2,
 "src": "registry/registrations.json"
 },

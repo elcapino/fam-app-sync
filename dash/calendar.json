@@ -1,14 +1,13 @@
 {
-"built": "2026-12-02 11:31",
+"built": "2026-12-02 11:32",
 "tz": "Asia/Dubai",
 "window_from": "2026-11-02",
 "counts": {
 "bot_delivery": 176,
-"comp_start": 4,
-"comp_deadline": 9,
+"comp_start": 3,
+"comp_deadline": 16,
 "comp_round": 5,
-"comp_result": 6,
-"bot_due": 1,
+"comp_result": 8,
 "routines_plotted": 8,
 "routines_listed_only": 5
 },
@@ -2456,32 +2455,6 @@
 "src": "hmk-view.json wins"
 },
 {
-"id": "tatweer2-0",
-"d": "2026-11-25",
-"tm": "08:06",
-"cat": "comp",
-"type": "comp_start",
-"bot": {
-"ar": "المدير",
-"en": "CEO"
-},
-"c": {
-"ar": "هاكاثون تطوير 2 · الظفرة",
-"en": "Tatweer Hackathon 2 · Al Dhafra"
-},
-"t": {
-"ar": "تأكيد التسجيل",
-"en": "Registration confirmed"
-},
-"act": {
-"ar": "مسجّل",
-"en": "Registered"
-},
-"st": "registered",
-"imp": 2,
-"src": "registry/competitions.json"
-},
-{
 "id": "b120",
 "d": "2026-11-25",
 "tm": "12:12",
@@ -3828,32 +3801,6 @@
 "src": "BOARD.md"
 },
 {
-"id": "tatweer2-1",
-"d": "2026-12-01",
-"tm": "00:10",
-"cat": "comp",
-"type": "comp_start",
-"bot": {
-"ar": "المدير",
-"en": "CEO"
-},
-"c": {
-"ar": "هاكاثون تطوير 2 · الظفرة",
-"en": "Tatweer Hackathon 2 · Al Dhafra"
-},
-"t": {
-"ar": "انطلاق البناء والتحديات (19 يوماً)",
-"en": "Build starts, challenges out (19 days)"
-},
-"act": {
-"ar": "اختيار مكان ومشكلة واحدة",
-"en": "Pick one place and one problem"
-},
-"st": "registered",
-"imp": 2,
-"src": "registry/competitions.json"
-},
-{
 "id": "buildhybrid-0",
 "d": "2026-12-01",
 "tm": "02:00",
@@ -4042,6 +3989,32 @@
 "src": "registry/competitions.json"
 },
 {
+"id": "tatweer2-0",
+"d": "2026-12-02",
+"tm": null,
+"cat": "comp",
+"type": "comp_start",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"c": {
+"ar": "هاكاثون تطوير الظفرة · النسخة الثانية",
+"en": "Tatweer Hackathon Al Dhafra Edition 2"
+},
+"t": {
+"ar": "التسجيل في مسار المجتمع",
+"en": "Registered, Track 2 Community"
+},
+"act": {
+"ar": "مسجّل",
+"en": "Registered"
+},
+"st": "registered",
+"imp": 2,
+"src": "registry/registrations.json"
+},
+{
 "id": "createagents-3",
 "d": "2026-12-04",
 "tm": "15:00",
@@ -4120,7 +4093,7 @@
 "src": "registry/competitions.json"
 },
 {
-"id": "tatweer2-2",
+"id": "tatweer2-1",
 "d": "2026-12-05",
 "tm": "23:59",
 "cat": "comp",
@@ -4130,20 +4103,46 @@
 "en": "CEO"
 },
 "c": {
-"ar": "هاكاثون تطوير 2 · الظفرة",
-"en": "Tatweer Hackathon 2 · Al Dhafra"
+"ar": "هاكاثون تطوير الظفرة · النسخة الثانية",
+"en": "Tatweer Hackathon Al Dhafra Edition 2"
 },
 "t": {
-"ar": "نقطة التحقق 1: الفريق والمسار والمشكلة",
+"ar": "التأكيد 1: الفريق والمسار والمشكلة",
 "en": "Check-in 1: team, track and problem"
 },
 "act": {
-"ar": "الرفع في لوحة المشاركين",
-"en": "Submit on the dashboard"
+"ar": "الرفع في لوحة المشاركين · آخر موعد 23:59 بتوقيت الإمارات",
+"en": "Submit on the dashboard · deadline 23:59 UAE time"
 },
 "st": "registered",
+"imp": 2,
+"src": "registry/registrations.json"
+},
+{
+"id": "resize-video-0",
+"d": "2026-12-05",
+"tm": null,
+"cat": "comp",
+"type": "comp_deadline",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"c": {
+"ar": "Resize Video, Compress and Crop",
+"en": "Resize Video, Compress and Crop"
+},
+"t": {
+"ar": "تجديد الاشتراك",
+"en": "Subscription renewal"
+},
+"act": {
+"ar": "",
+"en": "annual"
+},
+"st": "active",
 "imp": 3,
-"src": "registry/competitions.json"
+"src": "registry/registrations.json"
 },
 {
 "id": "deckpixels-0",
@@ -4198,7 +4197,7 @@
 "src": "registry/competitions.json"
 },
 {
-"id": "tatweer2-3",
+"id": "tatweer2-2",
 "d": "2026-12-10",
 "tm": "23:59",
 "cat": "comp",
@@ -4208,20 +4207,20 @@
 "en": "CEO"
 },
 "c": {
-"ar": "هاكاثون تطوير 2 · الظفرة",
-"en": "Tatweer Hackathon 2 · Al Dhafra"
+"ar": "هاكاثون تطوير الظفرة · النسخة الثانية",
+"en": "Tatweer Hackathon Al Dhafra Edition 2"
 },
 "t": {
-"ar": "نقطة التحقق 2: الخطة وأول عمل",
+"ar": "التأكيد 2: الخطة وأول عمل",
 "en": "Check-in 2: plan and first work"
 },
 "act": {
-"ar": "رفع الخطة وأول نسخة",
-"en": "Submit plan and first piece of work"
+"ar": "رفع الخطة وأول نسخة · آخر موعد 23:59 بتوقيت الإمارات",
+"en": "Submit the plan and first piece of work · deadline 23:59 UAE time"
 },
 "st": "registered",
-"imp": 3,
-"src": "registry/competitions.json"
+"imp": 2,
+"src": "registry/registrations.json"
 },
 {
 "id": "fairground-2",
@@ -4276,7 +4275,7 @@
 "src": "registry/competitions.json"
 },
 {
-"id": "tatweer2-4",
+"id": "tatweer2-3",
 "d": "2026-12-15",
 "tm": "23:59",
 "cat": "comp",
@@ -4286,23 +4285,23 @@
 "en": "CEO"
 },
 "c": {
-"ar": "هاكاثون تطوير 2 · الظفرة",
-"en": "Tatweer Hackathon 2 · Al Dhafra"
+"ar": "هاكاثون تطوير الظفرة · النسخة الثانية",
+"en": "Tatweer Hackathon Al Dhafra Edition 2"
 },
 "t": {
-"ar": "المرحلة 3: نواة تعمل ومجرّبة مع شخصين",
-"en": "Milestone 3: working core tested with 2 people"
+"ar": "المعلم 3: نواة تعمل، مختبرة مع شخصين حقيقيين (نجاح أو رسوب)",
+"en": "Milestone 3: working core tested with 2 real people (pass or fail)"
 },
 "act": {
-"ar": "نجاح أو رسوب · اختبار مع شخصين",
-"en": "Pass or fail · test with 2 real people"
+"ar": "نجاح أو رسوب · اختبار مع شخصين حقيقيين · آخر موعد 23:59 بتوقيت الإمارات",
+"en": "Pass or fail · test with 2 real people · deadline 23:59 UAE time"
 },
 "st": "registered",
-"imp": 3,
-"src": "registry/competitions.json"
+"imp": 2,
+"src": "registry/registrations.json"
 },
 {
-"id": "tatweer2-5",
+"id": "tatweer2-4",
 "d": "2026-12-19",
 "tm": "23:59",
 "cat": "comp",
@@ -4312,20 +4311,46 @@
 "en": "CEO"
 },
 "c": {
-"ar": "هاكاثون تطوير 2 · الظفرة",
-"en": "Tatweer Hackathon 2 · Al Dhafra"
+"ar": "هاكاثون تطوير الظفرة · النسخة الثانية",
+"en": "Tatweer Hackathon Al Dhafra Edition 2"
 },
 "t": {
-"ar": "التسليم النهائي: نسخة تعمل وعرض وفيديو",
-"en": "Final submission: MVP, deck and demo video"
+"ar": "التسليم النهائي",
+"en": "Final submission"
 },
 "act": {
-"ar": "مستودع GitHub · فيديو 3 دقائق · 8 شرائح",
-"en": "GitHub repo · 3-min video · 8-slide deck"
+"ar": "آخر موعد 23:59 بتوقيت الإمارات",
+"en": "Deadline 23:59 UAE time"
 },
 "st": "registered",
 "imp": 3,
-"src": "registry/competitions.json"
+"src": "registry/registrations.json"
+},
+{
+"id": "tatweer2-5",
+"d": "2026-12-21",
+"tm": null,
+"cat": "comp",
+"type": "comp_result",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"c": {
+"ar": "هاكاثون تطوير الظفرة · النسخة الثانية",
+"en": "Tatweer Hackathon Al Dhafra Edition 2"
+},
+"t": {
+"ar": "بداية التحكيم",
+"en": "Judging starts (21–23 Dec)"
+},
+"act": {
+"ar": "التحكيم من 21 إلى 23 ديسمبر",
+"en": "Judging runs 21–23 Dec"
+},
+"st": "registered",
+"imp": 2,
+"src": "registry/registrations.json"
 },
 {
 "id": "codegeist-0",
@@ -4364,20 +4389,46 @@
 "en": "CEO"
 },
 "c": {
-"ar": "هاكاثون تطوير 2 · الظفرة",
-"en": "Tatweer Hackathon 2 · Al Dhafra"
+"ar": "هاكاثون تطوير الظفرة · النسخة الثانية",
+"en": "Tatweer Hackathon Al Dhafra Edition 2"
 },
 "t": {
-"ar": "نهاية مراجعة اللجنة (21–23 ديسمبر)",
-"en": "Committee review ends (21–23 Dec)"
+"ar": "إعلان أفضل 10",
+"en": "Top 10 announcement"
 },
 "act": {
-"ar": "انتظار قائمة أفضل 10",
-"en": "Wait for the top-10 list"
+"ar": "إعلان أفضل 10 في المسارين 1 و2",
+"en": "Top 10 announced in tracks 1 and 2"
 },
 "st": "registered",
 "imp": 2,
-"src": "registry/competitions.json"
+"src": "registry/registrations.json"
+},
+{
+"id": "grok-bot-ultra-0",
+"d": "2026-12-25",
+"tm": null,
+"cat": "comp",
+"type": "comp_deadline",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"c": {
+"ar": "Grok Bot Ultra",
+"en": "Grok Bot Ultra"
+},
+"t": {
+"ar": "تجديد الاشتراك",
+"en": "Subscription renewal"
+},
+"act": {
+"ar": "",
+"en": "monthly"
+},
+"st": "active",
+"imp": 3,
+"src": "registry/registrations.json"
 },
 {
 "id": "tatweer2-7",
@@ -4390,20 +4441,46 @@
 "en": "CEO"
 },
 "c": {
-"ar": "هاكاثون تطوير 2 · الظفرة",
-"en": "Tatweer Hackathon 2 · Al Dhafra"
+"ar": "هاكاثون تطوير الظفرة · النسخة الثانية",
+"en": "Tatweer Hackathon Al Dhafra Edition 2"
 },
 "t": {
-"ar": "النهائيات في ليوا · مسار المجتمع",
-"en": "Finals in Liwa · Community track"
+"ar": "يوم عرض مسار المجتمع في ليوا",
+"en": "Community demo day in Liwa"
 },
 "act": {
-"ar": "للمتأهلين فقط · عرض مباشر",
-"en": "Finalists only · live demo"
+"ar": "حضوري للفرق العشرة الأولى",
+"en": "In person, top 10 teams"
 },
 "st": "registered",
 "imp": 2,
-"src": "registry/competitions.json"
+"src": "registry/registrations.json"
+},
+{
+"id": "tatweer2-8",
+"d": "2026-12-27",
+"tm": null,
+"cat": "comp",
+"type": "comp_result",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"c": {
+"ar": "هاكاثون تطوير الظفرة · النسخة الثانية",
+"en": "Tatweer Hackathon Al Dhafra Edition 2"
+},
+"t": {
+"ar": "حفل الختام",
+"en": "Closing ceremony"
+},
+"act": {
+"ar": "الختام في ليوا",
+"en": "Closing in Liwa"
+},
+"st": "registered",
+"imp": 2,
+"src": "registry/registrations.json"
 },
 {
 "id": "createagents-4",
@@ -4484,26 +4561,30 @@
 "src": "registry/competitions.json"
 },
 {
-"id": "bm-0",
+"id": "shopify-basic-promo-0",
 "d": "2027-03-02",
 "tm": null,
-"cat": "bot",
-"type": "bot_due",
+"cat": "comp",
+"type": "comp_deadline",
 "bot": {
-"ar": "متجر Shopify",
-"en": "Shopify store"
+"ar": "المدير",
+"en": "CEO"
+},
+"c": {
+"ar": "Shopify Basic (سعر ترويجي)",
+"en": "Shopify Basic (promo rate)"
 },
 "t": {
 "ar": "انتهاء سعر Shopify الترويجي",
 "en": "Shopify promo price ends"
 },
 "act": {
-"ar": "يصبح 32 دولاراً شهرياً · قرّر قبله",
-"en": "Becomes USD 32/month · decide before"
+"ar": "بعدها السعر الاعتيادي شهرياً · قرّر قبله",
+"en": "Then the standard monthly rate · decide before"
 },
-"st": "due",
-"imp": 2,
-"src": "registry/competitions.json"
+"st": "active",
+"imp": 3,
+"src": "registry/registrations.json"
 },
 {
 "id": "createagents-5",
@@ -4530,6 +4611,110 @@
 "st": "registered",
 "imp": 2,
 "src": "registry/competitions.json"
+},
+{
+"id": "qaf-pro-0",
+"d": "2027-10-31",
+"tm": null,
+"cat": "comp",
+"type": "comp_deadline",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"c": {
+"ar": "Qaf Pro",
+"en": "Qaf Pro"
+},
+"t": {
+"ar": "تجديد الاشتراك",
+"en": "Subscription renewal"
+},
+"act": {
+"ar": "",
+"en": "annual"
+},
+"st": "active",
+"imp": 3,
+"src": "registry/registrations.json"
+},
+{
+"id": "microsoft-365-personal-0",
+"d": "2027-11-03",
+"tm": null,
+"cat": "comp",
+"type": "comp_deadline",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"c": {
+"ar": "Microsoft 365 Personal",
+"en": "Microsoft 365 Personal"
+},
+"t": {
+"ar": "تجديد الاشتراك",
+"en": "Subscription renewal"
+},
+"act": {
+"ar": "",
+"en": "annual"
+},
+"st": "active",
+"imp": 3,
+"src": "registry/registrations.json"
+},
+{
+"id": "mistral-pro-0",
+"d": "2027-11-14",
+"tm": null,
+"cat": "comp",
+"type": "comp_deadline",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"c": {
+"ar": "Mistral AI Pro",
+"en": "Mistral AI Pro"
+},
+"t": {
+"ar": "تجديد الاشتراك",
+"en": "Subscription renewal"
+},
+"act": {
+"ar": "",
+"en": "annual"
+},
+"st": "active",
+"imp": 3,
+"src": "registry/registrations.json"
+},
+{
+"id": "elevenlabs-starter-0",
+"d": "2027-11-29",
+"tm": null,
+"cat": "comp",
+"type": "comp_deadline",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"c": {
+"ar": "ElevenLabs Starter",
+"en": "ElevenLabs Starter"
+},
+"t": {
+"ar": "تجديد الاشتراك",
+"en": "Subscription renewal"
+},
+"act": {
+"ar": "",
+"en": "annual"
+},
+"st": "active",
+"imp": 3,
+"src": "registry/registrations.json"
 }
 ],
 "routines": [
@@ -5157,6 +5342,7 @@
 }
 ],
 "sources": [
+"registry/registrations.json",
 "registry/competitions.json",
 "team-usage.json rhythm",
 "BOARD.md",

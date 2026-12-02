@@ -1,7 +1,7 @@
 {
  "ok": true,
  "version": 1,
- "updated_at": "2026-12-02T17:36:09+04:00",
+ "updated_at": "2026-12-02T18:00:00+04:00",
  "timezone": "Asia/Dubai",
  "source": {
   "ar": "مكتب أبوظبي الإعلامي (RSS رسمي)",
@@ -13,8 +13,6 @@
   "procurement": "https://www.adgpg.gov.ae/"
  },
  "errors": [
-  "ar/government-affairs: URLError",
-  "en/government-affairs: URLError",
   "en/technology: URLError",
   "ar/sport: URLError",
   "en/sport: URLError"
@@ -294,6 +292,37 @@
    }
   },
   {
+   "id": "9a7e03f4f2b2",
+   "cat": "government-affairs",
+   "cat_label": {
+    "ar": "شؤون حكومية",
+    "en": "Government"
+   },
+   "topic": "ai",
+   "topics": [
+    "ai",
+    "digital"
+   ],
+   "date": "2026-11-06T00:00:00+04:00",
+   "score": "med",
+   "title": {
+    "ar": "هزاع بن زايد يزور مصنع \"تم\" ويطّلع على مسيرة أبوظبي نحو حكومة قائمة على الذكاء الاصطناعي",
+    "en": "Hazza bin Zayed visits TAMM Factory and reviews Abu Dhabi’s journey towards AI-native government"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/technology/hazza-bin-zayed-visits-tamm-factory-and-reviews-abu-dhabis-journey-towards-ai-native-government/",
+    "en": "https://www.mediaoffice.abudhabi/en/technology/hazza-bin-zayed-visits-tamm-factory-and-reviews-abu-dhabis-journey-towards-ai-native-government/"
+   },
+   "why": {
+    "ar": "قرار أو مبادرة ذكاء اصطناعي في أبوظبي تفتح طلباً على حلول الوكلاء والأتمتة.",
+    "en": "An Abu Dhabi AI move that opens demand for agents and automation."
+   },
+   "act": {
+    "ar": "جهّز عرض «وكيل ذكاء اصطناعي» قصير مرتبط بهذا الخبر.",
+    "en": "Prepare a short AI-agent offer tied to this news."
+   }
+  },
+  {
    "id": "5f26fa2658c9",
    "cat": "economy",
    "cat_label": {
@@ -355,6 +384,36 @@
    }
   },
   {
+   "id": "892074b59a1c",
+   "cat": "government-affairs",
+   "cat_label": {
+    "ar": "شؤون حكومية",
+    "en": "Government"
+   },
+   "topic": "digital",
+   "topics": [
+    "digital"
+   ],
+   "date": "2026-10-30T00:00:00+04:00",
+   "score": "med",
+   "title": {
+    "ar": "جمارك أبوظبي تفوز بجائزة الحكومة الرقمية الخليجية عن مبادرتها «منظومة الجمارك الخفية»",
+    "en": "Abu Dhabi Customs wins GCC Digital Government Award for Invisible Customs initiative"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/government-affairs/abu-dhabi-customs-wins-gcc-digital-government-award-for-invisible-customs-initiative/",
+    "en": "https://www.mediaoffice.abudhabi/en/government-affairs/abu-dhabi-customs-wins-gcc-digital-government-award-for-invisible-customs-initiative/"
+   },
+   "why": {
+    "ar": "تحول رقمي جديد يعني جهات تحتاج تطبيقات وتقييم جاهزية.",
+    "en": "New digital transformation means bodies that need apps and readiness checks."
+   },
+   "act": {
+    "ar": "اعرض «تقييم جاهزية للذكاء الاصطناعي» على جهة مشابهة.",
+    "en": "Offer an AI readiness assessment to a similar organisation."
+   }
+  },
+  {
    "id": "9680be483a73",
    "cat": "economy",
    "cat_label": {
@@ -382,67 +441,6 @@
    "act": {
     "ar": "افتح بوابة مشتريات أبوظبي وشوف إذا فيه مناقصة مناسبة.",
     "en": "Open the Abu Dhabi procurement portal and look for a matching tender."
-   }
-  },
-  {
-   "id": "1799e64faede",
-   "cat": "economy",
-   "cat_label": {
-    "ar": "اقتصاد",
-    "en": "Economy"
-   },
-   "topic": "invest",
-   "topics": [
-    "invest",
-    "health"
-   ],
-   "date": "2026-10-23T00:00:00+04:00",
-   "score": "med",
-   "title": {
-    "ar": "ولي عهد أبوظبي يطَّلع على عدد من المشاريع والاستثمارات الإماراتية الاستراتيجية في جمهورية اليونان",
-    "en": "Crown Prince of Abu Dhabi reviews strategic UAE projects and investments in Greece"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/crown-prince-news/crown-prince-of-abu-dhabi-reviews-strategic-uae-projects-and-investments-in-greece/",
-    "en": "https://www.mediaoffice.abudhabi/en/crown-prince-news/crown-prince-of-abu-dhabi-reviews-strategic-uae-projects-and-investments-in-greece/"
-   },
-   "why": {
-    "ar": "شراكة أو استثمار جديد قد يجلب عملاء يحتاجون حلولاً ذكية.",
-    "en": "A new partnership or investment that may bring clients who need smart solutions."
-   },
-   "act": {
-    "ar": "دوّن الجهات المذكورة كعملاء محتملين لعرض حلول ذكية.",
-    "en": "Note the named bodies as prospects for smart solutions."
-   }
-  },
-  {
-   "id": "069d4ff442e7",
-   "cat": "economy",
-   "cat_label": {
-    "ar": "اقتصاد",
-    "en": "Economy"
-   },
-   "topic": "invest",
-   "topics": [
-    "invest"
-   ],
-   "date": "2026-10-22T00:00:00+04:00",
-   "score": "med",
-   "title": {
-    "ar": "على هامش زيارة ولي عهد أبوظبي.. الإمارات تعلن نيتها ضخ استثمارات إضافية بقيمة 15 مليار يورو في اليونان لتعزيز الشراكة الاقتصادية والاستراتيجية بين البلدين",
-    "en": "On sidelines of Crown Prince of Abu Dhabi’s visit, UAE announces intention to invest additional €15 billion in Greece to strengthen economic and strategic partnership"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/economy/on-sidelines-of-crown-prince-of-abu-dhabis-visit-uae-announces-intention-to-invest-additional-15-billion-in-greece-to-strengthen-economic-and-strategic-partnership/",
-    "en": "https://www.mediaoffice.abudhabi/en/economy/on-sidelines-of-crown-prince-of-abu-dhabis-visit-uae-announces-intention-to-invest-additional-15-billion-in-greece-to-strengthen-economic-and-strategic-partnership/"
-   },
-   "why": {
-    "ar": "شراكة أو استثمار جديد قد يجلب عملاء يحتاجون حلولاً ذكية.",
-    "en": "A new partnership or investment that may bring clients who need smart solutions."
-   },
-   "act": {
-    "ar": "دوّن الجهات المذكورة كعملاء محتملين لعرض حلول ذكية.",
-    "en": "Note the named bodies as prospects for smart solutions."
    }
   }
  ],

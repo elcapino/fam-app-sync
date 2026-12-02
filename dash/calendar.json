@@ -1,9 +1,9 @@
 {
-"built": "2026-12-02 10:53",
+"built": "2026-12-02 11:13",
 "tz": "Asia/Dubai",
 "window_from": "2026-11-02",
 "counts": {
-"bot_delivery": 171,
+"bot_delivery": 176,
 "comp_start": 4,
 "comp_deadline": 9,
 "comp_round": 5,
@@ -3904,6 +3904,116 @@
 "st": "registered",
 "imp": 3,
 "src": "registry/competitions.json"
+},
+{
+"id": "b162",
+"d": "2026-12-02",
+"tm": "10:55",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-60 المحتوى المرئي",
+"en": "HQ-60 المحتوى المرئي"
+},
+"t": {
+"ar": "produce-clips-2-10-islamic-20261202-1055",
+"en": "produce-clips-2-10-islamic-20261202-1055"
+},
+"act": {
+"ar": "جاهز · التالي: CEO",
+"en": "Ready · next: CEO"
+},
+"st": "ready",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b163",
+"d": "2026-12-02",
+"tm": "10:55",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-60 المحتوى المرئي",
+"en": "HQ-60 المحتوى المرئي"
+},
+"t": {
+"ar": "make-techminutear-shorts-style-reference-20261202-1055",
+"en": "make-techminutear-shorts-style-reference-20261202-1055"
+},
+"act": {
+"ar": "جاهز · التالي: CEO",
+"en": "Ready · next: CEO"
+},
+"st": "ready",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b164",
+"d": "2026-12-02",
+"tm": "10:55",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-60 المحتوى المرئي",
+"en": "HQ-60 المحتوى المرئي"
+},
+"t": {
+"ar": "prepare-repost-pack-all-youtube-20261202-1055",
+"en": "prepare-repost-pack-all-youtube-20261202-1055"
+},
+"act": {
+"ar": "في الطابور · التالي: CEO",
+"en": "Queued · next: CEO"
+},
+"st": "queued",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b165",
+"d": "2026-12-02",
+"tm": "10:55",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-40 تطبيق إسلامي",
+"en": "HQ-40 تطبيق إسلامي"
+},
+"t": {
+"ar": "verify-prayer-time-accuracy-app-20261202-1055",
+"en": "verify-prayer-time-accuracy-app-20261202-1055"
+},
+"act": {
+"ar": "جاهز · التالي: CEO",
+"en": "Ready · next: CEO"
+},
+"st": "ready",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b166",
+"d": "2026-12-02",
+"tm": "10:55",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-02 النماذج الأولية",
+"en": "HQ-02 النماذج الأولية"
+},
+"t": {
+"ar": "fill-tatweer-hackathon-al-dhafra-20261202-1055",
+"en": "fill-tatweer-hackathon-al-dhafra-20261202-1055"
+},
+"act": {
+"ar": "جاهز · التالي: CEO",
+"en": "Ready · next: CEO"
+},
+"st": "ready",
+"imp": 1,
+"src": "BOARD.md"
 },
 {
 "id": "fairground-0",

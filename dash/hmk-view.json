@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03 19:41",
-  "built": "2026-12-03 19:41",
+  "updated": "2026-12-03 19:59",
+  "built": "2026-12-03 19:59",
   "brief": [
     {
       "ar": "رخصة HMK AI صدرت في 27 نوفمبر",
@@ -306,10 +306,10 @@
         "id": "fahem",
         "ar": "فاهم",
         "en": "FAHEM",
-        "s": "stop",
+        "s": "go",
         "pct": 80,
-        "ar_n": "متوقف · راجع المراقب",
-        "en_n": "Stopped · check the monitor"
+        "ar_n": "يعمل عبر n8n · واتساب وتيليجرام والطوابير",
+        "en_n": "Running via n8n · WhatsApp, Telegram and queues"
       },
       {
         "id": "drop",
@@ -490,19 +490,19 @@
       {
         "ar": "واتساب",
         "en": "WhatsApp",
-        "s": "stop",
+        "s": "go",
         "n": {
-          "ar": "متوقف",
-          "en": "Stopped"
+          "ar": "يعمل",
+          "en": "Running"
         }
       },
       {
         "ar": "تيليجرام",
         "en": "Telegram",
-        "s": "stop",
+        "s": "go",
         "n": {
-          "ar": "متوقف",
-          "en": "Stopped"
+          "ar": "يعمل",
+          "en": "Running"
         }
       }
     ],
@@ -510,17 +510,17 @@
       {
         "ar": "مراقب القنوات",
         "en": "Channel monitor",
-        "s": "stop"
+        "s": "go"
       },
       {
         "ar": "طابور الردود",
         "en": "Reply queue",
-        "s": "stop"
+        "s": "go"
       },
       {
         "ar": "طابور التقارير",
         "en": "Report queue",
-        "s": "stop"
+        "s": "go"
       }
     ]
   },
@@ -532,10 +532,10 @@
     },
     {
       "name": "Gemini",
-      "v": 2.8,
+      "v": 2.84,
       "cap": 75,
       "day_cap": 15,
-      "day_used": 2.59
+      "day_used": 2.63
     },
     {
       "name": "DeepSeek",
@@ -583,7 +583,7 @@
     }
   ],
   "usage": {
-    "updated": "2026-12-03 19:41 Asia/Dubai",
+    "updated": "2026-12-03 19:59 Asia/Dubai",
     "free_calls_month": 0,
     "saved_usd_month": 0,
     "tools": [
@@ -596,12 +596,12 @@
       },
       {
         "name": "Gemini",
-        "used": 2.8,
+        "used": 2.84,
         "cap": 75,
         "day_cap": 15,
-        "day_used": 2.59,
+        "day_used": 2.63,
         "unit": "$",
-        "pct": 3.7
+        "pct": 3.8
       },
       {
         "name": "DeepSeek",
@@ -631,13 +631,13 @@
         "unit": "$"
       }
     ],
-    "caps_note": "كلود 32.83 درهم (8.94 دولار) وجيميناي 10.28 درهم (2.8 دولار) من السجلات المحلية في 2026-12-03 19:41. التداول موقوف وفاهم يعمل عبر n8n. إيرغو سقف 10 دولار بانتظار التحقق. هيجزفيلد سقف 19 دولار قيد التجهيز. السعر 3.6725 درهم للدولار.",
-    "caps_note_en": "Claude 32.83 AED ($8.94) and Gemini 10.28 AED ($2.8) from local ledgers at 2026-12-03 19:41. Trading stays stopped; FAHEM runs via n8n. Ergo $10 cap pending verification. Higgsfield $19 cap being set up. Peg 3.6725 AED per USD."
+    "caps_note": "كلود 32.83 درهم (8.94 دولار) وجيميناي 10.43 درهم (2.84 دولار) من السجلات المحلية في 2026-12-03 19:59. التداول موقوف وفاهم يعمل عبر n8n. إيرغو سقف 10 دولار بانتظار التحقق. هيجزفيلد سقف 19 دولار قيد التجهيز. السعر 3.6725 درهم للدولار.",
+    "caps_note_en": "Claude 32.83 AED ($8.94) and Gemini 10.43 AED ($2.84) from local ledgers at 2026-12-03 19:59. Trading stays stopped; FAHEM runs via n8n. Ergo $10 cap pending verification. Higgsfield $19 cap being set up. Peg 3.6725 AED per USD."
   },
   "routing": [],
   "apps": [],
   "tools": {
-    "checked": "2026-12-03 19:41",
+    "checked": "2026-12-03 19:59",
     "source": "TOOLS-ROUTING.md",
     "note": "Canonical Spend/Tools tab feed for the APK and PC web app. No keys or emails.",
     "groups": [
@@ -8380,7 +8380,7 @@
   ],
   "hq": {
     "ceo_id": "ceo",
-    "generated": "2026-12-03T19:41:14+04:00",
+    "generated": "2026-12-03T19:59:53+04:00",
     "rooms": [],
     "agents": [
       {

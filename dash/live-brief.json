@@ -1,7 +1,7 @@
 {
  "ok": true,
  "version": 1,
- "updated_at": "2026-12-03T17:30:00+04:00",
+ "updated_at": "2026-12-03T18:00:00+04:00",
  "timezone": "Asia/Dubai",
  "source": {
   "ar": "مكتب أبوظبي الإعلامي (RSS رسمي)",
@@ -104,6 +104,36 @@
    "act": {
     "ar": "دوّن الجهات المذكورة كعملاء محتملين لعرض حلول ذكية.",
     "en": "Note the named bodies as prospects for smart solutions."
+   }
+  },
+  {
+   "id": "a0e4822b2017",
+   "cat": "economy",
+   "cat_label": {
+    "ar": "اقتصاد",
+    "en": "Economy"
+   },
+   "topic": "digital",
+   "topics": [
+    "digital"
+   ],
+   "date": "2026-12-03T00:00:00+04:00",
+   "score": "med",
+   "title": {
+    "ar": "أبوظبي تعزِّز البنية التحتية الرقمية لأسواق رأس المال الخاص مع تأسيس شركة WLTH في أبوظبي العالمي (ADGM)",
+    "en": "Abu Dhabi advances digital infrastructure for private capital markets as WLTH establishes in ADGM"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/economy/abu-dhabi-advances-digital-infrastructure-for-private-capital-markets-as-wlth-establishes-in-adgm/",
+    "en": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-advances-digital-infrastructure-for-private-capital-markets-as-wlth-establishes-in-adgm/"
+   },
+   "why": {
+    "ar": "تحول رقمي جديد يعني جهات تحتاج تطبيقات وتقييم جاهزية.",
+    "en": "New digital transformation means bodies that need apps and readiness checks."
+   },
+   "act": {
+    "ar": "اعرض «تقييم جاهزية للذكاء الاصطناعي» على جهة مشابهة.",
+    "en": "Offer an AI readiness assessment to a similar organisation."
    }
   },
   {
@@ -410,36 +440,6 @@
     "ar": "اقترح متجر إلكتروني أو وكيل واتساب لشركة صغيرة تعرفها.",
     "en": "Suggest an online store or WhatsApp agent to a small business you know."
    }
-  },
-  {
-   "id": "2beef1457b88",
-   "cat": "economy",
-   "cat_label": {
-    "ar": "اقتصاد",
-    "en": "Economy"
-   },
-   "topic": "invest",
-   "topics": [
-    "invest"
-   ],
-   "date": "2026-11-09T00:00:00+04:00",
-   "score": "med",
-   "title": {
-    "ar": "دائرة التنمية الاقتصادية - أبوظبي وولاية بافاريا الألمانية تتعاونان لتعزيز الشراكة الاقتصادية في مجال صناعات المستقبل",
-    "en": "Abu Dhabi Department of Economic Development and Bavaria partner to strengthen economic partnership in future industries"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/economy/abu-dhabi-department-of-economic-development-and-bavaria-partner-to-strengthen-economic-partnership-in-future-industries/",
-    "en": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-department-of-economic-development-and-bavaria-partner-to-strengthen-economic-partnership-in-future-industries/"
-   },
-   "why": {
-    "ar": "شراكة أو استثمار جديد قد يجلب عملاء يحتاجون حلولاً ذكية.",
-    "en": "A new partnership or investment that may bring clients who need smart solutions."
-   },
-   "act": {
-    "ar": "دوّن الجهات المذكورة كعملاء محتملين لعرض حلول ذكية.",
-    "en": "Note the named bodies as prospects for smart solutions."
-   }
   }
  ],
  "opps": [
@@ -504,16 +504,16 @@
    }
   },
   {
-   "id": "o-ba59ed49ca6e",
+   "id": "o-a0e4822b2017",
    "topic": "digital",
    "service": "app",
    "title": {
-    "ar": "أبوظبي تسهّل المعاملات الرقمية عالية القيمة بإطلاق \"سوق تم\"",
-    "en": "Abu Dhabi advances seamless online high-value transactions via launch of TAMM Marketplace"
+    "ar": "أبوظبي تعزِّز البنية التحتية الرقمية لأسواق رأس المال الخاص مع تأسيس شركة WLTH في أبوظبي العالمي (ADGM)",
+    "en": "Abu Dhabi advances digital infrastructure for private capital markets as WLTH establishes in ADGM"
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/technology/abu-dhabi-advances-seamless-online-high-value-transactions-via-launch-of-tamm-marketplace/",
-    "en": "https://www.mediaoffice.abudhabi/en/technology/abu-dhabi-advances-seamless-online-high-value-transactions-via-launch-of-tamm-marketplace/"
+    "ar": "https://www.mediaoffice.abudhabi/ar/economy/abu-dhabi-advances-digital-infrastructure-for-private-capital-markets-as-wlth-establishes-in-adgm/",
+    "en": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-advances-digital-infrastructure-for-private-capital-markets-as-wlth-establishes-in-adgm/"
    },
    "service_label": {
     "ar": "تطبيق",
@@ -527,7 +527,7 @@
     "ar": "جهد متوسط",
     "en": "Medium effort"
    },
-   "ref": "https://www.mediaoffice.abudhabi/ar/technology/abu-dhabi-advances-seamless-online-high-value-transactions-via-launch-of-tamm-marketplace/",
+   "ref": "https://www.mediaoffice.abudhabi/ar/economy/abu-dhabi-advances-digital-infrastructure-for-private-capital-markets-as-wlth-establishes-in-adgm/",
    "src": {
     "ar": "مكتب أبوظبي الإعلامي",
     "en": "Abu Dhabi Media Office"
@@ -568,7 +568,7 @@
    }
   },
   {
-   "id": "s-o-ba59ed49ca6e",
+   "id": "s-o-a0e4822b2017",
    "topic": "digital",
    "t": {
     "ar": "جهّز عرض «تطبيق» من فرصة اليوم",
@@ -579,8 +579,8 @@
     "en": "Propose a simple app prototype that solves one clear need for this body."
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/technology/abu-dhabi-advances-seamless-online-high-value-transactions-via-launch-of-tamm-marketplace/",
-    "en": "https://www.mediaoffice.abudhabi/en/technology/abu-dhabi-advances-seamless-online-high-value-transactions-via-launch-of-tamm-marketplace/"
+    "ar": "https://www.mediaoffice.abudhabi/ar/economy/abu-dhabi-advances-digital-infrastructure-for-private-capital-markets-as-wlth-establishes-in-adgm/",
+    "en": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-advances-digital-infrastructure-for-private-capital-markets-as-wlth-establishes-in-adgm/"
    }
   },
   {

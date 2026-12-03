@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03 12:29",
-  "built": "2026-12-03 12:29",
+  "updated": "2026-12-03 12:37",
+  "built": "2026-12-03 12:37",
   "brief": [
     {
       "ar": "رخصة HMK AI صدرت في 27 نوفمبر",
@@ -532,10 +532,10 @@
     },
     {
       "name": "Gemini",
-      "v": 0.27,
+      "v": 0.64,
       "cap": 75,
       "day_cap": 15,
-      "day_used": 0.07
+      "day_used": 0.44
     },
     {
       "name": "DeepSeek",
@@ -575,7 +575,7 @@
     }
   ],
   "usage": {
-    "updated": "2026-12-03 12:29 Asia/Dubai",
+    "updated": "2026-12-03 12:37 Asia/Dubai",
     "free_calls_month": 0,
     "saved_usd_month": 0,
     "tools": [
@@ -588,12 +588,12 @@
       },
       {
         "name": "Gemini",
-        "used": 0.27,
+        "used": 0.64,
         "cap": 75,
         "day_cap": 15,
-        "day_used": 0.07,
+        "day_used": 0.44,
         "unit": "$",
-        "pct": 0.4
+        "pct": 0.9
       },
       {
         "name": "DeepSeek",
@@ -613,8 +613,8 @@
         "unit": "$"
       }
     ],
-    "caps_note": "كلود 32.83 درهم (8.94 دولار) وجيميناي 0.99 درهم (0.27 دولار) من السجلات المحلية في 2026-12-03 12:29. التداول موقوف وفاهم يعمل عبر n8n. السعر 3.6725 درهم للدولار.",
-    "caps_note_en": "Claude 32.83 AED ($8.94) and Gemini 0.99 AED ($0.27) from local ledgers at 2026-12-03 12:29. Trading stays stopped; FAHEM runs via n8n. Peg 3.6725 AED per USD."
+    "caps_note": "كلود 32.83 درهم (8.94 دولار) وجيميناي 2.35 درهم (0.64 دولار) من السجلات المحلية في 2026-12-03 12:37. التداول موقوف وفاهم يعمل عبر n8n. السعر 3.6725 درهم للدولار.",
+    "caps_note_en": "Claude 32.83 AED ($8.94) and Gemini 2.35 AED ($0.64) from local ledgers at 2026-12-03 12:37. Trading stays stopped; FAHEM runs via n8n. Peg 3.6725 AED per USD."
   },
   "routing": [],
   "apps": [],
@@ -3838,6 +3838,25 @@
     "paused_since": "2026-11-17"
   },
   "docs": [
+    {
+      "t": {
+        "ar": "اسأل فاهم · ملخص اليوم 2026-12-03",
+        "en": "Ask FAHEM · daily digest 2026-12-03"
+      },
+      "m": "2026-12-03 12:37",
+      "f": "فاهم",
+      "from_ar": "فاهم",
+      "from_en": "FAHEM",
+      "b": {
+        "ar": "الأسئلة: 0 · التكلفة: 0.0 درهم ($0) #### المواضيع • لا أسئلة اليوم",
+        "en": "Questions: 0 · Cost: $0"
+      },
+      "s": {
+        "ar": "0 سؤال · 0.0 درهم",
+        "en": "0 questions · $0"
+      },
+      "p": "brief"
+    },
     {
       "t": {
         "ar": "BOARD · accessibility-audit-co · done",
@@ -7383,7 +7402,7 @@
   ],
   "hq": {
     "ceo_id": "ceo",
-    "generated": "2026-12-03T12:29:17+04:00",
+    "generated": "2026-12-03T12:37:47+04:00",
     "rooms": [],
     "agents": [
       {

@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03 14:01",
-  "built": "2026-12-03 14:01",
+  "updated": "2026-12-03 14:16",
+  "built": "2026-12-03 14:16",
   "brief": [
     {
       "ar": "رخصة HMK AI صدرت في 27 نوفمبر",
@@ -583,7 +583,7 @@
     }
   ],
   "usage": {
-    "updated": "2026-12-03 14:01 Asia/Dubai",
+    "updated": "2026-12-03 14:16 Asia/Dubai",
     "free_calls_month": 0,
     "saved_usd_month": 0,
     "tools": [
@@ -631,13 +631,13 @@
         "unit": "$"
       }
     ],
-    "caps_note": "كلود 32.83 درهم (8.94 دولار) وجيميناي 10.25 درهم (2.79 دولار) من السجلات المحلية في 2026-12-03 14:01. التداول موقوف وفاهم يعمل عبر n8n. إيرغو سقف 10 دولار بانتظار التحقق. هيجزفيلد سقف 19 دولار قيد التجهيز. السعر 3.6725 درهم للدولار.",
-    "caps_note_en": "Claude 32.83 AED ($8.94) and Gemini 10.25 AED ($2.79) from local ledgers at 2026-12-03 14:01. Trading stays stopped; FAHEM runs via n8n. Ergo $10 cap pending verification. Higgsfield $19 cap being set up. Peg 3.6725 AED per USD."
+    "caps_note": "كلود 32.83 درهم (8.94 دولار) وجيميناي 10.25 درهم (2.79 دولار) من السجلات المحلية في 2026-12-03 14:16. التداول موقوف وفاهم يعمل عبر n8n. إيرغو سقف 10 دولار بانتظار التحقق. هيجزفيلد سقف 19 دولار قيد التجهيز. السعر 3.6725 درهم للدولار.",
+    "caps_note_en": "Claude 32.83 AED ($8.94) and Gemini 10.25 AED ($2.79) from local ledgers at 2026-12-03 14:16. Trading stays stopped; FAHEM runs via n8n. Ergo $10 cap pending verification. Higgsfield $19 cap being set up. Peg 3.6725 AED per USD."
   },
   "routing": [],
   "apps": [],
   "tools": {
-    "checked": "2026-12-03 14:01",
+    "checked": "2026-12-03 14:16",
     "source": "TOOLS-ROUTING.md",
     "note": "Canonical Spend/Tools tab feed for the APK and PC web app. No keys or emails.",
     "groups": [
@@ -886,13 +886,13 @@
           [
             "Higgsfield",
             {
-              "ar": "MAGI-2 · 19$/شهر · قيد الإعداد",
-              "en": "MAGI-2 · $19/mo · being set up"
+              "ar": "MAGI-2 · 59$/شهر · Plus، 1010 رصيد",
+              "en": "MAGI-2 · $59/mo · Plus, 1010 credits"
             },
             "pause",
             {
-              "ar": "Starter 19 دولاراً/شهر (69.78 درهم). موافق عليه، وقيد إعداد الحساب. لا شحن فوق الاشتراك.",
-              "en": "Starter $19/mo (AED 69.78). Approved; account setup in progress. No spend above the plan."
+              "ar": "Plus تقريباً 59 دولاراً/شهر (216.68 درهم). اعتُمدت في 3 ديسمبر 2026 13:54، وفي الحساب 1010 رصيد. تسعيرة قبل أي توليد. لا شحن فوق الاشتراك.",
+              "en": "Plus ~$59/mo (AED 216.68). Approved on 3 Dec 2026 13:54; 1010 credits on the account. Quote before generating. No spend above the plan."
             }
           ],
           [
@@ -1912,7 +1912,7 @@
       },
       {
         "name": "Higgsfield",
-        "cap": 19
+        "cap": 59
       }
     ]
   },
@@ -8380,7 +8380,7 @@
   ],
   "hq": {
     "ceo_id": "ceo",
-    "generated": "2026-12-03T14:01:27+04:00",
+    "generated": "2026-12-03T14:16:30+04:00",
     "rooms": [],
     "agents": [
       {

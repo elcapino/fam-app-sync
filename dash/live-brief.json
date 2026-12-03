@@ -1,7 +1,7 @@
 {
  "ok": true,
  "version": 1,
- "updated_at": "2026-12-03T06:00:00+04:00",
+ "updated_at": "2026-12-03T06:42:23+04:00",
  "timezone": "Asia/Dubai",
  "source": {
   "ar": "مكتب أبوظبي الإعلامي (RSS رسمي)",
@@ -12,7 +12,9 @@
   "legislation": "https://www.uaelegislation.gov.ae/en",
   "procurement": "https://www.adgpg.gov.ae/"
  },
- "errors": [],
+ "errors": [
+  "ar/sport: URLError"
+ ],
  "items": [
   {
    "id": "e95430a31a56",

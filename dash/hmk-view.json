@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03 11:08",
-  "built": "2026-12-03 11:08",
+  "updated": "2026-12-03 11:57",
+  "built": "2026-12-03 11:57",
   "brief": [
     {
       "ar": "رخصة HMK AI صدرت في 27 نوفمبر",
@@ -306,10 +306,10 @@
         "id": "fahem",
         "ar": "فاهم",
         "en": "FAHEM",
-        "s": "go",
+        "s": "stop",
         "pct": 80,
-        "ar_n": "يعمل عبر n8n · واتساب وتيليجرام والطوابير",
-        "en_n": "Running via n8n · WhatsApp, Telegram and queues"
+        "ar_n": "متوقف · راجع المراقب",
+        "en_n": "Stopped · check the monitor"
       },
       {
         "id": "drop",
@@ -490,19 +490,19 @@
       {
         "ar": "واتساب",
         "en": "WhatsApp",
-        "s": "go",
+        "s": "stop",
         "n": {
-          "ar": "يعمل",
-          "en": "Running"
+          "ar": "متوقف",
+          "en": "Stopped"
         }
       },
       {
         "ar": "تيليجرام",
         "en": "Telegram",
-        "s": "go",
+        "s": "stop",
         "n": {
-          "ar": "يعمل",
-          "en": "Running"
+          "ar": "متوقف",
+          "en": "Stopped"
         }
       }
     ],
@@ -510,17 +510,17 @@
       {
         "ar": "مراقب القنوات",
         "en": "Channel monitor",
-        "s": "go"
+        "s": "stop"
       },
       {
         "ar": "طابور الردود",
         "en": "Reply queue",
-        "s": "go"
+        "s": "stop"
       },
       {
         "ar": "طابور التقارير",
         "en": "Report queue",
-        "s": "go"
+        "s": "stop"
       }
     ]
   },
@@ -575,7 +575,7 @@
     }
   ],
   "usage": {
-    "updated": "2026-12-03 11:08 Asia/Dubai",
+    "updated": "2026-12-03 11:57 Asia/Dubai",
     "free_calls_month": 0,
     "saved_usd_month": 0,
     "tools": [
@@ -613,8 +613,8 @@
         "unit": "$"
       }
     ],
-    "caps_note": "كلود 32.83 درهم (8.94 دولار) وجيميناي 0.99 درهم (0.27 دولار) من السجلات المحلية في 2026-12-03 11:08. التداول موقوف وفاهم يعمل عبر n8n. السعر 3.6725 درهم للدولار.",
-    "caps_note_en": "Claude 32.83 AED ($8.94) and Gemini 0.99 AED ($0.27) from local ledgers at 2026-12-03 11:08. Trading stays stopped; FAHEM runs via n8n. Peg 3.6725 AED per USD."
+    "caps_note": "كلود 32.83 درهم (8.94 دولار) وجيميناي 0.99 درهم (0.27 دولار) من السجلات المحلية في 2026-12-03 11:57. التداول موقوف وفاهم يعمل عبر n8n. السعر 3.6725 درهم للدولار.",
+    "caps_note_en": "Claude 32.83 AED ($8.94) and Gemini 0.99 AED ($0.27) from local ledgers at 2026-12-03 11:57. Trading stays stopped; FAHEM runs via n8n. Peg 3.6725 AED per USD."
   },
   "routing": [],
   "apps": [],
@@ -7383,7 +7383,7 @@
   ],
   "hq": {
     "ceo_id": "ceo",
-    "generated": "2026-12-03T11:08:23+04:00",
+    "generated": "2026-12-03T11:57:18+04:00",
     "rooms": [],
     "agents": [
       {

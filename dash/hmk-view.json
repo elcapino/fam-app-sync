@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03 13:46",
-  "built": "2026-12-03 13:46",
+  "updated": "2026-12-03 14:01",
+  "built": "2026-12-03 14:01",
   "brief": [
     {
       "ar": "رخصة HMK AI صدرت في 27 نوفمبر",
@@ -532,15 +532,23 @@
     },
     {
       "name": "Gemini",
-      "v": 0.64,
+      "v": 2.79,
       "cap": 75,
       "day_cap": 15,
-      "day_used": 0.44
+      "day_used": 2.58
     },
     {
       "name": "DeepSeek",
       "v": 0,
       "cap": 5
+    },
+    {
+      "name": "Ergo",
+      "cap": 10
+    },
+    {
+      "name": "Higgsfield",
+      "cap": 19
     },
     {
       "name": "GPU cloud",
@@ -575,7 +583,7 @@
     }
   ],
   "usage": {
-    "updated": "2026-12-03 13:46 Asia/Dubai",
+    "updated": "2026-12-03 14:01 Asia/Dubai",
     "free_calls_month": 0,
     "saved_usd_month": 0,
     "tools": [
@@ -588,12 +596,12 @@
       },
       {
         "name": "Gemini",
-        "used": 0.64,
+        "used": 2.79,
         "cap": 75,
         "day_cap": 15,
-        "day_used": 0.44,
+        "day_used": 2.58,
         "unit": "$",
-        "pct": 0.9
+        "pct": 3.7
       },
       {
         "name": "DeepSeek",
@@ -601,6 +609,16 @@
         "cap": 5,
         "unit": "$",
         "pct": 0
+      },
+      {
+        "name": "Ergo",
+        "cap": 10,
+        "unit": "$"
+      },
+      {
+        "name": "Higgsfield",
+        "cap": 19,
+        "unit": "$"
       },
       {
         "name": "GPU cloud",
@@ -613,13 +631,15 @@
         "unit": "$"
       }
     ],
-    "caps_note": "كلود 32.83 درهم (8.94 دولار) وجيميناي 2.35 درهم (0.64 دولار) من السجلات المحلية في 2026-12-03 13:46. التداول موقوف وفاهم يعمل عبر n8n. السعر 3.6725 درهم للدولار.",
-    "caps_note_en": "Claude 32.83 AED ($8.94) and Gemini 2.35 AED ($0.64) from local ledgers at 2026-12-03 13:46. Trading stays stopped; FAHEM runs via n8n. Peg 3.6725 AED per USD."
+    "caps_note": "كلود 32.83 درهم (8.94 دولار) وجيميناي 10.25 درهم (2.79 دولار) من السجلات المحلية في 2026-12-03 14:01. التداول موقوف وفاهم يعمل عبر n8n. إيرغو سقف 10 دولار بانتظار التحقق. هيجزفيلد سقف 19 دولار قيد التجهيز. السعر 3.6725 درهم للدولار.",
+    "caps_note_en": "Claude 32.83 AED ($8.94) and Gemini 10.25 AED ($2.79) from local ledgers at 2026-12-03 14:01. Trading stays stopped; FAHEM runs via n8n. Ergo $10 cap pending verification. Higgsfield $19 cap being set up. Peg 3.6725 AED per USD."
   },
   "routing": [],
   "apps": [],
   "tools": {
-    "checked": "2026-11-09",
+    "checked": "2026-12-03 14:01",
+    "source": "TOOLS-ROUTING.md",
+    "note": "Canonical Spend/Tools tab feed for the APK and PC web app. No keys or emails.",
     "groups": [
       {
         "k": {
@@ -628,67 +648,312 @@
         },
         "items": [
           [
-            "Claude",
+            "Claude Max 20x",
             {
-              "ar": "كتابة وتقارير",
-              "en": "Writing"
+              "ar": "برمجة ثقيلة · 999.88 درهم/شهر",
+              "en": "Heavy coding · AED 999.88/mo"
             },
             "on",
             {
-              "ar": "$8.31 / $20",
-              "en": "$8.31 / $20"
+              "ar": "اشتراك Anthropic على Play: 999.88 درهم/شهر (شامل الضريبة؛ إيصال 12 نوفمبر 2026). أكّد إن كان نفس مقعد Max 20x.",
+              "en": "Anthropic app on Play: AED 999.88/mo incl. tax (receipt 12 Nov 2026). Confirm this is the Max 20x seat."
             }
           ],
           [
-            "Gemini",
+            "Claude API",
             {
-              "ar": "ملفات وصور",
-              "en": "Files"
+              "ar": "سقف 20$ · آخر سجل 8.94$",
+              "en": "Cap $20 · last $8.94"
             },
             "on",
             {
-              "ar": "$3.78 / $75",
-              "en": "$3.78 / $75"
+              "ar": "سقف 20 دولاراً/شهر (73.45 درهم). آخر سجل 2 ديسمبر 10:12: 8.94 دولار (32.83 درهم، 44.7٪).",
+              "en": "Cap $20/mo (AED 73.45). Last ledger 2 Dec 10:12: $8.94 (AED 32.83, 44.7%)."
+            }
+          ],
+          [
+            "Gemini API",
+            {
+              "ar": "سقف 75$/شهر و15$/يوم",
+              "en": "Cap $75/mo, $15/day"
+            },
+            "on",
+            {
+              "ar": "سقف 15 دولاراً/يوم و75 دولاراً/شهر (275.44 درهم). آخر سجل 2 ديسمبر 10:12: 0.15 دولار هذا الشهر، 0.05 اليوم.",
+              "en": "Cap $15/day and $75/mo (AED 275.44). Last ledger 2 Dec 10:12: $0.15 this month, $0.05 today."
+            }
+          ],
+          [
+            "Google AI Ultra",
+            {
+              "ar": "جيميناي ونوت بوك وفيديو Veo/Flow · 369.99 درهم/شهر",
+              "en": "Gemini, NotebookLM, Veo/Flow video · AED 369.99/mo"
+            },
+            "on",
+            {
+              "ar": "369.99 درهم/شهر شامل الضريبة (إيصال Play، 22 نوفمبر 2026).",
+              "en": "AED 369.99/mo incl. tax (Play receipt, 22 Nov 2026)."
+            }
+          ],
+          [
+            "Grok Bot Ultra",
+            {
+              "ar": "تنسيق · 939.99 درهم/شهر",
+              "en": "Orchestration · AED 939.99/mo"
+            },
+            "on",
+            {
+              "ar": "939.99 درهم/شهر شامل الضريبة (إيصال Play؛ التجديد 25 ديسمبر 2026). سقف أسبوعي مشترك؛ رصيد On-Demand المتبقي 0 دولار.",
+              "en": "AED 939.99/mo incl. tax (Play receipt; renews 25 Dec 2026). Shared weekly limit; On-Demand balance $0."
+            }
+          ],
+          [
+            "On-Demand",
+            {
+              "ar": "سقف 20$ · الرصيد 0",
+              "en": "Cap $20 · balance $0"
+            },
+            "pause",
+            {
+              "ar": "سقف معروف 20 دولاراً. الرصيد المتبقي آخر معرفة: 0 دولار.",
+              "en": "Known cap $20. Last known remaining balance: $0."
+            }
+          ],
+          [
+            "Amazon Ergo",
+            {
+              "ar": "سقف 10$/شهر · بانتظار تحقق AWS",
+              "en": "Cap $10/mo · pending AWS verification"
+            },
+            "pause",
+            {
+              "ar": "سقف 10 دولارات/شهر (36.73 درهم). 1$/مليون إدخال، 3$/مليون إخراج. بانتظار تحقق AWS.",
+              "en": "Cap $10/mo (AED 36.73). $1/M input, $3/M output. Pending AWS account verification."
             }
           ],
           [
             "DeepSeek",
             {
-              "ar": "سقف منخفض",
-              "en": "Low cap"
+              "ar": "سقف 5$ · بلا استخدام",
+              "en": "Cap $5 · unused"
             },
             "pause",
             {
-              "ar": "$0 / $5",
-              "en": "$0 / $5"
+              "ar": "سقف 5 دولارات/شهر (18.36 درهم). آخر سجل: 0 دولار.",
+              "en": "Cap $5/mo (AED 18.36). Last ledger: $0."
+            }
+          ],
+          [
+            "Groq",
+            {
+              "ar": "مجاني عبر ask",
+              "en": "Free via ask"
+            },
+            "on",
+            {
+              "ar": "مجاني ضمن حصة Groq في البوابة.",
+              "en": "Free within the gateway quota."
             }
           ],
           [
             "NotebookLM",
             {
-              "ar": "تلخيص",
-              "en": "Summaries"
+              "ar": "مشمول في Ultra · مكتبة مصادر",
+              "en": "Included in Ultra · source library"
             },
             "on",
-            ""
+            {
+              "ar": "مشمول في Google AI Ultra (بلا تكلفة إضافية).",
+              "en": "Included in Google AI Ultra (no extra fee)."
+            }
           ],
           [
             "ChatGPT / Codex",
             {
-              "ar": "عند الحاجة",
-              "en": "On demand"
+              "ar": "عند الحاجة · بلا سقف شركة موثّق",
+              "en": "On demand · no company cap on file"
             },
             "pause",
-            ""
+            {
+              "ar": "غير موثّق في سجل الفريق كاشتراك شركة. شحن OpenAI API سابق 10.50 دولارات (رصيد غير محدّث).",
+              "en": "Not documented as a company subscription. Earlier OpenAI API top-up $10.50 (balance not refreshed)."
+            }
           ],
           [
-            "تداول حقيقي",
+            "GPU cloud",
             {
-              "ar": "ورقي فقط · مقفل",
-              "en": "Paper only · locked"
+              "ar": "سقف 30$ · المصروف غير موثّق",
+              "en": "Cap $30 · spend unknown"
             },
-            "off",
-            ""
+            "pause",
+            {
+              "ar": "سقف 30 دولاراً/شهر (110.17 درهم). المصروف غير موثّق (لا فاتورة في سجل 21 نوفمبر).",
+              "en": "Cap $30/mo (AED 110.17). Spend unrecorded (no invoice in the 21 Nov ledger)."
+            }
+          ],
+          [
+            "Mistral Pro",
+            {
+              "ar": "استدلال مدفوع وغير مستخدم بعد · 143.90 يورو/سنة",
+              "en": "Paid reasoning, still unused · EUR 143.90/yr"
+            },
+            "on",
+            {
+              "ar": "143.90 يورو/سنة من 14 نوفمبر 2026. أدخله في المسار قبل أي صرف إضافي.",
+              "en": "EUR 143.90/yr from 14 Nov 2026. Put it on the path before any extra spend."
+            }
+          ]
+        ]
+      },
+      {
+        "k": {
+          "ar": "الإنتاج الإبداعي",
+          "en": "Creative"
+        },
+        "items": [
+          [
+            "ElevenLabs",
+            {
+              "ar": "صوت احترافي · ≈20 درهم/شهر",
+              "en": "Pro voice · ≈AED 20/mo"
+            },
+            "on",
+            {
+              "ar": "Starter سنوي؛ دُفع 240.64 درهم، يتجدد 29 نوفمبر 2027 (حوالي 20 درهم/شهر). نحو 30 ألف وحدة/شهر.",
+              "en": "Starter yearly; AED 240.64 paid, renews 29 Nov 2027 (~AED 20/mo). About 30k credits/month."
+            }
+          ],
+          [
+            "Suno",
+            {
+              "ar": "موسيقى تجارية · Pro سنوي",
+              "en": "Commercial music · Pro yearly"
+            },
+            "on",
+            {
+              "ar": "Pro سنوي (عرض السنة الأولى حوالي 20.57 درهم/شهر، ثم 29.38 درهم). 2,500 وحدة و20 تنزيلاً/شهر.",
+              "en": "Pro yearly (year-1 about AED 20.57/mo, then AED 29.38). 2,500 credits and 20 downloads/month."
+            }
+          ],
+          [
+            "Mobbin",
+            {
+              "ar": "مراجع واجهات · ≈37 درهم/شهر",
+              "en": "UI references · ≈AED 37/mo"
+            },
+            "on",
+            {
+              "ar": "Pro سنوي، حوالي 36.73 درهم/شهر (10 دولارات).",
+              "en": "Pro yearly, about AED 36.73/mo ($10)."
+            }
+          ],
+          [
+            "Figma",
+            {
+              "ar": "تصميم واجهات · ≈59 درهم/شهر",
+              "en": "UI design · ≈AED 59/mo"
+            },
+            "on",
+            {
+              "ar": "Professional، حوالي 58.76 درهم/شهر (16 دولاراً) إذا كانت الفوترة سنوية.",
+              "en": "Professional, about AED 58.76/mo ($16) if billed yearly."
+            }
+          ],
+          [
+            "Rive",
+            {
+              "ar": "حركة تفاعلية · ≈33 درهم/شهر",
+              "en": "Interactive motion · ≈AED 33/mo"
+            },
+            "on",
+            {
+              "ar": "الخطة المقصودة Cadet سنوي، حوالي 33.05 درهم/شهر (9 دولارات).",
+              "en": "Intended Cadet yearly, about AED 33.05/mo ($9)."
+            }
+          ],
+          [
+            "CapCut",
+            {
+              "ar": "مونتاج مجاني فقط",
+              "en": "Free editing only"
+            },
+            "on",
+            {
+              "ar": "مجاني. لا شراء CapCut Pro.",
+              "en": "Free. Do not buy CapCut Pro."
+            }
+          ],
+          [
+            "Higgsfield",
+            {
+              "ar": "MAGI-2 · 19$/شهر · قيد الإعداد",
+              "en": "MAGI-2 · $19/mo · being set up"
+            },
+            "pause",
+            {
+              "ar": "Starter 19 دولاراً/شهر (69.78 درهم). موافق عليه، وقيد إعداد الحساب. لا شحن فوق الاشتراك.",
+              "en": "Starter $19/mo (AED 69.78). Approved; account setup in progress. No spend above the plan."
+            }
+          ],
+          [
+            "ComfyUI",
+            {
+              "ar": "صور محلية مجانية",
+              "en": "Local images · free"
+            },
+            "on",
+            {
+              "ar": "مجاني (محلي). اسمع على 127.0.0.1 فقط.",
+              "en": "Free (local). Listen on 127.0.0.1 only."
+            }
+          ],
+          [
+            "Blender",
+            {
+              "ar": "ثلاثي أبعاد محلي · مجاني",
+              "en": "Local 3D · free"
+            },
+            "on",
+            {
+              "ar": "مجاني.",
+              "en": "Free."
+            }
+          ],
+          [
+            "ffmpeg",
+            {
+              "ar": "ترميز محلي · مجاني",
+              "en": "Local encode · free"
+            },
+            "on",
+            {
+              "ar": "مجاني. على الجهاز المسار الكامل لـ ffmpeg مثبت مسبقاً (ليس على PATH).",
+              "en": "Free. On the PC the full ffmpeg path is already installed (not on PATH)."
+            }
+          ],
+          [
+            "faster-whisper",
+            {
+              "ar": "تفريغ محلي · مجاني",
+              "en": "Local transcripts · free"
+            },
+            "on",
+            {
+              "ar": "مجاني (محلي).",
+              "en": "Free (local)."
+            }
+          ],
+          [
+            "Yogurt",
+            {
+              "ar": "ملاحظات اجتماعات · محلي",
+              "en": "Meeting notes · local"
+            },
+            "on",
+            {
+              "ar": "مجاني. MCP مغلق.",
+              "en": "Free. MCP stays off."
+            }
           ]
         ]
       },
@@ -699,76 +964,432 @@
         },
         "items": [
           [
-            "Bright Data",
+            "Firecrawl",
             {
-              "ar": "لا مفتاح",
-              "en": "No key"
+              "ar": "استخراج صفحات · موصول",
+              "en": "Page extract · connected"
             },
-            "pause"
+            "on",
+            {
+              "ar": "موصّل موجود. بلا تكلفة إضافية موثّقة في السجل.",
+              "en": "Connector present. No extra fee on file."
+            }
           ],
           [
             "Exa",
             {
-              "ar": "لا مفتاح",
-              "en": "No key"
+              "ar": "بحث دلالي · موصول",
+              "en": "Semantic search · connected"
             },
-            "pause"
+            "on",
+            {
+              "ar": "موصّل موجود. بلا تكلفة إضافية موثّقة.",
+              "en": "Connector present. No extra fee on file."
+            }
+          ],
+          [
+            "You.com",
+            {
+              "ar": "بحث حي · موصول",
+              "en": "Live search · connected"
+            },
+            "on",
+            {
+              "ar": "موصّل موجود (بحث، مالية، أبحاث، اكتشاف).",
+              "en": "Connector present (search, finance, research, discover)."
+            }
           ],
           [
             "Apify",
             {
-              "ar": "لا مفتاح",
-              "en": "No key"
+              "ar": "سحب مواقع · موصول",
+              "en": "Site scrapes · connected"
             },
-            "pause"
+            "on",
+            {
+              "ar": "موصّل موجود. راقب وحدات المنصة قبل أي سحب كبير.",
+              "en": "Connector present. Watch platform units before a large scrape."
+            }
           ],
           [
-            "GitHub",
+            "Ahrefs",
             {
-              "ar": "لا مفتاح",
-              "en": "No key"
+              "ar": "SEO مجاني · موصول",
+              "en": "Free SEO · connected"
             },
-            "pause"
-          ],
-          [
-            "Shopify",
+            "on",
             {
-              "ar": "لا مفتاح",
-              "en": "No key"
-            },
-            "pause"
-          ],
-          [
-            "X",
-            {
-              "ar": "لا مفتاح",
-              "en": "No key"
-            },
-            "pause"
+              "ar": "Ahrefs Free حسب سجل 21 نوفمبر 2026. موصول.",
+              "en": "Ahrefs Free per the 21 Nov 2026 ledger. Connected."
+            }
           ],
           [
             "Semrush",
             {
-              "ar": "غير موجود في اللقطة",
-              "en": "Not in the snapshot"
+              "ar": "موصول · راجع إن كان مدفوعاً",
+              "en": "Connected · confirm if paid"
             },
-            "off"
+            "pause",
+            {
+              "ar": "تجربة Pro 7 أيام بدأت 23 أكتوبر 2026؛ غير مؤكد إن انقلبت لمدفوع. موصول. أكّد الفوترة.",
+              "en": "7-day Pro trial started 23 Oct 2026; unpaid conversion unconfirmed. Connected. Confirm billing."
+            }
           ],
           [
-            "Hugging Face",
+            "Tubealfred",
             {
-              "ar": "غير موجود في اللقطة",
-              "en": "Not in the snapshot"
+              "ar": "يوتيوب · موصول",
+              "en": "YouTube · connected"
             },
-            "off"
+            "on",
+            {
+              "ar": "موصّل موجود.",
+              "en": "Connector present."
+            }
+          ],
+          [
+            "Shopify MCP",
+            {
+              "ar": "موصول · خطة Basic الترويجية شغالة",
+              "en": "Connected · Basic promo plan is on"
+            },
+            "on",
+            {
+              "ar": "موصول للمتجر الحالي. الخطة Basic على سعر ترويجي 3.67 درهم/شهر حتى 2 مارس 2027، ثم 32 دولاراً/شهر. لا إعلانات ولا تطبيقات بلا موافقة.",
+              "en": "Connected to the current store. Basic is on the promo rate of 3.67 AED/mo until 2 Mar 2027, then $32/mo. No ads or apps without approval."
+            }
+          ],
+          [
+            "Bright Data",
+            {
+              "ar": "جمع ويب · موصول",
+              "en": "Web collection · connected"
+            },
+            "on",
+            {
+              "ar": "موصّل موجود. بلا فاتورة موثّقة في السجل.",
+              "en": "Connector present. No invoice on file."
+            }
+          ],
+          [
+            "GitHub",
+            {
+              "ar": "مستودعات · موصول",
+              "en": "Repos · connected"
+            },
+            "on",
+            {
+              "ar": "موصّل موجود.",
+              "en": "Connector present."
+            }
+          ],
+          [
+            "X",
+            {
+              "ar": "منشورات عامة · موصول",
+              "en": "Public posts · connected"
+            },
+            "on",
+            {
+              "ar": "موصّل موجود.",
+              "en": "Connector present."
+            }
           ],
           [
             "Context7",
             {
-              "ar": "غير موجود في اللقطة",
-              "en": "Not in the snapshot"
+              "ar": "توثيق مكتبات · موصول",
+              "en": "Library docs · connected"
             },
-            "off"
+            "on",
+            {
+              "ar": "موصّل موجود.",
+              "en": "Connector present."
+            }
+          ],
+          [
+            "Hugging Face",
+            {
+              "ar": "نماذج عامة · موصول",
+              "en": "Public models · connected"
+            },
+            "on",
+            {
+              "ar": "موصّل موجود.",
+              "en": "Connector present."
+            }
+          ],
+          [
+            "Gmail",
+            {
+              "ar": "بريد قراءة · موصول",
+              "en": "Mail read · connected"
+            },
+            "on",
+            {
+              "ar": "موصّل موجود.",
+              "en": "Connector present."
+            }
+          ],
+          [
+            "Google Drive",
+            {
+              "ar": "ملفات العمل · موصول",
+              "en": "Work files · connected"
+            },
+            "on",
+            {
+              "ar": "موصّل موجود.",
+              "en": "Connector present."
+            }
+          ],
+          [
+            "Google Calendar",
+            {
+              "ar": "تقويم · موصول",
+              "en": "Calendar · connected"
+            },
+            "on",
+            {
+              "ar": "موصّل موجود.",
+              "en": "Connector present."
+            }
+          ],
+          [
+            "Postman",
+            {
+              "ar": "اختبار API · موصول",
+              "en": "API tests · connected"
+            },
+            "on",
+            {
+              "ar": "موصّل موجود.",
+              "en": "Connector present."
+            }
+          ],
+          [
+            "Amplitude",
+            {
+              "ar": "تحليلات · موصول",
+              "en": "Analytics · connected"
+            },
+            "on",
+            {
+              "ar": "موصّل موجود.",
+              "en": "Connector present."
+            }
+          ],
+          [
+            "Prisma",
+            {
+              "ar": "قواعد بيانات · موصول",
+              "en": "Databases · connected"
+            },
+            "on",
+            {
+              "ar": "موصّل موجود.",
+              "en": "Connector present."
+            }
+          ],
+          [
+            "IFTTT",
+            {
+              "ar": "أتمتة خفيفة · موصول",
+              "en": "Light automation · connected"
+            },
+            "on",
+            {
+              "ar": "موصّل موجود.",
+              "en": "Connector present."
+            }
+          ],
+          [
+            "Adaption",
+            {
+              "ar": "بيانات · موصول",
+              "en": "Data · connected"
+            },
+            "on",
+            {
+              "ar": "موصّل موجود.",
+              "en": "Connector present."
+            }
+          ],
+          [
+            "Fullenrich",
+            {
+              "ar": "إثراء جهات · موصول",
+              "en": "Lead enrich · connected"
+            },
+            "on",
+            {
+              "ar": "موصّل موجود. راقب الوحدات.",
+              "en": "Connector present. Watch units."
+            }
+          ],
+          [
+            "AWS MCP",
+            {
+              "ar": "توثيق AWS · موصول",
+              "en": "AWS docs · connected"
+            },
+            "on",
+            {
+              "ar": "موصّل موجود. سقف Ergo 10$/شهر منفصل.",
+              "en": "Connector present. Ergo $10/mo cap is separate."
+            }
+          ],
+          [
+            "Playwright",
+            {
+              "ar": "اختبار ويب · مجاني",
+              "en": "Web tests · free"
+            },
+            "on",
+            {
+              "ar": "مجاني (مثبت على الصندوق).",
+              "en": "Free (installed on the box)."
+            }
+          ],
+          [
+            "Chrome DevTools",
+            {
+              "ar": "فحص متصفح · موصول",
+              "en": "Browser inspect · connected"
+            },
+            "on",
+            {
+              "ar": "موصّل موجود.",
+              "en": "Connector present."
+            }
+          ],
+          [
+            "DuckDuckGo",
+            {
+              "ar": "بحث عام · مجاني",
+              "en": "Public search · free"
+            },
+            "on",
+            {
+              "ar": "مجاني.",
+              "en": "Free."
+            }
+          ],
+          [
+            "OpenSearch",
+            {
+              "ar": "فهارس · موصول",
+              "en": "Indexes · connected"
+            },
+            "on",
+            {
+              "ar": "موصّل موجود.",
+              "en": "Connector present."
+            }
+          ],
+          [
+            "Tailscale",
+            {
+              "ar": "شبكة الجهاز · موصول",
+              "en": "PC network · connected"
+            },
+            "on",
+            {
+              "ar": "موصّل موجود.",
+              "en": "Connector present."
+            }
+          ],
+          [
+            "Excalidraw",
+            {
+              "ar": "رسومات · موصول",
+              "en": "Diagrams · connected"
+            },
+            "on",
+            {
+              "ar": "موصّل موجود.",
+              "en": "Connector present."
+            }
+          ]
+        ]
+      },
+      {
+        "k": {
+          "ar": "محلي وأتمتة",
+          "en": "Local and automation"
+        },
+        "items": [
+          [
+            "PC Ollama",
+            {
+              "ar": "محلي مجاني · qwen3.5:4b",
+              "en": "Local free · qwen3.5:4b"
+            },
+            "on",
+            {
+              "ar": "مجاني (محلي على DESKTOP-ALM0UPS، 127.0.0.1:11434).",
+              "en": "Free (local on DESKTOP-ALM0UPS, 127.0.0.1:11434)."
+            }
+          ],
+          [
+            "ask gateway",
+            {
+              "ar": "بوابة مجانية · Groq أولاً",
+              "en": "Free gateway · Groq first"
+            },
+            "on",
+            {
+              "ar": "مجاني. السلسلة: Groq ثم NVIDIA ثم Gemini المجاني ثم Cloudflare ثم OpenRouter :free ثم Cohere.",
+              "en": "Free. Chain: Groq → NVIDIA → Gemini free → Cloudflare → OpenRouter :free → Cohere trial."
+            }
+          ],
+          [
+            "n8n",
+            {
+              "ar": "أتمتة متكررة · مجاني محلي",
+              "en": "Repeated automation · local free"
+            },
+            "on",
+            {
+              "ar": "ذاتي الاستضافة، مجاني. على الصندوق والجهاز، localhost فقط.",
+              "en": "Self-hosted, free. On the box and the PC, localhost only."
+            }
+          ],
+          [
+            "LiteLLM (PC)",
+            {
+              "ar": "وكيل Ergo · 127.0.0.1:4000",
+              "en": "Ergo proxy · 127.0.0.1:4000"
+            },
+            "pause",
+            {
+              "ar": "مجاني كبرنامج. الاستهلاك يحسب على سقف Ergo 10$.",
+              "en": "Free as software. Usage counts against the Ergo $10 cap."
+            }
+          ],
+          [
+            "Graphify",
+            {
+              "ar": "خريطة مستودع · مجاني",
+              "en": "Repo map · free"
+            },
+            "on",
+            {
+              "ar": "مجاني على الصندوق.",
+              "en": "Free on the box."
+            }
+          ],
+          [
+            "Maestro",
+            {
+              "ar": "اختبار شاشات أندرويد · مجاني على الصندوق",
+              "en": "Android UI tests · free on the box"
+            },
+            "on",
+            {
+              "ar": "مجاني. Maestro 2.13.0 على الصندوق.",
+              "en": "Free. Maestro 2.13.0 on the box."
+            }
           ]
         ]
       },
@@ -779,15 +1400,27 @@
         },
         "items": [
           [
-            "TradingView",
+            "Shopify Basic",
             {
-              "ar": "ماسح ورقي",
-              "en": "Paper scanner"
+              "ar": "المتجر · 3.67 درهم/شهر حتى 2 مارس 2027 ثم 32 دولار",
+              "en": "Store · 3.67 AED/mo until 2 Mar 2027, then $32"
             },
             "on",
             {
-              "ar": "مجاني",
-              "en": "Free"
+              "ar": "سعر ترويجي نشط 3.67 درهم/شهر حتى 2 مارس 2027، بعدها 32 دولاراً/شهر (117.52 درهم). إطلاق المتجر ما زال بانتظار قرار الميزانية. لا إعلانات ولا تطبيقات بلا موافقة.",
+              "en": "Active promo 3.67 AED/mo until 2 Mar 2027, then $32/mo (AED 117.52). Store launch still waits on the budget decision. No ads or apps without approval."
+            }
+          ],
+          [
+            "TradingView",
+            {
+              "ar": "ماسح ورقي · مجاني",
+              "en": "Paper scanner · free"
+            },
+            "on",
+            {
+              "ar": "مجاني في الاستخدام الحالي.",
+              "en": "Free in the current setup."
             }
           ],
           [
@@ -796,44 +1429,59 @@
               "ar": "ورقي فقط · مقفل",
               "en": "Paper only · locked"
             },
-            "pause",
-            ""
+            "off",
+            {
+              "ar": "لا صرف تداول حقيقي.",
+              "en": "No live-trading spend."
+            }
           ],
           [
-            "Telegram",
+            "Telegram FAHEM",
             {
-              "ar": "تنبيهات البوت",
-              "en": "Bot alerts"
+              "ar": "فاهم عبر n8n · يعمل",
+              "en": "FAHEM via n8n · on"
             },
             "on",
-            ""
+            {
+              "ar": "مجاني.",
+              "en": "Free."
+            }
           ],
           [
             "WhatsApp FAHEM",
             {
-              "ar": "القناة سليمة",
-              "en": "Channel healthy"
+              "ar": "فاهم عبر n8n · يعمل",
+              "en": "FAHEM via n8n · on"
             },
             "on",
-            ""
+            {
+              "ar": "مجاني.",
+              "en": "Free."
+            }
           ],
           [
             "Helium 10",
             {
-              "ar": "أبحاث منتجات · معلّق",
-              "en": "Product research · paused"
+              "ar": "موقوف · راجع الفوترة",
+              "en": "Paused · check billing"
             },
             "pause",
-            ""
+            {
+              "ar": "موقف. أكّد أنه لا يُجدَّد تلقائياً.",
+              "en": "Paused. Confirm it is not still auto-renewing."
+            }
           ],
           [
             "GitHub Pages",
             {
-              "ar": "اللوحة المحلية",
-              "en": "Local board"
+              "ar": "استضافة لوحات · مجاني",
+              "en": "Board hosting · free"
             },
             "on",
-            ""
+            {
+              "ar": "مجاني.",
+              "en": "Free."
+            }
           ],
           [
             "Reddit",
@@ -842,17 +1490,259 @@
               "en": "Read only"
             },
             "on",
-            ""
+            {
+              "ar": "مجاني.",
+              "en": "Free."
+            }
+          ],
+          [
+            "Live trading",
+            {
+              "ar": "مقفل",
+              "en": "Locked"
+            },
+            "off",
+            {
+              "ar": "مقفل. لا مراكز حقيقية.",
+              "en": "Locked. No live positions."
+            }
+          ]
+        ]
+      },
+      {
+        "k": {
+          "ar": "اشتراكات أخرى",
+          "en": "Other subscriptions"
+        },
+        "items": [
+          [
+            "YouTube Premium",
+            {
+              "ar": "29.99 درهم/شهر · راجع التداخل",
+              "en": "AED 29.99/mo · review overlap"
+            },
+            "on",
+            {
+              "ar": "29.99 درهم/شهر (إيصال 8 نوفمبر 2026). للمراجعة.",
+              "en": "AED 29.99/mo (receipt 8 Nov 2026). Review for overlap."
+            }
+          ],
+          [
+            "Microsoft 365 Personal",
+            {
+              "ar": "سنوي حتى 2027",
+              "en": "Yearly through 2027"
+            },
+            "on",
+            {
+              "ar": "مدفوع سنوياً حتى 2027 (حسب سجل 21 نوفمبر).",
+              "en": "Paid yearly through 2027 (per the 21 Nov ledger)."
+            }
+          ],
+          [
+            "WPS",
+            {
+              "ar": "22.99 درهم/شهر · تداخل محتمل",
+              "en": "AED 22.99/mo · likely overlap"
+            },
+            "pause",
+            {
+              "ar": "22.99 درهم/شهر حسب السجل. مرشّح للمراجعة.",
+              "en": "AED 22.99/mo per the ledger. Review candidate."
+            }
+          ],
+          [
+            "Video Converter",
+            {
+              "ar": "≈260 درهم/شهر · راجع الإبقاء",
+              "en": "≈AED 260/mo · review"
+            },
+            "pause",
+            {
+              "ar": "59.99 درهم/أسبوع (≈260 درهم/شهر) حسب سجل Play. راجع إن كان ما زال يتجدد.",
+              "en": "AED 59.99/week (≈AED 260/mo) per the Play ledger. Confirm it still renews."
+            }
+          ],
+          [
+            "منو معاي",
+            {
+              "ar": "≈334 درهم/شهر · راجع الإبقاء",
+              "en": "≈AED 334/mo · review"
+            },
+            "pause",
+            {
+              "ar": "76.99 درهم/أسبوع (≈334 درهم/شهر) حسب السجل.",
+              "en": "AED 76.99/week (≈AED 334/mo) per the ledger."
+            }
+          ],
+          [
+            "Clime",
+            {
+              "ar": "11.99 درهم/أسبوع · راجع الإبقاء",
+              "en": "AED 11.99/week · review"
+            },
+            "pause",
+            {
+              "ar": "11.99 درهم/أسبوع حسب السجل.",
+              "en": "AED 11.99/week per the ledger."
+            }
+          ],
+          [
+            "Resize Video",
+            {
+              "ar": "76.99 درهم/سنة",
+              "en": "AED 76.99/year"
+            },
+            "on",
+            {
+              "ar": "76.99 درهم/سنة، تجديد 5 ديسمبر 2026 حسب السجل.",
+              "en": "AED 76.99/year, renewal 5 Dec 2026 per the ledger."
+            }
+          ],
+          [
+            "Kling Pro",
+            {
+              "ar": "144.99 درهم/شهر · راجع التجديد",
+              "en": "AED 144.99/mo · check renewal"
+            },
+            "pause",
+            {
+              "ar": "144.99 درهم/شهر حسب السجل. التجديد كان 24 نوفمبر 2026.",
+              "en": "AED 144.99/mo per the ledger. Renewal was due 24 Nov 2026."
+            }
+          ],
+          [
+            "Qaf Pro",
+            {
+              "ar": "ذكاء اصطناعي إسلامي · 384.99 درهم/سنة",
+              "en": "Islamic AI · AED 384.99/yr"
+            },
+            "on",
+            {
+              "ar": "384.99 درهم/سنة، تجديد 31 أكتوبر 2027.",
+              "en": "AED 384.99/yr, renews 31 Oct 2027."
+            }
+          ],
+          [
+            "Spotify Premium",
+            {
+              "ar": "موسيقى شخصية · 59.99 درهم/شهر",
+              "en": "Personal music · AED 59.99/mo"
+            },
+            "on",
+            {
+              "ar": "59.99 درهم/شهر (إيصال 3 نوفمبر 2026).",
+              "en": "AED 59.99/mo (receipt 3 Nov 2026)."
+            }
+          ],
+          [
+            "baraka Premium",
+            {
+              "ar": "تداول/استثمار شخصي · 38.99 درهم/شهر",
+              "en": "Personal investing · AED 38.99/mo"
+            },
+            "on",
+            {
+              "ar": "38.99 درهم/شهر (إيصال 10 نوفمبر 2026).",
+              "en": "AED 38.99/mo (receipt 10 Nov 2026)."
+            }
+          ],
+          [
+            "Yango Plus",
+            {
+              "ar": "مشاوير · 44 درهم/شهر",
+              "en": "Rides · AED 44/mo"
+            },
+            "on",
+            {
+              "ar": "44 درهم/شهر (إيصال 9 نوفمبر 2026).",
+              "en": "AED 44/mo (receipt 9 Nov 2026)."
+            }
+          ],
+          [
+            "Reuters News",
+            {
+              "ar": "أخبار · 15 درهم/شهر",
+              "en": "News · AED 15/mo"
+            },
+            "on",
+            {
+              "ar": "15 درهم/شهر (إيصال 30 أكتوبر 2026).",
+              "en": "AED 15/mo (receipt 30 Oct 2026)."
+            }
+          ],
+          [
+            "Glam AI",
+            {
+              "ar": "صور فنية على الهاتف · 424.99 درهم/سنة",
+              "en": "Phone art images · AED 424.99/yr"
+            },
+            "on",
+            {
+              "ar": "424.99 درهم/سنة (إيصال 19 نوفمبر 2026).",
+              "en": "AED 424.99/yr (receipt 19 Nov 2026)."
+            }
+          ],
+          [
+            "Gyoom",
+            {
+              "ar": "إدارة ملفات · 114.99 درهم/سنة",
+              "en": "File manager · AED 114.99/yr"
+            },
+            "on",
+            {
+              "ar": "114.99 درهم/سنة (إيصال 26 أكتوبر 2026).",
+              "en": "AED 114.99/yr (receipt 26 Oct 2026)."
+            }
+          ],
+          [
+            "CamScanner",
+            {
+              "ar": "مسح مستندات · 229.99 درهم/سنة (تجديد 1 ديسمبر)",
+              "en": "Document scan · AED 229.99/yr (renewed 1 Dec)"
+            },
+            "on",
+            {
+              "ar": "229.99 درهم/سنة. تجديد كان 1 ديسمبر 2026.",
+              "en": "AED 229.99/yr. Renewal was due 1 Dec 2026."
+            }
+          ],
+          [
+            "TT downloader",
+            {
+              "ar": "تنزيل فيديو · 57.99 درهم/سنة",
+              "en": "Video download · AED 57.99/yr"
+            },
+            "on",
+            {
+              "ar": "57.99 درهم/سنة، تجديد كان 29 نوفمبر 2026.",
+              "en": "AED 57.99/yr, renewal was due 29 Nov 2026."
+            }
+          ],
+          [
+            "Photo Resizer",
+            {
+              "ar": "تحجيم صور · 3.99 درهم كل 3 أشهر",
+              "en": "Photo resize · AED 3.99 / 3 months"
+            },
+            "on",
+            {
+              "ar": "3.99 درهم كل 3 أشهر (إيصال 17 نوفمبر 2026).",
+              "en": "AED 3.99 / 3 months (receipt 17 Nov 2026)."
+            }
           ]
         ]
       }
     ],
     "sugg": [
       [
-        "مقارنة KNX و DALI",
         {
-          "ar": "يحل قرار إنارة البيت",
-          "en": "Addresses the house lighting decision"
+          "ar": "راجع الاشتراكات الأسبوعية على Play",
+          "en": "Review the weekly Play subscriptions"
+        },
+        {
+          "ar": "Video Converter و«منو معاي» وClime قد تضيف نحو 650 درهم/شهر إن استمرت. لا إلغاء إلا بموافقتك.",
+          "en": "Video Converter, Menomaay and Clime may add about AED 650/mo if they still renew. No cancel without your OK."
         },
         {
           "ar": "بانتظارك",
@@ -860,82 +1750,170 @@
         }
       ],
       [
-        "تسعير المتجر",
         {
-          "ar": "يحل قرار التسعير · لا نشر",
-          "en": "Addresses pricing · no publish"
+          "ar": "Shopify Basic على سعر ترويجي",
+          "en": "Shopify Basic is on a promo rate"
         },
         {
-          "ar": "بانتظارك",
-          "en": "Needs you"
-        }
-      ],
-      [
-        "اعتماد فحص APK",
-        {
-          "ar": "مذكور في يحتاجك · لم يُعلَّم منجزاً",
-          "en": "Listed under needs-you · not marked done"
+          "ar": "3.67 درهم/شهر حتى 2 مارس 2027 ثم 32 دولاراً. إطلاق المتجر ينتظر قرار الميزانية.",
+          "en": "3.67 AED/mo until 2 Mar 2027, then $32. Store launch still waits on the budget decision."
         },
         {
-          "ar": "بانتظارك",
-          "en": "Needs you"
-        }
+          "ar": "معلومة",
+          "en": "Note"
+        },
+        "watch"
       ],
       [
-        "تسليم تقرير واتساب",
         {
-          "ar": "ما زال مفتوحاً في لقطة 9 نوفمبر",
-          "en": "Still open in the 9 Nov snapshot"
+          "ar": "إيرغو بانتظار تحقق الحساب",
+          "en": "Ergo is waiting on account verification"
         },
         {
-          "ar": "مفتوح",
-          "en": "Open"
-        }
-      ],
-      [
-        "مراجعة ملف الأفكار",
-        {
-          "ar": "الملف جاهز للمراجعة · لا درجات محفوظة",
-          "en": "The file is ready · no scores stored"
+          "ar": "السقف 10 دولار/شهر. الملخصات تبقى على جيميناي إلى أن يشتغل.",
+          "en": "$10/mo cap. Summaries stay on Gemini until it is live."
         },
         {
-          "ar": "مراجعة",
-          "en": "Review"
-        }
+          "ar": "انتظار",
+          "en": "Waiting"
+        },
+        "wait"
       ],
       [
-        "الإبقاء على الورقي",
         {
-          "ar": "لا مراكز مفتوحة · التداول الحقيقي مقفل",
-          "en": "No open positions · live trading stays locked"
+          "ar": "تجديد Resize Video في 5 ديسمبر",
+          "en": "Resize Video renews on 5 Dec"
         },
         {
-          "ar": "مقفل",
-          "en": "Locked"
-        }
-      ],
-      [
-        "تحدي عجمان",
-        {
-          "ar": "الموعد المحفوظ 20 نوفمبر",
-          "en": "The stored date is 20 Nov"
+          "ar": "76.99 درهم/سنة رخيص إذا ما زالت فواتير محول الفيديو الأسبوعية شغالة.",
+          "en": "76.99 AED/yr is cheap if the expensive weekly converter is still billing."
         },
         {
           "ar": "موعد",
           "en": "Date"
+        },
+        "wait"
+      ],
+      [
+        {
+          "ar": "استخدم جوجل ألترا أكثر",
+          "en": "Use Google AI Ultra more"
+        },
+        {
+          "ar": "الخطة 369.99 درهم/شهر تشمل فيو وFlow وجيميناي ونوت بوك.",
+          "en": "The 369.99 AED/mo plan includes Veo, Flow, Gemini and NotebookLM."
+        },
+        {
+          "ar": "استخدم أكثر",
+          "en": "Use more"
+        },
+        "watch"
+      ],
+      [
+        {
+          "ar": "راجع تداخل WPS مع Microsoft 365",
+          "en": "Review WPS overlapping Microsoft 365"
+        },
+        {
+          "ar": "WPS بـ 22.99 درهم/شهر، و365 مدفوع سنوياً حتى 2027. اقتراح مراجعة فقط.",
+          "en": "WPS is AED 22.99/mo, and 365 is paid yearly through 2027. Review only."
+        },
+        {
+          "ar": "بانتظارك",
+          "en": "Needs you"
         }
       ],
       [
-        "مفاتيح الموصلات",
         {
-          "ar": "Bright Data و Exa و Apify و GitHub و Shopify بلا مفتاح في اللقطة",
-          "en": "Bright Data, Exa, Apify, GitHub and Shopify have no key in the snapshot"
+          "ar": "راجع YouTube Premium مع Google AI Ultra",
+          "en": "Review YouTube Premium against Google AI Ultra"
         },
         {
-          "ar": "ناقص",
-          "en": "Missing"
+          "ar": "29.99 درهم/شهر قد تكون مغطاة بميزة Family إن كانت ما زالت في Ultra.",
+          "en": "AED 29.99/mo may already be covered by a Family benefit if Ultra still includes it."
+        },
+        {
+          "ar": "بانتظارك",
+          "en": "Needs you"
+        }
+      ],
+      [
+        {
+          "ar": "أكّد فوترة Helium 10 وKling وSemrush وGPU cloud",
+          "en": "Confirm Helium 10, Kling, Semrush and GPU cloud billing"
+        },
+        {
+          "ar": "Helium 10 موقف، وتجديد Kling كان 24 نوفمبر، وتجربة Semrush انتهت في أكتوبر، ومصروف GPU cloud غير موثّق.",
+          "en": "Helium 10 is paused, Kling was due 24 Nov, the Semrush trial ended in October, and GPU cloud spend is unrecorded."
+        },
+        {
+          "ar": "بانتظارك",
+          "en": "Needs you"
+        }
+      ],
+      [
+        {
+          "ar": "مقارنة KNX و DALI",
+          "en": "Compare KNX and DALI"
+        },
+        {
+          "ar": "ما زال قرار إنارة البيت معلّقاً. لا شراء.",
+          "en": "The house lighting decision is still open. No purchase."
+        },
+        {
+          "ar": "بانتظارك",
+          "en": "Needs you"
+        }
+      ],
+      [
+        {
+          "ar": "أدخل Mistral Pro في مسار العمل",
+          "en": "Put Mistral Pro on the work path"
+        },
+        {
+          "ar": "مدفوع 143.90 يورو/سنة من 14 نوفمبر وما استخدم في التوجيه بعد. استخدمه بعد المسار المجاني وقبل أي صرف إضافي.",
+          "en": "Paid EUR 143.90/yr from 14 Nov and not yet in the routing path. Use it after the free path and before any extra spend."
+        },
+        {
+          "ar": "استخدم أكثر",
+          "en": "Use more"
         }
       ]
+    ],
+    "spend": [
+      {
+        "name": "Claude API",
+        "cap": 20,
+        "v": 8.94
+      },
+      {
+        "name": "Gemini",
+        "cap": 75,
+        "day_cap": 15,
+        "day_used": 0.05,
+        "v": 0.15
+      },
+      {
+        "name": "DeepSeek",
+        "cap": 5,
+        "v": 0
+      },
+      {
+        "name": "GPU cloud",
+        "cap": 30
+      },
+      {
+        "name": "On-Demand",
+        "cap": 20
+      },
+      {
+        "name": "Ergo",
+        "cap": 10
+      },
+      {
+        "name": "Higgsfield",
+        "cap": 19
+      }
     ]
   },
   "market": {
@@ -7402,7 +8380,7 @@
   ],
   "hq": {
     "ceo_id": "ceo",
-    "generated": "2026-12-03T13:46:23+04:00",
+    "generated": "2026-12-03T14:01:27+04:00",
     "rooms": [],
     "agents": [
       {

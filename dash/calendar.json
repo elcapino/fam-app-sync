@@ -1,11 +1,11 @@
 {
-"built": "2026-12-06 19:18",
+"built": "2026-12-06 19:33",
 "tz": "Asia/Dubai",
 "window_from": "2026-11-06",
 "counts": {
 "bot_delivery": 179,
-"comp_start": 8,
-"comp_deadline": 23,
+"comp_start": 9,
+"comp_deadline": 24,
 "comp_round": 8,
 "comp_result": 12,
 "routines_plotted": 8,
@@ -4341,6 +4341,32 @@
 "src": "registry/registrations.json"
 },
 {
+"id": "openbot-starter-bundle-2026-0",
+"d": "2026-12-06",
+"tm": "19:29",
+"cat": "comp",
+"type": "comp_start",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"c": {
+"ar": "أوبن بوت · خادم سحابي وترخيص مبتدئ",
+"en": "OpenBot Starter hosted server and Starter license"
+},
+"t": {
+"ar": "بداية الاشتراك",
+"en": "Subscription start"
+},
+"act": {
+"ar": "الترخيص والخادم السحابي يعملان",
+"en": "License and cloud server are active"
+},
+"st": "active",
+"imp": 2,
+"src": "registry/registrations.json"
+},
+{
 "id": "deckpixels-0",
 "d": "2026-12-08",
 "tm": "01:00",
@@ -5271,6 +5297,32 @@
 "act": {
 "ar": "",
 "en": "annual"
+},
+"st": "active",
+"imp": 3,
+"src": "registry/registrations.json"
+},
+{
+"id": "openbot-starter-bundle-2026-1",
+"d": "2027-12-06",
+"tm": null,
+"cat": "comp",
+"type": "comp_deadline",
+"bot": {
+"ar": "المدير",
+"en": "CEO"
+},
+"c": {
+"ar": "أوبن بوت · خادم سحابي وترخيص مبتدئ",
+"en": "OpenBot Starter hosted server and Starter license"
+},
+"t": {
+"ar": "تجديد تلقائي",
+"en": "Automatic renewal"
+},
+"act": {
+"ar": "التجديد التلقائي يعمل · 449.28 دولار في السنة",
+"en": "Automatic renewal is on · $449.28 a year"
 },
 "st": "active",
 "imp": 3,

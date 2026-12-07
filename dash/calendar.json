@@ -1,9 +1,9 @@
 {
-"built": "2026-12-07 10:31",
+"built": "2026-12-07 10:47",
 "tz": "Asia/Dubai",
 "window_from": "2026-11-07",
 "counts": {
-"bot_delivery": 179,
+"bot_delivery": 180,
 "comp_start": 9,
 "comp_deadline": 24,
 "comp_round": 8,
@@ -4367,6 +4367,28 @@
 "src": "registry/registrations.json"
 },
 {
+"id": "b170",
+"d": "2026-12-07",
+"tm": "10:37",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "SAL-05 استوديو المونتاج",
+"en": "SAL-05 استوديو المونتاج"
+},
+"t": {
+"ar": "sal05-daily-2026-12-07-embeddings-meaning",
+"en": "sal05-daily-2026-12-07-embeddings-meaning"
+},
+"act": {
+"ar": "review",
+"en": "Review"
+},
+"st": "review",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
 "id": "deckpixels-0",
 "d": "2026-12-08",
 "tm": "01:00",
@@ -5932,6 +5954,24 @@
 "en": "Task board"
 },
 "since": "2026-11-29"
+},
+{
+"id": "d3b51570a3b",
+"t": {
+"ar": "sal05-daily-2026-12-07-embeddings-meaning",
+"en": "sal05-daily-2026-12-07-embeddings-meaning"
+},
+"note": {
+"ar": "review requested r0: «كيف يفهم الذكاء الاصطناعي المعنى؟» 44.43 s, −14.0 LUFS, TP −3.6 dBTP, gap-r2 0.53 %, MP4 sha256 …;",
+"en": "review requested r0: «كيف يفهم الذكاء الاصطناعي المعنى؟» 44.43 s, −14.0 LUFS, TP −3.6 dBTP, gap-r2 0.53 %, MP4 sha256 …;"
+},
+"due": "2026-12-10",
+"kind": "board",
+"src": {
+"ar": "لوحة المهام",
+"en": "Task board"
+},
+"since": "2026-12-07"
 }
 ],
 "sources": [

@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08 09:00",
-  "built": "2026-12-08 09:00",
+  "updated": "2026-12-08 09:15",
+  "built": "2026-12-08 09:15",
   "brief": [
     {
       "ar": "رخصة HMK AI صدرت في 27 نوفمبر",
@@ -583,7 +583,7 @@
     }
   ],
   "usage": {
-    "updated": "2026-12-08 09:00 Asia/Dubai",
+    "updated": "2026-12-08 09:15 Asia/Dubai",
     "free_calls_month": 0,
     "saved_usd_month": 0,
     "tools": [
@@ -631,13 +631,13 @@
         "unit": "$"
       }
     ],
-    "caps_note": "كلود 34.67 درهم (9.44 دولار) وجيميناي 14.76 درهم (4.02 دولار) من السجلات المحلية في 2026-12-08 09:00. التداول موقوف وفاهم يعمل عبر n8n. إيرغو سقف 10 دولار بانتظار التحقق. هيجزفيلد سقف 19 دولار قيد التجهيز. السعر 3.6725 درهم للدولار.",
-    "caps_note_en": "Claude 34.67 AED ($9.44) and Gemini 14.76 AED ($4.02) from local ledgers at 2026-12-08 09:00. Trading stays stopped; FAHEM runs via n8n. Ergo $10 cap pending verification. Higgsfield $19 cap being set up. Peg 3.6725 AED per USD."
+    "caps_note": "كلود 34.67 درهم (9.44 دولار) وجيميناي 14.76 درهم (4.02 دولار) من السجلات المحلية في 2026-12-08 09:15. التداول موقوف وفاهم يعمل عبر n8n. إيرغو سقف 10 دولار بانتظار التحقق. هيجزفيلد سقف 19 دولار قيد التجهيز. السعر 3.6725 درهم للدولار.",
+    "caps_note_en": "Claude 34.67 AED ($9.44) and Gemini 14.76 AED ($4.02) from local ledgers at 2026-12-08 09:15. Trading stays stopped; FAHEM runs via n8n. Ergo $10 cap pending verification. Higgsfield $19 cap being set up. Peg 3.6725 AED per USD."
   },
   "routing": [],
   "apps": [],
   "tools": {
-    "checked": "2026-12-08 09:00",
+    "checked": "2026-12-08 09:15",
     "source": "TOOLS-ROUTING.md",
     "note": "Canonical Spend/Tools tab feed for the APK and PC web app. No keys or emails.",
     "groups": [
@@ -8437,7 +8437,7 @@
   ],
   "hq": {
     "ceo_id": "ceo",
-    "generated": "2026-12-08T09:00:29+04:00",
+    "generated": "2026-12-08T09:15:36+04:00",
     "rooms": [],
     "agents": [
       {

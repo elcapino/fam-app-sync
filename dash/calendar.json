@@ -1,9 +1,9 @@
 {
-"built": "2026-12-08 10:33",
+"built": "2026-12-08 10:49",
 "tz": "Asia/Dubai",
 "window_from": "2026-11-08",
 "counts": {
-"bot_delivery": 180,
+"bot_delivery": 181,
 "comp_start": 9,
 "comp_deadline": 24,
 "comp_round": 8,
@@ -4415,6 +4415,28 @@
 "src": "registry/competitions.json"
 },
 {
+"id": "b171",
+"d": "2026-12-08",
+"tm": "10:39",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "SAL-05 استوديو المونتاج",
+"en": "SAL-05 استوديو المونتاج"
+},
+"t": {
+"ar": "sal05-daily-2026-12-08-overfitting",
+"en": "sal05-daily-2026-12-08-overfitting"
+},
+"act": {
+"ar": "review",
+"en": "Review"
+},
+"st": "review",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
 "id": "redditgame-0",
 "d": "2026-12-09",
 "tm": "06:00",
@@ -5972,6 +5994,24 @@
 "en": "Task board"
 },
 "since": "2026-12-07"
+},
+{
+"id": "d9f99ecb4fb",
+"t": {
+"ar": "sal05-daily-2026-12-08-overfitting",
+"en": "sal05-daily-2026-12-08-overfitting"
+},
+"note": {
+"ar": "review requested r0: «ممتاز في التدريب… فاشل مع الجديد؟» (overfitting / فرط التخصيص) 43.43 s, −14.0 LUFS, TP −3.8 dBTP, ",
+"en": "review requested r0: «ممتاز في التدريب… فاشل مع الجديد؟» (overfitting / فرط التخصيص) 43.43 s, −14.0 LUFS, TP −3.8 dBTP, "
+},
+"due": "2026-12-11",
+"kind": "board",
+"src": {
+"ar": "لوحة المهام",
+"en": "Task board"
+},
+"since": "2026-12-08"
 }
 ],
 "sources": [

@@ -1,9 +1,9 @@
 {
-"built": "2026-12-09 10:17",
+"built": "2026-12-09 10:32",
 "tz": "Asia/Dubai",
 "window_from": "2026-11-09",
 "counts": {
-"bot_delivery": 181,
+"bot_delivery": 182,
 "comp_start": 9,
 "comp_deadline": 24,
 "comp_round": 8,
@@ -4463,6 +4463,28 @@
 "src": "registry/competitions.json"
 },
 {
+"id": "b172",
+"d": "2026-12-09",
+"tm": "10:32",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "SAL-05 استوديو المونتاج",
+"en": "SAL-05 استوديو المونتاج"
+},
+"t": {
+"ar": "sal05-daily-2026-12-09-learning-rate",
+"en": "sal05-daily-2026-12-09-learning-rate"
+},
+"act": {
+"ar": "review",
+"en": "Review"
+},
+"st": "review",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
 "id": "tatweer2-2",
 "d": "2026-12-10",
 "tm": "23:59",
@@ -6012,6 +6034,24 @@
 "en": "Task board"
 },
 "since": "2026-12-08"
+},
+{
+"id": "d12a615e66e",
+"t": {
+"ar": "sal05-daily-2026-12-09-learning-rate",
+"en": "sal05-daily-2026-12-09-learning-rate"
+},
+"note": {
+"ar": "review requested r0: «معدّل التعلّم: خطوة صغيرة أم قفزة كبيرة؟» (learning rate / معدّل التعلّم) 38.73 s, −14.0 LUFS, TP ",
+"en": "review requested r0: «معدّل التعلّم: خطوة صغيرة أم قفزة كبيرة؟» (learning rate / معدّل التعلّم) 38.73 s, −14.0 LUFS, TP "
+},
+"due": "2026-12-12",
+"kind": "board",
+"src": {
+"ar": "لوحة المهام",
+"en": "Task board"
+},
+"since": "2026-12-09"
 }
 ],
 "sources": [

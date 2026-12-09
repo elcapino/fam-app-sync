@@ -1,9 +1,9 @@
 {
-"built": "2026-12-09 18:04",
+"built": "2026-12-09 18:19",
 "tz": "Asia/Dubai",
 "window_from": "2026-11-09",
 "counts": {
-"bot_delivery": 182,
+"bot_delivery": 183,
 "comp_start": 9,
 "comp_deadline": 24,
 "comp_round": 8,
@@ -4481,6 +4481,28 @@
 "en": "Review"
 },
 "st": "review",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b173",
+"d": "2026-12-09",
+"tm": "18:10",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "HQ-01",
+"en": "HQ-01"
+},
+"t": {
+"ar": "hq01-weekly-2026-12-09",
+"en": "hq01-weekly-2026-12-09"
+},
+"act": {
+"ar": "wed · التالي: HQ-00 CEO",
+"en": "Wed · next: HQ-00 CEO"
+},
+"st": "wed",
 "imp": 1,
 "src": "BOARD.md"
 },

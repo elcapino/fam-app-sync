@@ -1,9 +1,9 @@
 {
-"built": "2026-12-10 10:32",
+"built": "2026-12-10 10:47",
 "tz": "Asia/Dubai",
 "window_from": "2026-11-10",
 "counts": {
-"bot_delivery": 183,
+"bot_delivery": 184,
 "comp_start": 9,
 "comp_deadline": 24,
 "comp_round": 8,
@@ -4507,6 +4507,28 @@
 "src": "BOARD.md"
 },
 {
+"id": "b174",
+"d": "2026-12-10",
+"tm": "10:35",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "SAL-05 استوديو المونتاج",
+"en": "SAL-05 استوديو المونتاج"
+},
+"t": {
+"ar": "sal05-daily-2026-12-10-hallucination",
+"en": "sal05-daily-2026-12-10-hallucination"
+},
+"act": {
+"ar": "review",
+"en": "Review"
+},
+"st": "review",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
 "id": "tatweer2-2",
 "d": "2026-12-10",
 "tm": "23:59",
@@ -6074,6 +6096,24 @@
 "en": "Task board"
 },
 "since": "2026-12-09"
+},
+{
+"id": "d67b3402485",
+"t": {
+"ar": "sal05-daily-2026-12-10-hallucination",
+"en": "sal05-daily-2026-12-10-hallucination"
+},
+"note": {
+"ar": "review requested r0: «الهلوسة: جواب مقنع… لكنّه خاطئ» (AI hallucination / الهلوسة) 40.97 s, −14.0 LUFS, TP −3.9 dBTP, ga",
+"en": "review requested r0: «الهلوسة: جواب مقنع… لكنّه خاطئ» (AI hallucination / الهلوسة) 40.97 s, −14.0 LUFS, TP −3.9 dBTP, ga"
+},
+"due": "2026-12-13",
+"kind": "board",
+"src": {
+"ar": "لوحة المهام",
+"en": "Task board"
+},
+"since": "2026-12-10"
 }
 ],
 "sources": [

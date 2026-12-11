@@ -1,9 +1,9 @@
 {
-"built": "2026-12-11 20:30",
+"built": "2026-12-11 20:45",
 "tz": "Asia/Dubai",
 "window_from": "2026-11-11",
 "counts": {
-"bot_delivery": 189,
+"bot_delivery": 190,
 "comp_start": 9,
 "comp_deadline": 24,
 "comp_round": 8,
@@ -4681,6 +4681,28 @@
 "t": {
 "ar": "sal05-trial-2026-12-11-5stage-ripgrep-r1",
 "en": "sal05-trial-2026-12-11-5stage-ripgrep-r1"
+},
+"act": {
+"ar": "review · التالي: CEO → QAL-01",
+"en": "Review · next: CEO → QAL-01"
+},
+"st": "review",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b180",
+"d": "2026-12-11",
+"tm": "20:41",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "SAL-05 استوديو المونتاج",
+"en": "SAL-05 استوديو المونتاج"
+},
+"t": {
+"ar": "sal05-trial-2026-12-11-5stage-ripgrep-r2",
+"en": "sal05-trial-2026-12-11-5stage-ripgrep-r2"
 },
 "act": {
 "ar": "review · التالي: CEO → QAL-01",

@@ -1,9 +1,9 @@
 {
-"built": "2026-12-11 10:19",
+"built": "2026-12-11 10:34",
 "tz": "Asia/Dubai",
 "window_from": "2026-11-11",
 "counts": {
-"bot_delivery": 184,
+"bot_delivery": 185,
 "comp_start": 9,
 "comp_deadline": 24,
 "comp_round": 8,
@@ -4581,6 +4581,28 @@
 "src": "registry/competitions.json"
 },
 {
+"id": "b175",
+"d": "2026-12-11",
+"tm": "10:36",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "SAL-05 استوديو المونتاج",
+"en": "SAL-05 استوديو المونتاج"
+},
+"t": {
+"ar": "sal05-daily-2026-12-11-temperature",
+"en": "sal05-daily-2026-12-11-temperature"
+},
+"act": {
+"ar": "review",
+"en": "Review"
+},
+"st": "review",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
 "id": "qnx-0",
 "d": "2026-12-15",
 "tm": "23:00",
@@ -6114,6 +6136,24 @@
 "en": "Task board"
 },
 "since": "2026-12-10"
+},
+{
+"id": "d44a00c9788",
+"t": {
+"ar": "sal05-daily-2026-12-11-temperature",
+"en": "sal05-daily-2026-12-11-temperature"
+},
+"note": {
+"ar": "review requested r0: «درجة الحرارة: لماذا يتغيّر جواب الذكاء الاصطناعي؟» (temperature / درجة الحرارة) 38.83 s, −14.0 LUF",
+"en": "review requested r0: «درجة الحرارة: لماذا يتغيّر جواب الذكاء الاصطناعي؟» (temperature / درجة الحرارة) 38.83 s, −14.0 LUF"
+},
+"due": "2026-12-14",
+"kind": "board",
+"src": {
+"ar": "لوحة المهام",
+"en": "Task board"
+},
+"since": "2026-12-11"
 }
 ],
 "sources": [

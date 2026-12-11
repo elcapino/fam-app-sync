@@ -1,9 +1,9 @@
 {
-"built": "2026-12-11 18:14",
+"built": "2026-12-11 18:29",
 "tz": "Asia/Dubai",
 "window_from": "2026-11-11",
 "counts": {
-"bot_delivery": 187,
+"bot_delivery": 188,
 "comp_start": 9,
 "comp_deadline": 24,
 "comp_round": 8,
@@ -4643,6 +4643,28 @@
 "en": "Fri · next: HQ-00 CEO"
 },
 "st": "fri",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b178",
+"d": "2026-12-11",
+"tm": "18:40",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "SAL-05 استوديو المونتاج",
+"en": "SAL-05 استوديو المونتاج"
+},
+"t": {
+"ar": "sal05-trial-2026-12-11-5stage-ripgrep",
+"en": "sal05-trial-2026-12-11-5stage-ripgrep"
+},
+"act": {
+"ar": "review · التالي: CEO → QAL-01",
+"en": "Review · next: CEO → QAL-01"
+},
+"st": "review",
 "imp": 1,
 "src": "BOARD.md"
 },

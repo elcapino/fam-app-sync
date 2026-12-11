@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11 19:45",
-  "built": "2026-12-11 19:45",
+  "updated": "2026-12-11 20:00",
+  "built": "2026-12-11 20:00",
   "brief": [
     {
       "ar": "رخصة HMK AI صدرت في 27 نوفمبر",
@@ -532,10 +532,10 @@
     },
     {
       "name": "Gemini",
-      "v": 5.09,
+      "v": 5.11,
       "cap": 75,
       "day_cap": 15,
-      "day_used": 0.33
+      "day_used": 0.35
     },
     {
       "name": "DeepSeek",
@@ -583,7 +583,7 @@
     }
   ],
   "usage": {
-    "updated": "2026-12-11 19:45 Asia/Dubai",
+    "updated": "2026-12-11 20:00 Asia/Dubai",
     "free_calls_month": 0,
     "saved_usd_month": 0,
     "tools": [
@@ -596,10 +596,10 @@
       },
       {
         "name": "Gemini",
-        "used": 5.09,
+        "used": 5.11,
         "cap": 75,
         "day_cap": 15,
-        "day_used": 0.33,
+        "day_used": 0.35,
         "unit": "$",
         "pct": 6.8
       },
@@ -631,13 +631,13 @@
         "unit": "$"
       }
     ],
-    "caps_note": "كلود 47.82 درهم (13.02 دولار) وجيميناي 18.69 درهم (5.09 دولار) من السجلات المحلية في 2026-12-11 19:45. التداول موقوف وفاهم يعمل عبر n8n. إيرغو سقف 10 دولار بانتظار التحقق. هيجزفيلد سقف 19 دولار قيد التجهيز. السعر 3.6725 درهم للدولار.",
-    "caps_note_en": "Claude 47.82 AED ($13.02) and Gemini 18.69 AED ($5.09) from local ledgers at 2026-12-11 19:45. Trading stays stopped; FAHEM runs via n8n. Ergo $10 cap pending verification. Higgsfield $19 cap being set up. Peg 3.6725 AED per USD."
+    "caps_note": "كلود 47.82 درهم (13.02 دولار) وجيميناي 18.77 درهم (5.11 دولار) من السجلات المحلية في 2026-12-11 20:00. التداول موقوف وفاهم يعمل عبر n8n. إيرغو سقف 10 دولار بانتظار التحقق. هيجزفيلد سقف 19 دولار قيد التجهيز. السعر 3.6725 درهم للدولار.",
+    "caps_note_en": "Claude 47.82 AED ($13.02) and Gemini 18.77 AED ($5.11) from local ledgers at 2026-12-11 20:00. Trading stays stopped; FAHEM runs via n8n. Ergo $10 cap pending verification. Higgsfield $19 cap being set up. Peg 3.6725 AED per USD."
   },
   "routing": [],
   "apps": [],
   "tools": {
-    "checked": "2026-12-11 19:45",
+    "checked": "2026-12-11 20:00",
     "source": "TOOLS-ROUTING.md",
     "note": "Canonical Spend/Tools tab feed for the APK and PC web app. No keys or emails.",
     "groups": [
@@ -8608,7 +8608,7 @@
   ],
   "hq": {
     "ceo_id": "ceo",
-    "generated": "2026-12-11T19:45:06+04:00",
+    "generated": "2026-12-11T20:00:13+04:00",
     "rooms": [],
     "agents": [
       {

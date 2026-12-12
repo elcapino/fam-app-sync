@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12 21:24",
-  "built": "2026-12-12 21:24",
+  "updated": "2026-12-12 21:39",
+  "built": "2026-12-12 21:39",
   "brief": [
     {
       "ar": "رخصة HMK AI صدرت في 27 نوفمبر",
@@ -583,7 +583,7 @@
     }
   ],
   "usage": {
-    "updated": "2026-12-12 21:24 Asia/Dubai",
+    "updated": "2026-12-12 21:39 Asia/Dubai",
     "free_calls_month": 0,
     "saved_usd_month": 0,
     "tools": [
@@ -631,13 +631,13 @@
         "unit": "$"
       }
     ],
-    "caps_note": "كلود 47.82 درهم (13.02 دولار) وجيميناي 18.77 درهم (5.11 دولار) من السجلات المحلية في 2026-12-12 21:24. التداول موقوف وفاهم يعمل عبر n8n. إيرغو سقف 10 دولار بانتظار التحقق. هيجزفيلد سقف 19 دولار قيد التجهيز. السعر 3.6725 درهم للدولار.",
-    "caps_note_en": "Claude 47.82 AED ($13.02) and Gemini 18.77 AED ($5.11) from local ledgers at 2026-12-12 21:24. Trading stays stopped; FAHEM runs via n8n. Ergo $10 cap pending verification. Higgsfield $19 cap being set up. Peg 3.6725 AED per USD."
+    "caps_note": "كلود 47.82 درهم (13.02 دولار) وجيميناي 18.77 درهم (5.11 دولار) من السجلات المحلية في 2026-12-12 21:39. التداول موقوف وفاهم يعمل عبر n8n. إيرغو سقف 10 دولار بانتظار التحقق. هيجزفيلد سقف 19 دولار قيد التجهيز. السعر 3.6725 درهم للدولار.",
+    "caps_note_en": "Claude 47.82 AED ($13.02) and Gemini 18.77 AED ($5.11) from local ledgers at 2026-12-12 21:39. Trading stays stopped; FAHEM runs via n8n. Ergo $10 cap pending verification. Higgsfield $19 cap being set up. Peg 3.6725 AED per USD."
   },
   "routing": [],
   "apps": [],
   "tools": {
-    "checked": "2026-12-12 21:24",
+    "checked": "2026-12-12 21:39",
     "source": "TOOLS-ROUTING.md",
     "note": "Canonical Spend/Tools tab feed for the APK and PC web app. No keys or emails.",
     "groups": [
@@ -4818,314 +4818,10 @@
   "docs": [
     {
       "t": {
-        "ar": "BOARD · board-reorg-2026-12-12 · done",
-        "en": "BOARD · board-reorg-2026-12-12 · done"
+        "ar": "اسأل فاهم · ملخص اليوم 2026-12-12",
+        "en": "Ask FAHEM · daily digest 2026-12-12"
       },
-      "m": "2026-12-12 19:38",
-      "f": "مشروع",
-      "from_ar": "مشروع",
-      "from_en": "Project",
-      "b": {
-        "ar": "BOARD · board-reorg-2026-12-12 · done",
-        "en": "BOARD · board-reorg-2026-12-12 · done"
-      },
-      "s": {
-        "ar": "من لوحة المهام المفتوحة",
-        "en": "From the open-task board"
-      },
-      "p": "reports"
-    },
-    {
-      "t": {
-        "ar": "BOARD · sal05-daily-2026-12-07-embeddings-meaning · done",
-        "en": "BOARD · sal05-daily-2026-12-07-embeddings-meaning · done"
-      },
-      "m": "2026-12-12 19:38",
-      "f": "مشروع",
-      "from_ar": "مشروع",
-      "from_en": "Project",
-      "b": {
-        "ar": "BOARD · sal05-daily-2026-12-07-embeddings-meaning · done",
-        "en": "BOARD · sal05-daily-2026-12-07-embeddings-meaning · done"
-      },
-      "s": {
-        "ar": "من لوحة المهام المفتوحة",
-        "en": "From the open-task board"
-      },
-      "p": "reports"
-    },
-    {
-      "t": {
-        "ar": "BOARD · sal05-daily-2026-12-08-overfitting · done",
-        "en": "BOARD · sal05-daily-2026-12-08-overfitting · done"
-      },
-      "m": "2026-12-12 19:38",
-      "f": "مشروع",
-      "from_ar": "مشروع",
-      "from_en": "Project",
-      "b": {
-        "ar": "BOARD · sal05-daily-2026-12-08-overfitting · done",
-        "en": "BOARD · sal05-daily-2026-12-08-overfitting · done"
-      },
-      "s": {
-        "ar": "من لوحة المهام المفتوحة",
-        "en": "From the open-task board"
-      },
-      "p": "reports"
-    },
-    {
-      "t": {
-        "ar": "BOARD · sal05-daily-2026-12-09-learning-rate · done",
-        "en": "BOARD · sal05-daily-2026-12-09-learning-rate · done"
-      },
-      "m": "2026-12-12 19:38",
-      "f": "مشروع",
-      "from_ar": "مشروع",
-      "from_en": "Project",
-      "b": {
-        "ar": "BOARD · sal05-daily-2026-12-09-learning-rate · done",
-        "en": "BOARD · sal05-daily-2026-12-09-learning-rate · done"
-      },
-      "s": {
-        "ar": "من لوحة المهام المفتوحة",
-        "en": "From the open-task board"
-      },
-      "p": "reports"
-    },
-    {
-      "t": {
-        "ar": "BOARD · sal05-daily-2026-12-10-hallucination · done",
-        "en": "BOARD · sal05-daily-2026-12-10-hallucination · done"
-      },
-      "m": "2026-12-12 19:38",
-      "f": "مشروع",
-      "from_ar": "مشروع",
-      "from_en": "Project",
-      "b": {
-        "ar": "BOARD · sal05-daily-2026-12-10-hallucination · done",
-        "en": "BOARD · sal05-daily-2026-12-10-hallucination · done"
-      },
-      "s": {
-        "ar": "من لوحة المهام المفتوحة",
-        "en": "From the open-task board"
-      },
-      "p": "reports"
-    },
-    {
-      "t": {
-        "ar": "BOARD · sal05-trial-2026-12-11-5stage-ripgrep · superseded",
-        "en": "BOARD · sal05-trial-2026-12-11-5stage-ripgrep · superseded"
-      },
-      "m": "2026-12-12 19:38",
-      "f": "مشروع",
-      "from_ar": "مشروع",
-      "from_en": "Project",
-      "b": {
-        "ar": "BOARD · sal05-trial-2026-12-11-5stage-ripgrep · superseded",
-        "en": "BOARD · sal05-trial-2026-12-11-5stage-ripgrep · superseded"
-      },
-      "s": {
-        "ar": "من لوحة المهام المفتوحة",
-        "en": "From the open-task board"
-      },
-      "p": "reports"
-    },
-    {
-      "t": {
-        "ar": "BOARD · sal05-trial-2026-12-11-5stage-ripgrep-r1 · superseded",
-        "en": "BOARD · sal05-trial-2026-12-11-5stage-ripgrep-r1 · superseded"
-      },
-      "m": "2026-12-12 19:38",
-      "f": "مشروع",
-      "from_ar": "مشروع",
-      "from_en": "Project",
-      "b": {
-        "ar": "BOARD · sal05-trial-2026-12-11-5stage-ripgrep-r1 · superseded",
-        "en": "BOARD · sal05-trial-2026-12-11-5stage-ripgrep-r1 · superseded"
-      },
-      "s": {
-        "ar": "من لوحة المهام المفتوحة",
-        "en": "From the open-task board"
-      },
-      "p": "reports"
-    },
-    {
-      "t": {
-        "ar": "BOARD · sal05-daily-2026-12-12-context-window · superseded",
-        "en": "BOARD · sal05-daily-2026-12-12-context-window · superseded"
-      },
-      "m": "2026-12-12 19:38",
-      "f": "مشروع",
-      "from_ar": "مشروع",
-      "from_en": "Project",
-      "b": {
-        "ar": "BOARD · sal05-daily-2026-12-12-context-window · superseded",
-        "en": "BOARD · sal05-daily-2026-12-12-context-window · superseded"
-      },
-      "s": {
-        "ar": "من لوحة المهام المفتوحة",
-        "en": "From the open-task board"
-      },
-      "p": "reports"
-    },
-    {
-      "t": {
-        "ar": "BOARD · hq01-weekly-2026-12-09 · Wed",
-        "en": "BOARD · hq01-weekly-2026-12-09 · Wed"
-      },
-      "m": "2026-12-12 19:38",
-      "f": "مشروع",
-      "from_ar": "مشروع",
-      "from_en": "Project",
-      "b": {
-        "ar": "BOARD · hq01-weekly-2026-12-09 · Wed",
-        "en": "BOARD · hq01-weekly-2026-12-09 · Wed"
-      },
-      "s": {
-        "ar": "من لوحة المهام المفتوحة",
-        "en": "From the open-task board"
-      },
-      "p": "reports"
-    },
-    {
-      "t": {
-        "ar": "BOARD · sal05-daily-2026-12-11-temperature · review",
-        "en": "BOARD · sal05-daily-2026-12-11-temperature · review"
-      },
-      "m": "2026-12-12 19:38",
-      "f": "مشروع",
-      "from_ar": "مشروع",
-      "from_en": "Project",
-      "b": {
-        "ar": "BOARD · sal05-daily-2026-12-11-temperature · review",
-        "en": "BOARD · sal05-daily-2026-12-11-temperature · review"
-      },
-      "s": {
-        "ar": "من لوحة المهام المفتوحة",
-        "en": "From the open-task board"
-      },
-      "p": "reports"
-    },
-    {
-      "t": {
-        "ar": "BOARD · hq01-weekly-2026-12-11 · Fri",
-        "en": "BOARD · hq01-weekly-2026-12-11 · Fri"
-      },
-      "m": "2026-12-12 19:38",
-      "f": "مشروع",
-      "from_ar": "مشروع",
-      "from_en": "Project",
-      "b": {
-        "ar": "BOARD · hq01-weekly-2026-12-11 · Fri",
-        "en": "BOARD · hq01-weekly-2026-12-11 · Fri"
-      },
-      "s": {
-        "ar": "من لوحة المهام المفتوحة",
-        "en": "From the open-task board"
-      },
-      "p": "reports"
-    },
-    {
-      "t": {
-        "ar": "BOARD · sal05-trial-2026-12-11-5stage-ripgrep-r2 · review",
-        "en": "BOARD · sal05-trial-2026-12-11-5stage-ripgrep-r2 · review"
-      },
-      "m": "2026-12-12 19:38",
-      "f": "مشروع",
-      "from_ar": "مشروع",
-      "from_en": "Project",
-      "b": {
-        "ar": "BOARD · sal05-trial-2026-12-11-5stage-ripgrep-r2 · review",
-        "en": "BOARD · sal05-trial-2026-12-11-5stage-ripgrep-r2 · review"
-      },
-      "s": {
-        "ar": "من لوحة المهام المفتوحة",
-        "en": "From the open-task board"
-      },
-      "p": "reports"
-    },
-    {
-      "t": {
-        "ar": "BOARD · sal05-daily-2026-12-12-context-window-r1 · review",
-        "en": "BOARD · sal05-daily-2026-12-12-context-window-r1 · review"
-      },
-      "m": "2026-12-12 19:38",
-      "f": "مشروع",
-      "from_ar": "مشروع",
-      "from_en": "Project",
-      "b": {
-        "ar": "BOARD · sal05-daily-2026-12-12-context-window-r1 · review",
-        "en": "BOARD · sal05-daily-2026-12-12-context-window-r1 · review"
-      },
-      "s": {
-        "ar": "من لوحة المهام المفتوحة",
-        "en": "From the open-task board"
-      },
-      "p": "reports"
-    },
-    {
-      "t": {
-        "ar": "BOARD · ops08-master-automation-2026-12-12 · active",
-        "en": "BOARD · ops08-master-automation-2026-12-12 · active"
-      },
-      "m": "2026-12-12 19:38",
-      "f": "مشروع",
-      "from_ar": "مشروع",
-      "from_en": "Project",
-      "b": {
-        "ar": "BOARD · ops08-master-automation-2026-12-12 · active",
-        "en": "BOARD · ops08-master-automation-2026-12-12 · active"
-      },
-      "s": {
-        "ar": "من لوحة المهام المفتوحة",
-        "en": "From the open-task board"
-      },
-      "p": "reports"
-    },
-    {
-      "t": {
-        "ar": "BOARD · tools-skills-map-2026-12-12 · done",
-        "en": "BOARD · tools-skills-map-2026-12-12 · done"
-      },
-      "m": "2026-12-12 19:38",
-      "f": "مشروع",
-      "from_ar": "مشروع",
-      "from_en": "Project",
-      "b": {
-        "ar": "BOARD · tools-skills-map-2026-12-12 · done",
-        "en": "BOARD · tools-skills-map-2026-12-12 · done"
-      },
-      "s": {
-        "ar": "من لوحة المهام المفتوحة",
-        "en": "From the open-task board"
-      },
-      "p": "reports"
-    },
-    {
-      "t": {
-        "ar": "BOARD · apply-reorg-2026-12-12 · done",
-        "en": "BOARD · apply-reorg-2026-12-12 · done"
-      },
-      "m": "2026-12-12 19:38",
-      "f": "مشروع",
-      "from_ar": "مشروع",
-      "from_en": "Project",
-      "b": {
-        "ar": "BOARD · apply-reorg-2026-12-12 · done",
-        "en": "BOARD · apply-reorg-2026-12-12 · done"
-      },
-      "s": {
-        "ar": "من لوحة المهام المفتوحة",
-        "en": "From the open-task board"
-      },
-      "p": "reports"
-    },
-    {
-      "t": {
-        "ar": "اسأل فاهم · ملخص اليوم 2026-12-11",
-        "en": "Ask FAHEM · daily digest 2026-12-11"
-      },
-      "m": "2026-12-11 21:30",
+      "m": "2026-12-12 21:30",
       "f": "فاهم",
       "from_ar": "فاهم",
       "from_en": "FAHEM",
@@ -5138,6 +4834,310 @@
         "en": "0 questions · $0"
       },
       "p": "brief"
+    },
+    {
+      "t": {
+        "ar": "BOARD · board-reorg-2026-12-12 · done",
+        "en": "BOARD · board-reorg-2026-12-12 · done"
+      },
+      "m": "2026-12-12 19:38",
+      "f": "مشروع",
+      "from_ar": "مشروع",
+      "from_en": "Project",
+      "b": {
+        "ar": "BOARD · board-reorg-2026-12-12 · done",
+        "en": "BOARD · board-reorg-2026-12-12 · done"
+      },
+      "s": {
+        "ar": "من لوحة المهام المفتوحة",
+        "en": "From the open-task board"
+      },
+      "p": "reports"
+    },
+    {
+      "t": {
+        "ar": "BOARD · sal05-daily-2026-12-07-embeddings-meaning · done",
+        "en": "BOARD · sal05-daily-2026-12-07-embeddings-meaning · done"
+      },
+      "m": "2026-12-12 19:38",
+      "f": "مشروع",
+      "from_ar": "مشروع",
+      "from_en": "Project",
+      "b": {
+        "ar": "BOARD · sal05-daily-2026-12-07-embeddings-meaning · done",
+        "en": "BOARD · sal05-daily-2026-12-07-embeddings-meaning · done"
+      },
+      "s": {
+        "ar": "من لوحة المهام المفتوحة",
+        "en": "From the open-task board"
+      },
+      "p": "reports"
+    },
+    {
+      "t": {
+        "ar": "BOARD · sal05-daily-2026-12-08-overfitting · done",
+        "en": "BOARD · sal05-daily-2026-12-08-overfitting · done"
+      },
+      "m": "2026-12-12 19:38",
+      "f": "مشروع",
+      "from_ar": "مشروع",
+      "from_en": "Project",
+      "b": {
+        "ar": "BOARD · sal05-daily-2026-12-08-overfitting · done",
+        "en": "BOARD · sal05-daily-2026-12-08-overfitting · done"
+      },
+      "s": {
+        "ar": "من لوحة المهام المفتوحة",
+        "en": "From the open-task board"
+      },
+      "p": "reports"
+    },
+    {
+      "t": {
+        "ar": "BOARD · sal05-daily-2026-12-09-learning-rate · done",
+        "en": "BOARD · sal05-daily-2026-12-09-learning-rate · done"
+      },
+      "m": "2026-12-12 19:38",
+      "f": "مشروع",
+      "from_ar": "مشروع",
+      "from_en": "Project",
+      "b": {
+        "ar": "BOARD · sal05-daily-2026-12-09-learning-rate · done",
+        "en": "BOARD · sal05-daily-2026-12-09-learning-rate · done"
+      },
+      "s": {
+        "ar": "من لوحة المهام المفتوحة",
+        "en": "From the open-task board"
+      },
+      "p": "reports"
+    },
+    {
+      "t": {
+        "ar": "BOARD · sal05-daily-2026-12-10-hallucination · done",
+        "en": "BOARD · sal05-daily-2026-12-10-hallucination · done"
+      },
+      "m": "2026-12-12 19:38",
+      "f": "مشروع",
+      "from_ar": "مشروع",
+      "from_en": "Project",
+      "b": {
+        "ar": "BOARD · sal05-daily-2026-12-10-hallucination · done",
+        "en": "BOARD · sal05-daily-2026-12-10-hallucination · done"
+      },
+      "s": {
+        "ar": "من لوحة المهام المفتوحة",
+        "en": "From the open-task board"
+      },
+      "p": "reports"
+    },
+    {
+      "t": {
+        "ar": "BOARD · sal05-trial-2026-12-11-5stage-ripgrep · superseded",
+        "en": "BOARD · sal05-trial-2026-12-11-5stage-ripgrep · superseded"
+      },
+      "m": "2026-12-12 19:38",
+      "f": "مشروع",
+      "from_ar": "مشروع",
+      "from_en": "Project",
+      "b": {
+        "ar": "BOARD · sal05-trial-2026-12-11-5stage-ripgrep · superseded",
+        "en": "BOARD · sal05-trial-2026-12-11-5stage-ripgrep · superseded"
+      },
+      "s": {
+        "ar": "من لوحة المهام المفتوحة",
+        "en": "From the open-task board"
+      },
+      "p": "reports"
+    },
+    {
+      "t": {
+        "ar": "BOARD · sal05-trial-2026-12-11-5stage-ripgrep-r1 · superseded",
+        "en": "BOARD · sal05-trial-2026-12-11-5stage-ripgrep-r1 · superseded"
+      },
+      "m": "2026-12-12 19:38",
+      "f": "مشروع",
+      "from_ar": "مشروع",
+      "from_en": "Project",
+      "b": {
+        "ar": "BOARD · sal05-trial-2026-12-11-5stage-ripgrep-r1 · superseded",
+        "en": "BOARD · sal05-trial-2026-12-11-5stage-ripgrep-r1 · superseded"
+      },
+      "s": {
+        "ar": "من لوحة المهام المفتوحة",
+        "en": "From the open-task board"
+      },
+      "p": "reports"
+    },
+    {
+      "t": {
+        "ar": "BOARD · sal05-daily-2026-12-12-context-window · superseded",
+        "en": "BOARD · sal05-daily-2026-12-12-context-window · superseded"
+      },
+      "m": "2026-12-12 19:38",
+      "f": "مشروع",
+      "from_ar": "مشروع",
+      "from_en": "Project",
+      "b": {
+        "ar": "BOARD · sal05-daily-2026-12-12-context-window · superseded",
+        "en": "BOARD · sal05-daily-2026-12-12-context-window · superseded"
+      },
+      "s": {
+        "ar": "من لوحة المهام المفتوحة",
+        "en": "From the open-task board"
+      },
+      "p": "reports"
+    },
+    {
+      "t": {
+        "ar": "BOARD · hq01-weekly-2026-12-09 · Wed",
+        "en": "BOARD · hq01-weekly-2026-12-09 · Wed"
+      },
+      "m": "2026-12-12 19:38",
+      "f": "مشروع",
+      "from_ar": "مشروع",
+      "from_en": "Project",
+      "b": {
+        "ar": "BOARD · hq01-weekly-2026-12-09 · Wed",
+        "en": "BOARD · hq01-weekly-2026-12-09 · Wed"
+      },
+      "s": {
+        "ar": "من لوحة المهام المفتوحة",
+        "en": "From the open-task board"
+      },
+      "p": "reports"
+    },
+    {
+      "t": {
+        "ar": "BOARD · sal05-daily-2026-12-11-temperature · review",
+        "en": "BOARD · sal05-daily-2026-12-11-temperature · review"
+      },
+      "m": "2026-12-12 19:38",
+      "f": "مشروع",
+      "from_ar": "مشروع",
+      "from_en": "Project",
+      "b": {
+        "ar": "BOARD · sal05-daily-2026-12-11-temperature · review",
+        "en": "BOARD · sal05-daily-2026-12-11-temperature · review"
+      },
+      "s": {
+        "ar": "من لوحة المهام المفتوحة",
+        "en": "From the open-task board"
+      },
+      "p": "reports"
+    },
+    {
+      "t": {
+        "ar": "BOARD · hq01-weekly-2026-12-11 · Fri",
+        "en": "BOARD · hq01-weekly-2026-12-11 · Fri"
+      },
+      "m": "2026-12-12 19:38",
+      "f": "مشروع",
+      "from_ar": "مشروع",
+      "from_en": "Project",
+      "b": {
+        "ar": "BOARD · hq01-weekly-2026-12-11 · Fri",
+        "en": "BOARD · hq01-weekly-2026-12-11 · Fri"
+      },
+      "s": {
+        "ar": "من لوحة المهام المفتوحة",
+        "en": "From the open-task board"
+      },
+      "p": "reports"
+    },
+    {
+      "t": {
+        "ar": "BOARD · sal05-trial-2026-12-11-5stage-ripgrep-r2 · review",
+        "en": "BOARD · sal05-trial-2026-12-11-5stage-ripgrep-r2 · review"
+      },
+      "m": "2026-12-12 19:38",
+      "f": "مشروع",
+      "from_ar": "مشروع",
+      "from_en": "Project",
+      "b": {
+        "ar": "BOARD · sal05-trial-2026-12-11-5stage-ripgrep-r2 · review",
+        "en": "BOARD · sal05-trial-2026-12-11-5stage-ripgrep-r2 · review"
+      },
+      "s": {
+        "ar": "من لوحة المهام المفتوحة",
+        "en": "From the open-task board"
+      },
+      "p": "reports"
+    },
+    {
+      "t": {
+        "ar": "BOARD · sal05-daily-2026-12-12-context-window-r1 · review",
+        "en": "BOARD · sal05-daily-2026-12-12-context-window-r1 · review"
+      },
+      "m": "2026-12-12 19:38",
+      "f": "مشروع",
+      "from_ar": "مشروع",
+      "from_en": "Project",
+      "b": {
+        "ar": "BOARD · sal05-daily-2026-12-12-context-window-r1 · review",
+        "en": "BOARD · sal05-daily-2026-12-12-context-window-r1 · review"
+      },
+      "s": {
+        "ar": "من لوحة المهام المفتوحة",
+        "en": "From the open-task board"
+      },
+      "p": "reports"
+    },
+    {
+      "t": {
+        "ar": "BOARD · ops08-master-automation-2026-12-12 · active",
+        "en": "BOARD · ops08-master-automation-2026-12-12 · active"
+      },
+      "m": "2026-12-12 19:38",
+      "f": "مشروع",
+      "from_ar": "مشروع",
+      "from_en": "Project",
+      "b": {
+        "ar": "BOARD · ops08-master-automation-2026-12-12 · active",
+        "en": "BOARD · ops08-master-automation-2026-12-12 · active"
+      },
+      "s": {
+        "ar": "من لوحة المهام المفتوحة",
+        "en": "From the open-task board"
+      },
+      "p": "reports"
+    },
+    {
+      "t": {
+        "ar": "BOARD · tools-skills-map-2026-12-12 · done",
+        "en": "BOARD · tools-skills-map-2026-12-12 · done"
+      },
+      "m": "2026-12-12 19:38",
+      "f": "مشروع",
+      "from_ar": "مشروع",
+      "from_en": "Project",
+      "b": {
+        "ar": "BOARD · tools-skills-map-2026-12-12 · done",
+        "en": "BOARD · tools-skills-map-2026-12-12 · done"
+      },
+      "s": {
+        "ar": "من لوحة المهام المفتوحة",
+        "en": "From the open-task board"
+      },
+      "p": "reports"
+    },
+    {
+      "t": {
+        "ar": "BOARD · apply-reorg-2026-12-12 · done",
+        "en": "BOARD · apply-reorg-2026-12-12 · done"
+      },
+      "m": "2026-12-12 19:38",
+      "f": "مشروع",
+      "from_ar": "مشروع",
+      "from_en": "Project",
+      "b": {
+        "ar": "BOARD · apply-reorg-2026-12-12 · done",
+        "en": "BOARD · apply-reorg-2026-12-12 · done"
+      },
+      "s": {
+        "ar": "من لوحة المهام المفتوحة",
+        "en": "From the open-task board"
+      },
+      "p": "reports"
     },
     {
       "t": "موجز الإمارات اليومي · 30 نوفمبر",
@@ -5986,7 +5986,7 @@
   ],
   "hq": {
     "ceo_id": "ceo",
-    "generated": "2026-12-12T21:24:41+04:00",
+    "generated": "2026-12-12T21:39:48+04:00",
     "rooms": [],
     "agents": [
       {

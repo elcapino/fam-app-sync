@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12 23:27",
-  "built": "2026-12-12 23:27",
+  "updated": "2026-12-12 23:42",
+  "built": "2026-12-12 23:42",
   "brief": [
     {
       "ar": "رخصة HMK AI صدرت في 27 نوفمبر",
@@ -532,7 +532,7 @@
     },
     {
       "name": "Gemini",
-      "v": 5.11,
+      "v": 5.12,
       "cap": 75,
       "day_cap": 15,
       "day_used": 0.0
@@ -583,7 +583,7 @@
     }
   ],
   "usage": {
-    "updated": "2026-12-12 23:27 Asia/Dubai",
+    "updated": "2026-12-12 23:42 Asia/Dubai",
     "free_calls_month": 0,
     "saved_usd_month": 0,
     "tools": [
@@ -596,7 +596,7 @@
       },
       {
         "name": "Gemini",
-        "used": 5.11,
+        "used": 5.12,
         "cap": 75,
         "day_cap": 15,
         "day_used": 0.0,
@@ -631,13 +631,13 @@
         "unit": "$"
       }
     ],
-    "caps_note": "كلود 47.82 درهم (13.02 دولار) وجيميناي 18.77 درهم (5.11 دولار) من السجلات المحلية في 2026-12-12 23:27. التداول موقوف وفاهم يعمل عبر n8n. إيرغو سقف 10 دولار بانتظار التحقق. هيجزفيلد سقف 19 دولار قيد التجهيز. السعر 3.6725 درهم للدولار.",
-    "caps_note_en": "Claude 47.82 AED ($13.02) and Gemini 18.77 AED ($5.11) from local ledgers at 2026-12-12 23:27. Trading stays stopped; FAHEM runs via n8n. Ergo $10 cap pending verification. Higgsfield $19 cap being set up. Peg 3.6725 AED per USD."
+    "caps_note": "كلود 47.82 درهم (13.02 دولار) وجيميناي 18.8 درهم (5.12 دولار) من السجلات المحلية في 2026-12-12 23:42. التداول موقوف وفاهم يعمل عبر n8n. إيرغو سقف 10 دولار بانتظار التحقق. هيجزفيلد سقف 19 دولار قيد التجهيز. السعر 3.6725 درهم للدولار.",
+    "caps_note_en": "Claude 47.82 AED ($13.02) and Gemini 18.8 AED ($5.12) from local ledgers at 2026-12-12 23:42. Trading stays stopped; FAHEM runs via n8n. Ergo $10 cap pending verification. Higgsfield $19 cap being set up. Peg 3.6725 AED per USD."
   },
   "routing": [],
   "apps": [],
   "tools": {
-    "checked": "2026-12-12 23:27",
+    "checked": "2026-12-12 23:42",
     "source": "TOOLS-ROUTING.md",
     "note": "Canonical Spend/Tools tab feed for the APK and PC web app. No keys or emails.",
     "groups": [
@@ -5986,7 +5986,7 @@
   ],
   "hq": {
     "ceo_id": "ceo",
-    "generated": "2026-12-12T23:27:47+04:00",
+    "generated": "2026-12-12T23:42:55+04:00",
     "rooms": [],
     "agents": [
       {

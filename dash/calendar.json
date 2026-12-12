@@ -1,9 +1,9 @@
 {
-"built": "2026-12-12 10:20",
+"built": "2026-12-12 10:35",
 "tz": "Asia/Dubai",
 "window_from": "2026-11-12",
 "counts": {
-"bot_delivery": 190,
+"bot_delivery": 191,
 "comp_start": 9,
 "comp_deadline": 24,
 "comp_round": 8,
@@ -4713,6 +4713,28 @@
 "src": "BOARD.md"
 },
 {
+"id": "b181",
+"d": "2026-12-12",
+"tm": "10:32",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "SAL-05 استوديو المونتاج",
+"en": "SAL-05 استوديو المونتاج"
+},
+"t": {
+"ar": "sal05-daily-2026-12-12-context-window",
+"en": "sal05-daily-2026-12-12-context-window"
+},
+"act": {
+"ar": "review",
+"en": "Review"
+},
+"st": "review",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
 "id": "qnx-0",
 "d": "2026-12-15",
 "tm": "23:00",
@@ -6264,6 +6286,24 @@
 "en": "Task board"
 },
 "since": "2026-12-11"
+},
+{
+"id": "d0a7e5e8025",
+"t": {
+"ar": "sal05-daily-2026-12-12-context-window",
+"en": "sal05-daily-2026-12-12-context-window"
+},
+"note": {
+"ar": "review requested r0: «نافذة السياق: كم يستوعب الذكاء الاصطناعي في طلب واحد؟» (context window / نافذة السياق) 31.80 s, −1",
+"en": "review requested r0: «نافذة السياق: كم يستوعب الذكاء الاصطناعي في طلب واحد؟» (context window / نافذة السياق) 31.80 s, −1"
+},
+"due": "2026-12-15",
+"kind": "board",
+"src": {
+"ar": "لوحة المهام",
+"en": "Task board"
+},
+"since": "2026-12-12"
 }
 ],
 "sources": [

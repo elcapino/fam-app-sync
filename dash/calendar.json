@@ -1,9 +1,9 @@
 {
-"built": "2026-12-12 12:42",
+"built": "2026-12-12 12:57",
 "tz": "Asia/Dubai",
 "window_from": "2026-11-12",
 "counts": {
-"bot_delivery": 192,
+"bot_delivery": 193,
 "comp_start": 9,
 "comp_deadline": 24,
 "comp_round": 8,
@@ -4753,6 +4753,28 @@
 "en": "Review"
 },
 "st": "review",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b183",
+"d": "2026-12-12",
+"tm": "13:00",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "OPS-08 ماستر الأتمتة والتطوير",
+"en": "OPS-08 ماستر الأتمتة والتطوير"
+},
+"t": {
+"ar": "ops08-master-automation-2026-12-12",
+"en": "ops08-master-automation-2026-12-12"
+},
+"act": {
+"ar": "نشط · التالي: EXE-00",
+"en": "Active · next: EXE-00"
+},
+"st": "active",
 "imp": 1,
 "src": "BOARD.md"
 },

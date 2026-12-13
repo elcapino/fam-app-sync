@@ -1,7 +1,7 @@
 {
  "ok": true,
  "version": 2,
- "updated_at": "2026-12-13T22:22:34+04:00",
+ "updated_at": "2026-12-14T03:42:53+04:00",
  "timezone": "Asia/Dubai",
  "source": {
   "ar": "مكتب أبوظبي الإعلامي (RSS رسمي)",
@@ -353,38 +353,6 @@
    }
   },
   {
-   "id": "d6c7cdf141e8",
-   "cat": "technology",
-   "cat_label": {
-    "ar": "تكنولوجيا",
-    "en": "Technology"
-   },
-   "topic": "ai",
-   "topics": [
-    "ai",
-    "invest",
-    "health"
-   ],
-   "date": "2026-12-10T00:00:00+04:00",
-   "score": "high",
-   "title": {
-    "ar": "حكومة أبوظبي تعرض خدمات مدعومة بالذكاء الاصطناعي للمستثمرين والشركات والمرضى ومستوردي الأغذية وقطاع التنقل خلال اليوم الرابع من معرض «جيتكس العالمي للتقنية 2026»",
-    "en": "Abu Dhabi Government showcases AI-powered services for investors, businesses, patients, food importers, and mobility on day 4 of GITEX Global 2026"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/technology/abu-dhabi-government-showcases-ai-powered-services-for-investors-businesses-patients-food-importers-and-mobility-on-day-4-of-gitex-global-2026/",
-    "en": "https://www.mediaoffice.abudhabi/en/technology/abu-dhabi-government-showcases-ai-powered-services-for-investors-businesses-patients-food-importers-and-mobility-on-day-4-of-gitex-global-2026/"
-   },
-   "why": {
-    "ar": "خبر رسمي في مجال «وكيل ذكاء اصطناعي» قد يفتح طلباً على خدماتنا.",
-    "en": "Official news in the \"AI agent\" area that can open demand for our services."
-   },
-   "act": {
-    "ar": "جهّز عرض «وكيل ذكاء اصطناعي» قصيراً مرتبطاً بهذا الخبر.",
-    "en": "Prepare a short \"AI agent\" offer tied to this news."
-   }
-  },
-  {
    "id": "9b4a24254ffe",
    "cat": "economy",
    "cat_label": {
@@ -621,6 +589,36 @@
    "link": {
     "ar": "https://www.mediaoffice.abudhabi/ar/health/department-of-health-abu-dhabi-highlights-5-hospitals-recognised-by-newsweek-in-worlds-best-specialized-hospitals-2027-rankings/",
     "en": "https://www.mediaoffice.abudhabi/en/health/department-of-health-abu-dhabi-highlights-5-hospitals-recognised-by-newsweek-in-worlds-best-specialized-hospitals-2027-rankings/"
+   },
+   "why": {
+    "ar": "خبر رسمي في مجال «حل صحي» قد يفتح طلباً على خدماتنا.",
+    "en": "Official news in the \"Health tool\" area that can open demand for our services."
+   },
+   "act": {
+    "ar": "جهّز عرض «حل صحي» قصيراً مرتبطاً بهذا الخبر.",
+    "en": "Prepare a short \"Health tool\" offer tied to this news."
+   }
+  },
+  {
+   "id": "a1c479ab5a86",
+   "cat": "health",
+   "cat_label": {
+    "ar": "صحة",
+    "en": "Health"
+   },
+   "topic": "health",
+   "topics": [
+    "health"
+   ],
+   "date": "2026-12-08T00:00:00+04:00",
+   "score": "medium",
+   "title": {
+    "ar": "برنامج الجينوم الإماراتي يطلق التقارير الجينومية الشخصية لـ900 ألف مشارك",
+    "en": "Emirati Genome Program launches personalised genomic health reports for 900,000 participants"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/health/emirati-genome-program-launches-personalised-genomic-health-reports-for-900-thousand-plus-participants/",
+    "en": "https://www.mediaoffice.abudhabi/en/health/emirati-genome-program-launches-personalised-genomic-health-reports-for-900-thousand-plus-participants/"
    },
    "why": {
     "ar": "خبر رسمي في مجال «حل صحي» قد يفتح طلباً على خدماتنا.",

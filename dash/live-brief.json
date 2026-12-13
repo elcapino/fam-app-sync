@@ -1,7 +1,7 @@
 {
- "ok": true,
+ "ok": false,
  "version": 2,
- "updated_at": "2026-12-13T16:02:02+04:00",
+ "updated_at": "2026-12-13T16:07:25+04:00",
  "timezone": "Asia/Dubai",
  "source": {
   "ar": "مكتب أبوظبي الإعلامي (RSS رسمي)",
@@ -12,7 +12,9 @@
   "legislation": "https://www.uaelegislation.gov.ae/en",
   "procurement": "https://www.adgpg.gov.ae/"
  },
- "errors": [],
+ "errors": [
+  "education/en: URLError"
+ ],
  "items": [
   {
    "id": "a73d79bb42a1",
@@ -476,39 +478,6 @@
    }
   },
   {
-   "id": "80b483f498a0",
-   "cat": "education",
-   "cat_label": {
-    "ar": "تعليم",
-    "en": "Education"
-   },
-   "topic": "digital",
-   "topics": [
-    "digital",
-    "invest",
-    "edu",
-    "law"
-   ],
-   "date": "2026-12-10T00:00:00+04:00",
-   "score": "high",
-   "title": {
-    "ar": "جامعة خليفة تسهم في بحوث دولية ومبادرات للشباب لتعزيز الأمن المائي العالمي ضمن مشاركتها في مؤتمر الأمم المتحدة للمياه 2026",
-    "en": "Khalifa University contributes to international research and youth initiatives to advance global water security at 2026 UN Water Conference"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/education/khalifa-university-contributes-to-international-research-and-youth-initiatives-to-advance-global-water-security-at-2026-un-water-conference/",
-    "en": "https://www.mediaoffice.abudhabi/en/education/khalifa-university-contributes-to-international-research-and-youth-initiatives-to-advance-global-water-security-at-2026-un-water-conference/"
-   },
-   "why": {
-    "ar": "خبر رسمي في مجال «تحول رقمي» قد يفتح طلباً على خدماتنا.",
-    "en": "Official news in the \"Digital service\" area that can open demand for our services."
-   },
-   "act": {
-    "ar": "جهّز عرض «تحول رقمي» قصيراً مرتبطاً بهذا الخبر.",
-    "en": "Prepare a short \"Digital service\" offer tied to this news."
-   }
-  },
-  {
    "id": "c1cd1aea61db",
    "cat": "economy",
    "cat_label": {
@@ -538,36 +507,6 @@
    "act": {
     "ar": "جهّز عرض «وكيل ذكاء اصطناعي» قصيراً مرتبطاً بهذا الخبر.",
     "en": "Prepare a short \"AI agent\" offer tied to this news."
-   }
-  },
-  {
-   "id": "637c4aaa31ae",
-   "cat": "education",
-   "cat_label": {
-    "ar": "تعليم",
-    "en": "Education"
-   },
-   "topic": "edu",
-   "topics": [
-    "edu"
-   ],
-   "date": "2026-12-08T00:00:00+04:00",
-   "score": "medium",
-   "title": {
-    "ar": "أبوظبي تعزّز ارتباط الطلبة بدولة الإمارات عبر تطبيق نموذج متكامل للهوية الوطنية في المدارس الخاصة ومدارس الشراكات التعليمية",
-    "en": "Abu Dhabi to strengthen students’ connection to the UAE by introducing integrated National Identity model across private and charter schools"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/education/abu-dhabi-to-strengthen-students-connection-to-the-uae-by-introducing-integrated-national-identity-model-across-private-and-charter-schools/",
-    "en": "https://www.mediaoffice.abudhabi/en/education/abu-dhabi-to-strengthen-students-connection-to-the-uae-by-introducing-integrated-national-identity-model-across-private-and-charter-schools/"
-   },
-   "why": {
-    "ar": "خبر رسمي في مجال «حل تعليمي» قد يفتح طلباً على خدماتنا.",
-    "en": "Official news in the \"Education tool\" area that can open demand for our services."
-   },
-   "act": {
-    "ar": "جهّز عرض «حل تعليمي» قصيراً مرتبطاً بهذا الخبر.",
-    "en": "Prepare a short \"Education tool\" offer tied to this news."
    }
   },
   {
@@ -628,6 +567,68 @@
    "act": {
     "ar": "جهّز عرض «حل صحي» قصيراً مرتبطاً بهذا الخبر.",
     "en": "Prepare a short \"Health tool\" offer tied to this news."
+   }
+  },
+  {
+   "id": "c48cd0d113e5",
+   "cat": "economy",
+   "cat_label": {
+    "ar": "اقتصاد",
+    "en": "Economy"
+   },
+   "topic": "invest",
+   "topics": [
+    "invest"
+   ],
+   "date": "2026-12-07T00:00:00+04:00",
+   "score": "medium",
+   "title": {
+    "ar": "أبوظبي العالمي (ADGM) يسجل زخماً قوياً في رؤوس الأموال والشركات والصناديق والكفاءات خلال الربع الثالث من 2026",
+    "en": "ADGM records strong momentum across capital, businesses, funds and talent in Q3 2026"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/economy/adgm-records-strong-momentum-across-capital-businesses-funds-and-talent-in-q3-2026/",
+    "en": "https://www.mediaoffice.abudhabi/en/economy/adgm-records-strong-momentum-across-capital-businesses-funds-and-talent-in-q3-2026/"
+   },
+   "why": {
+    "ar": "خبر رسمي في مجال «فرصة شراكة» قد يفتح طلباً على خدماتنا.",
+    "en": "Official news in the \"Partnership lead\" area that can open demand for our services."
+   },
+   "act": {
+    "ar": "جهّز عرض «فرصة شراكة» قصيراً مرتبطاً بهذا الخبر.",
+    "en": "Prepare a short \"Partnership lead\" offer tied to this news."
+   }
+  },
+  {
+   "id": "53ae7dc8be13",
+   "cat": "health",
+   "cat_label": {
+    "ar": "صحة",
+    "en": "Health"
+   },
+   "topic": "sme",
+   "topics": [
+    "sme",
+    "invest",
+    "health"
+   ],
+   "date": "2026-12-06T00:00:00+04:00",
+   "score": "medium",
+   "title": {
+    "ar": "الدورة الـ14 من مؤتمر الإمارات للأورام تبحث دور فحوص الأورام والتقييم الإكلينيكي في توجيه الخيارات العلاجية للمرضى",
+    "en": "14th Emirates Oncology Conference examines how tumour testing and clinical assessments can guide treatment choices for patients"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/health/14th-emirates-oncology-conference-examines-how-tumour-testing-and-clinical-assessments-can-guide-treatment-choices-for-patients/",
+    "en": "https://www.mediaoffice.abudhabi/en/health/14th-emirates-oncology-conference-examines-how-tumour-testing-and-clinical-assessments-can-guide-treatment-choices-for-patients/"
+   },
+   "why": {
+    "ar": "خبر رسمي في مجال «خدمة للمشاريع الصغيرة» قد يفتح طلباً على خدماتنا.",
+    "en": "Official news in the \"SME service\" area that can open demand for our services."
+   },
+   "act": {
+    "ar": "جهّز عرض «خدمة للمشاريع الصغيرة» قصيراً مرتبطاً بهذا الخبر.",
+    "en": "Prepare a short \"SME service\" offer tied to this news."
    }
   }
  ],

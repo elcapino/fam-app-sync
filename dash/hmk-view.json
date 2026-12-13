@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13 13:08",
-  "built": "2026-12-13 13:08",
+  "updated": "2026-12-13 13:23",
+  "built": "2026-12-13 13:23",
   "brief": [
     {
       "ar": "رخصة HMK AI صدرت في 27 نوفمبر",
@@ -548,7 +548,7 @@
     },
     {
       "name": "Higgsfield",
-      "cap": 19
+      "cap": 59
     },
     {
       "name": "GPU cloud",
@@ -583,7 +583,7 @@
     }
   ],
   "usage": {
-    "updated": "2026-12-13 13:08 Asia/Dubai",
+    "updated": "2026-12-13 13:23 Asia/Dubai",
     "free_calls_month": 0,
     "saved_usd_month": 0,
     "tools": [
@@ -617,8 +617,9 @@
       },
       {
         "name": "Higgsfield",
-        "cap": 19,
-        "unit": "$"
+        "cap": 59,
+        "unit": "$",
+        "plan": "Plus 1010 credits"
       },
       {
         "name": "GPU cloud",
@@ -631,13 +632,13 @@
         "unit": "$"
       }
     ],
-    "caps_note": "كلود 47.82 درهم (13.02 دولار) وجيميناي 18.8 درهم (5.12 دولار) من السجلات المحلية في 2026-12-13 13:08. التداول موقوف وفاهم يعمل عبر n8n. إيرغو سقف 10 دولار بانتظار التحقق. هيجزفيلد سقف 19 دولار قيد التجهيز. السعر 3.6725 درهم للدولار.",
-    "caps_note_en": "Claude 47.82 AED ($13.02) and Gemini 18.8 AED ($5.12) from local ledgers at 2026-12-13 13:08. Trading stays stopped; FAHEM runs via n8n. Ergo $10 cap pending verification. Higgsfield $19 cap being set up. Peg 3.6725 AED per USD."
+    "caps_note": "كلود 47.82 درهم (13.02 دولار) وجيميناي 18.8 درهم (5.12 دولار) من السجلات المحلية في 2026-12-13 13:23. التداول موقوف وفاهم يعمل عبر n8n. إيرغو سقف 10 دولار بانتظار التحقق. هيجزفيلد بلس 59 دولار شهرياً (1010 رصيد). السعر 3.6725 درهم للدولار.",
+    "caps_note_en": "Claude 47.82 AED ($13.02) and Gemini 18.8 AED ($5.12) from local ledgers at 2026-12-13 13:23. Trading stays stopped; FAHEM runs via n8n. Ergo $10 cap pending verification. Higgsfield Plus $59/month (1010 credits). Peg 3.6725 AED per USD."
   },
   "routing": [],
   "apps": [],
   "tools": {
-    "checked": "2026-12-13 13:08",
+    "checked": "2026-12-13 13:23",
     "source": "TOOLS-ROUTING.md",
     "note": "Canonical Spend/Tools tab feed for the APK and PC web app. No keys or emails.",
     "groups": [
@@ -5986,7 +5987,7 @@
   ],
   "hq": {
     "ceo_id": "ceo",
-    "generated": "2026-12-13T13:08:32+04:00",
+    "generated": "2026-12-13T13:23:38+04:00",
     "rooms": [],
     "agents": [
       {
@@ -6203,5 +6204,243 @@
         "en": "• Debug build 0.2.0 of the freelancer calculator Safi • It calculates net income from freelance platforms after fees, AED first then USD • Updated design with a three-screen onboarding • Official scan and phone install still wait for approval"
       }
     }
-  ]
+  ],
+  "memberships": {
+    "asof": "2026-12-13T13:22:00+04:00",
+    "tz": "Asia/Dubai",
+    "note": {
+      "ar": "«مورّد» = رقم قرأناه من حساب المورّد مباشرة. «محلي» = من سجلات فريقنا. «بانتظار» = المورّد لا يعطي رقماً آلياً بعد.",
+      "en": "Vendor = read from the vendor account. Local = from our team ledgers. Pending = no automatic number from the vendor yet."
+    },
+    "items": [
+      {
+        "name": "Grok Bot",
+        "plan": "Ultra",
+        "kind": "pct",
+        "used": 0.1,
+        "cap": 100,
+        "unit": "%",
+        "window": "weekly",
+        "reset_at": "2026-12-20T13:02:00+04:00",
+        "source": "vendor",
+        "route": {
+          "ar": "للتنسيق والفحص النهائي فقط",
+          "en": "Coordination and final checks only"
+        },
+        "pct": 0.1,
+        "status": "underused"
+      },
+      {
+        "name": "Claude API",
+        "plan": "API cap",
+        "kind": "usd",
+        "used": 13.02,
+        "cap": 20,
+        "unit": "$",
+        "window": "month",
+        "reset_at": "2027-01-01T00:00:00+04:00",
+        "source": "local",
+        "from": "spend.Claude",
+        "route": {
+          "ar": "البناء والكتابة (المرحلة 1)",
+          "en": "Build and script (stage 1)"
+        },
+        "pct": 65.1,
+        "status": "active"
+      },
+      {
+        "name": "Claude Max 20x",
+        "plan": "Max 20x",
+        "kind": "plan",
+        "used": null,
+        "cap": null,
+        "unit": "",
+        "window": "5h + weekly",
+        "reset_at": null,
+        "source": "pending",
+        "route": {
+          "ar": "الأعمال الطويلة عبر claude -p على الجهاز",
+          "en": "Long work via claude -p on the PC"
+        },
+        "status": "unmetered"
+      },
+      {
+        "name": "ChatGPT / Codex (GPT-6.3 Astra)",
+        "plan": null,
+        "kind": "plan",
+        "used": null,
+        "cap": null,
+        "unit": "",
+        "window": null,
+        "reset_at": null,
+        "source": "pending",
+        "route": {
+          "ar": "تدقيق المنطق والحقائق والأمان (المرحلة 2)",
+          "en": "Logic, fact and security audit (stage 2)"
+        },
+        "status": "unmetered"
+      },
+      {
+        "name": "Gemini API",
+        "plan": "API cap (+ Google AI Ultra)",
+        "kind": "usd",
+        "used": 5.12,
+        "cap": 75,
+        "day_cap": 15,
+        "unit": "$",
+        "window": "month",
+        "reset_at": "2027-01-01T00:00:00+04:00",
+        "source": "local",
+        "from": "spend.Gemini",
+        "route": {
+          "ar": "المراجعة البصرية والإيقاع والقراءة الطويلة (المرحلة 3)",
+          "en": "Visual, pacing and long-context review (stage 3)"
+        },
+        "day_used": 0.01,
+        "pct": 6.8,
+        "status": "underused"
+      },
+      {
+        "name": "Kimi 3.1",
+        "plan": null,
+        "kind": "plan",
+        "used": null,
+        "cap": null,
+        "unit": "",
+        "window": null,
+        "reset_at": null,
+        "source": "pending",
+        "route": {
+          "ar": "فحص العمل كاملاً والوضوح (المرحلة 4)",
+          "en": "Whole-work and clarity check (stage 4)"
+        },
+        "status": "unmetered"
+      },
+      {
+        "name": "Amazon Ergo",
+        "plan": "Prepaid",
+        "kind": "usd",
+        "used": null,
+        "cap": 10,
+        "unit": "$",
+        "window": "prepaid",
+        "reset_at": null,
+        "source": "pending",
+        "route": {
+          "ar": "الملخصات الطويلة ومراجعة الكود الكامل",
+          "en": "Long summaries and whole-app code review"
+        },
+        "status": "unmetered"
+      },
+      {
+        "name": "Higgsfield",
+        "plan": "Plus ($59/mo)",
+        "kind": "credits",
+        "used": 302.75,
+        "cap": 1010,
+        "remaining": 707.25,
+        "unit": "cr",
+        "window": "month",
+        "reset_at": "2027-01-03T13:54:00+04:00",
+        "reset_est": true,
+        "source": "vendor",
+        "route": {
+          "ar": "لقطات الفيديو للمقاطع اليومية",
+          "en": "Video shots for daily clips"
+        },
+        "pct": 30.0,
+        "status": "active"
+      },
+      {
+        "name": "Suno",
+        "plan": "Pro (yearly)",
+        "kind": "credits",
+        "used": 154,
+        "cap": 2500,
+        "remaining": 2346,
+        "unit": "cr",
+        "window": "month",
+        "reset_at": "2026-12-29T18:01:53+04:00",
+        "reset_est": true,
+        "renews_on": "2027-11-29T18:01:53+04:00",
+        "source": "vendor",
+        "route": {
+          "ar": "موسيقى كل المقاطع والألعاب والتطبيقات",
+          "en": "Music for all clips, games and apps"
+        },
+        "pct": 6.2,
+        "status": "underused"
+      },
+      {
+        "name": "ElevenLabs",
+        "plan": null,
+        "kind": "plan",
+        "used": null,
+        "cap": null,
+        "unit": "",
+        "window": null,
+        "reset_at": null,
+        "source": "pending",
+        "need": {
+          "ar": "يحتاج موافقتك على صلاحية قراءة الاستهلاك",
+          "en": "Needs your OK for the usage-read permission"
+        },
+        "route": {
+          "ar": "التعليق الصوتي (صوت مازن)",
+          "en": "Voice-over (Mazen voice)"
+        },
+        "status": "unmetered"
+      },
+      {
+        "name": "DeepSeek",
+        "plan": "API cap",
+        "kind": "usd",
+        "used": 0,
+        "cap": 5,
+        "unit": "$",
+        "window": "month",
+        "reset_at": "2027-01-01T00:00:00+04:00",
+        "source": "local",
+        "route": {
+          "ar": "مهام كود رخيصة وبدائل",
+          "en": "Cheap code tasks and fallback"
+        },
+        "pct": 0.0,
+        "status": "underused"
+      },
+      {
+        "name": "GPU cloud",
+        "plan": "Cap",
+        "kind": "usd",
+        "used": null,
+        "cap": 30,
+        "unit": "$",
+        "window": "month",
+        "reset_at": "2027-01-01T00:00:00+04:00",
+        "source": "pending",
+        "route": {
+          "ar": "التدريب والتوليد الثقيل عند الطلب",
+          "en": "Training and heavy generation on request"
+        },
+        "status": "unmetered"
+      },
+      {
+        "name": "On-Demand",
+        "plan": "Cap",
+        "kind": "usd",
+        "used": null,
+        "cap": 20,
+        "unit": "$",
+        "window": "month",
+        "reset_at": "2027-01-01T00:00:00+04:00",
+        "source": "pending",
+        "route": {
+          "ar": "احتياط عند نفاد الحصص",
+          "en": "Reserve when quotas run out"
+        },
+        "status": "unmetered"
+      }
+    ],
+    "built": "2026-12-13 13:23 Asia/Dubai"
+  }
 }

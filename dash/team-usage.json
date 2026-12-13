@@ -1,16 +1,16 @@
 {
   "label": {
-    "ar": "الأسبوع الحالي حتى 24 نوفمبر",
-    "en": "Current week as of 24 Nov"
+    "ar": "الأسبوع الحالي (تجدد 13 ديسمبر) · حصص البوتات من آخر قياس 2 ديسمبر",
+    "en": "Current week (reset 13 Dec) · bot shares from last measurement 2 Dec"
   },
-  "weekly_used_pct": 41,
+  "weekly_used_pct": 0.1,
   "weekly_note": {
-    "ar": "مشترك مع تطبيقات أخرى · رصيد إضافي 0 دولار",
-    "en": "Shared with other apps · extra credits $0"
+    "ar": "خطة Ultra · مشترك مع تطبيقات أخرى · رصيد إضافي 0.01 دولار",
+    "en": "Ultra plan · shared with other apps · extra credits $0.01"
   },
   "reset_label": {
-    "ar": "الأحد 29 نوفمبر 13:02 دبي",
-    "en": "Sun 29 Nov 13:02 Dubai"
+    "ar": "الأحد 20 ديسمبر 13:02 دبي",
+    "en": "Sun 20 Dec 13:02 Dubai"
   },
   "ondemand_label": {
     "ar": "<1%",
@@ -238,8 +238,8 @@
     }
   ],
   "weekly_asof": {
-    "ar": "حتى 24 نوفمبر",
-    "en": "as of 24 Nov"
+    "ar": "من حساب Grok Bot · 13-12 13:22",
+    "en": "From the Grok Bot account · 13-12 13:22"
   },
   "bots_asof": {
     "ar": "حصص البوتات من لقطة اليوم",

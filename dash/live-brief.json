@@ -1,7 +1,7 @@
 {
- "ok": false,
+ "ok": true,
  "version": 2,
- "updated_at": "2026-12-13T16:29:10+04:00",
+ "updated_at": "2026-12-13T16:34:54+04:00",
  "timezone": "Asia/Dubai",
  "source": {
   "ar": "مكتب أبوظبي الإعلامي (RSS رسمي)",
@@ -12,11 +12,7 @@
   "legislation": "https://www.uaelegislation.gov.ae/en",
   "procurement": "https://www.adgpg.gov.ae/"
  },
- "errors": [
-  "economy/en: URLError",
-  "education/ar: URLError",
-  "health/en: URLError"
- ],
+ "errors": [],
  "items": [
   {
    "id": "a73d79bb42a1",
@@ -358,6 +354,128 @@
    }
   },
   {
+   "id": "9b4a24254ffe",
+   "cat": "economy",
+   "cat_label": {
+    "ar": "اقتصاد",
+    "en": "Economy"
+   },
+   "topic": "invest",
+   "topics": [
+    "invest"
+   ],
+   "date": "2026-12-10T00:00:00+04:00",
+   "score": "medium",
+   "title": {
+    "ar": "مكتب أبوظبي للاستثمار و«سيتي» يوقّعان اتفاقية لاستقطاب الشركات العالمية إلى أبوظبي",
+    "en": "Abu Dhabi Investment Office and Citi sign agreement to attract global businesses to Abu Dhabi"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/economy/abu-dhabi-investment-office-and-citi-sign-agreement-to-attract-global-businesses-to-abu-dhabi/",
+    "en": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-investment-office-and-citi-sign-agreement-to-attract-global-businesses-to-abu-dhabi/"
+   },
+   "why": {
+    "ar": "خبر رسمي في مجال «فرصة شراكة» قد يفتح طلباً على خدماتنا.",
+    "en": "Official news in the \"Partnership lead\" area that can open demand for our services."
+   },
+   "act": {
+    "ar": "جهّز عرض «فرصة شراكة» قصيراً مرتبطاً بهذا الخبر.",
+    "en": "Prepare a short \"Partnership lead\" offer tied to this news."
+   }
+  },
+  {
+   "id": "83be53825562",
+   "cat": "economy",
+   "cat_label": {
+    "ar": "اقتصاد",
+    "en": "Economy"
+   },
+   "topic": "invest",
+   "topics": [
+    "invest"
+   ],
+   "date": "2026-12-10T00:00:00+04:00",
+   "score": "medium",
+   "title": {
+    "ar": "مكتب أبوظبي للاستثمار وستاندرد تشارترد يوقعان اتفاقية لتعزيز التعاون المالي والاستثماري بين أبوظبي والأسواق العالمية",
+    "en": "Abu Dhabi Investment Office and Standard Chartered sign agreement to strengthen financial and investment cooperation between Abu Dhabi and global markets"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/economy/abu-dhabi-investment-office-and-standard-chartered-sign-agreement-to-strengthen-financial-and-investment-cooperation-between-abu-dhabi-and-global-markets/",
+    "en": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-investment-office-and-standard-chartered-sign-agreement-to-strengthen-financial-and-investment-cooperation-between-abu-dhabi-and-global-markets/"
+   },
+   "why": {
+    "ar": "خبر رسمي في مجال «فرصة شراكة» قد يفتح طلباً على خدماتنا.",
+    "en": "Official news in the \"Partnership lead\" area that can open demand for our services."
+   },
+   "act": {
+    "ar": "جهّز عرض «فرصة شراكة» قصيراً مرتبطاً بهذا الخبر.",
+    "en": "Prepare a short \"Partnership lead\" offer tied to this news."
+   }
+  },
+  {
+   "id": "3e56403137aa",
+   "cat": "economy",
+   "cat_label": {
+    "ar": "اقتصاد",
+    "en": "Economy"
+   },
+   "topic": "digital",
+   "topics": [
+    "digital",
+    "invest"
+   ],
+   "date": "2026-12-10T00:00:00+04:00",
+   "score": "high",
+   "title": {
+    "ar": "مكتب أبوظبي للاستثمار يوقع اتفاقية مع «ويشين باي» لتطوير حلول المدفوعات الرقمية في الشرق الأوسط",
+    "en": "Abu Dhabi Investment Office signs agreement with Weixin Pay to advance digital payments ecosystem in Middle East"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/economy/abu-dhabi-investment-office-signs-agreement-with-weixin-pay-to-advance-digital-payments-ecosystem-in-middle-east/",
+    "en": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-investment-office-signs-agreement-with-weixin-pay-to-advance-digital-payments-ecosystem-in-middle-east/"
+   },
+   "why": {
+    "ar": "خبر رسمي في مجال «تحول رقمي» قد يفتح طلباً على خدماتنا.",
+    "en": "Official news in the \"Digital service\" area that can open demand for our services."
+   },
+   "act": {
+    "ar": "جهّز عرض «تحول رقمي» قصيراً مرتبطاً بهذا الخبر.",
+    "en": "Prepare a short \"Digital service\" offer tied to this news."
+   }
+  },
+  {
+   "id": "631898e74fb6",
+   "cat": "economy",
+   "cat_label": {
+    "ar": "اقتصاد",
+    "en": "Economy"
+   },
+   "topic": "digital",
+   "topics": [
+    "digital",
+    "sme"
+   ],
+   "date": "2026-12-10T00:00:00+04:00",
+   "score": "high",
+   "title": {
+    "ar": "أبوظبي تعزِّز منظومتها التكنولوجية العالمية بإطلاق برنامج البيئة التنظيمية التجريبية «‎Sandbox»‎ من Hub71",
+    "en": "Abu Dhabi advances global technology ecosystem with launch of Hub71 Sandbox Programme"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/economy/abu-dhabi-advances-global-technology-ecosystem-with-launch-of-hub71-sandbox-programme/",
+    "en": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-advances-global-technology-ecosystem-with-launch-of-hub71-sandbox-programme/"
+   },
+   "why": {
+    "ar": "خبر رسمي في مجال «تحول رقمي» قد يفتح طلباً على خدماتنا.",
+    "en": "Official news in the \"Digital service\" area that can open demand for our services."
+   },
+   "act": {
+    "ar": "جهّز عرض «تحول رقمي» قصيراً مرتبطاً بهذا الخبر.",
+    "en": "Prepare a short \"Digital service\" offer tied to this news."
+   }
+  },
+  {
    "id": "80b483f498a0",
    "cat": "education",
    "cat_label": {
@@ -374,11 +492,11 @@
    "date": "2026-12-10T00:00:00+04:00",
    "score": "high",
    "title": {
-    "ar": "Khalifa University contributes to international research and youth initiatives to advance global water security at 2026 UN Water Conference",
+    "ar": "جامعة خليفة تسهم في بحوث دولية ومبادرات للشباب لتعزيز الأمن المائي العالمي ضمن مشاركتها في مؤتمر الأمم المتحدة للمياه 2026",
     "en": "Khalifa University contributes to international research and youth initiatives to advance global water security at 2026 UN Water Conference"
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/en/education/khalifa-university-contributes-to-international-research-and-youth-initiatives-to-advance-global-water-security-at-2026-un-water-conference/",
+    "ar": "https://www.mediaoffice.abudhabi/ar/education/khalifa-university-contributes-to-international-research-and-youth-initiatives-to-advance-global-water-security-at-2026-un-water-conference/",
     "en": "https://www.mediaoffice.abudhabi/en/education/khalifa-university-contributes-to-international-research-and-youth-initiatives-to-advance-global-water-security-at-2026-un-water-conference/"
    },
    "why": {
@@ -388,6 +506,38 @@
    "act": {
     "ar": "جهّز عرض «تحول رقمي» قصيراً مرتبطاً بهذا الخبر.",
     "en": "Prepare a short \"Digital service\" offer tied to this news."
+   }
+  },
+  {
+   "id": "c1cd1aea61db",
+   "cat": "economy",
+   "cat_label": {
+    "ar": "اقتصاد",
+    "en": "Economy"
+   },
+   "topic": "ai",
+   "topics": [
+    "ai",
+    "digital",
+    "invest"
+   ],
+   "date": "2026-12-09T00:00:00+04:00",
+   "score": "high",
+   "title": {
+    "ar": "حكومة أبوظبي تستعرض في اليوم الثالث من معرض «جيتكس العالمي للتقنية 2026» حلولاً رقمية تسهم في تعزيز حماية حقوق المستهلكين وتنمية رأس المال البشري والقدرات الحكومية",
+    "en": "Abu Dhabi Government showcases digital solutions enhancing consumer protection, human capital, and government capabilities on day 3 of GITEX Global 2026"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/technology/abu-dhabi-government-showcases-digital-solutions-enhancing-consumer-protection-human-capital-and-government-capabilities-on-day-3-of-gitex-global-2026/",
+    "en": "https://www.mediaoffice.abudhabi/en/technology/abu-dhabi-government-showcases-digital-solutions-enhancing-consumer-protection-human-capital-and-government-capabilities-on-day-3-of-gitex-global-2026/"
+   },
+   "why": {
+    "ar": "خبر رسمي في مجال «وكيل ذكاء اصطناعي» قد يفتح طلباً على خدماتنا.",
+    "en": "Official news in the \"AI agent\" area that can open demand for our services."
+   },
+   "act": {
+    "ar": "جهّز عرض «وكيل ذكاء اصطناعي» قصيراً مرتبطاً بهذا الخبر.",
+    "en": "Prepare a short \"AI agent\" offer tied to this news."
    }
   },
   {
@@ -404,11 +554,11 @@
    "date": "2026-12-08T00:00:00+04:00",
    "score": "medium",
    "title": {
-    "ar": "Abu Dhabi to strengthen students’ connection to the UAE by introducing integrated National Identity model across private and charter schools",
+    "ar": "أبوظبي تعزّز ارتباط الطلبة بدولة الإمارات عبر تطبيق نموذج متكامل للهوية الوطنية في المدارس الخاصة ومدارس الشراكات التعليمية",
     "en": "Abu Dhabi to strengthen students’ connection to the UAE by introducing integrated National Identity model across private and charter schools"
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/en/education/abu-dhabi-to-strengthen-students-connection-to-the-uae-by-introducing-integrated-national-identity-model-across-private-and-charter-schools/",
+    "ar": "https://www.mediaoffice.abudhabi/ar/education/abu-dhabi-to-strengthen-students-connection-to-the-uae-by-introducing-integrated-national-identity-model-across-private-and-charter-schools/",
     "en": "https://www.mediaoffice.abudhabi/en/education/abu-dhabi-to-strengthen-students-connection-to-the-uae-by-introducing-integrated-national-identity-model-across-private-and-charter-schools/"
    },
    "why": {
@@ -418,6 +568,66 @@
    "act": {
     "ar": "جهّز عرض «حل تعليمي» قصيراً مرتبطاً بهذا الخبر.",
     "en": "Prepare a short \"Education tool\" offer tied to this news."
+   }
+  },
+  {
+   "id": "829a2aff203f",
+   "cat": "health",
+   "cat_label": {
+    "ar": "صحة",
+    "en": "Health"
+   },
+   "topic": "health",
+   "topics": [
+    "health"
+   ],
+   "date": "2026-12-08T00:00:00+04:00",
+   "score": "medium",
+   "title": {
+    "ar": "دائرة الصحة – أبوظبي تسلّط الضوء على 5 مستشفيات في أبوظبي أُدرجت ضمن تصنيف «نيوزويك» لأفضل المستشفيات المتخصصة في العالم لعام 2027",
+    "en": "Department of Health – Abu Dhabi highlights 5 hospitals recognised by Newsweek in World’s Best Specialized Hospitals 2027 rankings"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/health/department-of-health-abu-dhabi-highlights-5-hospitals-recognised-by-newsweek-in-worlds-best-specialized-hospitals-2027-rankings/",
+    "en": "https://www.mediaoffice.abudhabi/en/health/department-of-health-abu-dhabi-highlights-5-hospitals-recognised-by-newsweek-in-worlds-best-specialized-hospitals-2027-rankings/"
+   },
+   "why": {
+    "ar": "خبر رسمي في مجال «حل صحي» قد يفتح طلباً على خدماتنا.",
+    "en": "Official news in the \"Health tool\" area that can open demand for our services."
+   },
+   "act": {
+    "ar": "جهّز عرض «حل صحي» قصيراً مرتبطاً بهذا الخبر.",
+    "en": "Prepare a short \"Health tool\" offer tied to this news."
+   }
+  },
+  {
+   "id": "a1c479ab5a86",
+   "cat": "health",
+   "cat_label": {
+    "ar": "صحة",
+    "en": "Health"
+   },
+   "topic": "health",
+   "topics": [
+    "health"
+   ],
+   "date": "2026-12-08T00:00:00+04:00",
+   "score": "medium",
+   "title": {
+    "ar": "برنامج الجينوم الإماراتي يطلق التقارير الجينومية الشخصية لـ900 ألف مشارك",
+    "en": "Emirati Genome Program launches personalised genomic health reports for 900,000 participants"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/health/emirati-genome-program-launches-personalised-genomic-health-reports-for-900-thousand-plus-participants/",
+    "en": "https://www.mediaoffice.abudhabi/en/health/emirati-genome-program-launches-personalised-genomic-health-reports-for-900-thousand-plus-participants/"
+   },
+   "why": {
+    "ar": "خبر رسمي في مجال «حل صحي» قد يفتح طلباً على خدماتنا.",
+    "en": "Official news in the \"Health tool\" area that can open demand for our services."
+   },
+   "act": {
+    "ar": "جهّز عرض «حل صحي» قصيراً مرتبطاً بهذا الخبر.",
+    "en": "Prepare a short \"Health tool\" offer tied to this news."
    }
   }
  ],

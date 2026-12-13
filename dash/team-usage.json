@@ -242,8 +242,16 @@
     "en": "From the Grok Bot account · 13-12 13:22"
   },
   "bots_asof": {
-    "ar": "حصص البوتات من لقطة اليوم",
-    "en": "Bot shares from today's snapshot"
+    "ar": "حصص البوتات من لقطة 2026-12-02 09:52",
+    "en": "Bot shares from the 2026-12-02 09:52 snapshot"
   },
-  "asof": "2026-12-02 09:52"
+  "asof": "2026-12-02 09:52",
+  "week_start": {
+    "ar": "13 ديسمبر 13:02",
+    "en": "13 Dec 13:02"
+  },
+  "bots_week": {
+    "ar": "حصص البوتات من الأسبوع الماضي · حتى 2 ديسمبر",
+    "en": "Bot shares from last week · to 2 Dec"
+  }
 }

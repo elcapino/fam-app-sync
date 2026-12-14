@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14 09:19",
-  "built": "2026-12-14 09:19",
+  "updated": "2026-12-14 09:25",
+  "built": "2026-12-14 09:25",
   "brief": [
     {
       "ar": "رخصة HMK AI صدرت في 27 نوفمبر",
@@ -532,10 +532,10 @@
     },
     {
       "name": "Gemini",
-      "v": 5.39,
+      "v": 5.4,
       "cap": 75,
       "day_cap": 15,
-      "day_used": 0.26
+      "day_used": 0.27
     },
     {
       "name": "DeepSeek",
@@ -587,7 +587,7 @@
     }
   ],
   "usage": {
-    "updated": "2026-12-14 09:19 Asia/Dubai",
+    "updated": "2026-12-14 09:25 Asia/Dubai",
     "free_calls_month": 0,
     "saved_usd_month": 0,
     "tools": [
@@ -600,10 +600,10 @@
       },
       {
         "name": "Gemini",
-        "used": 5.39,
+        "used": 5.4,
         "cap": 75,
         "day_cap": 15,
-        "day_used": 0.26,
+        "day_used": 0.27,
         "unit": "$",
         "pct": 7.2
       },
@@ -636,13 +636,13 @@
         "unit": "$"
       }
     ],
-    "caps_note": "كلود 47.82 درهم (13.02 دولار) وجيميناي 19.79 درهم (5.39 دولار) من السجلات المحلية في 2026-12-14 09:19. التداول موقوف وفاهم يعمل عبر n8n. إيرغو سقف 10 دولار بانتظار التحقق. هيجزفيلد بلس 59 دولار شهرياً (1010 رصيد). السعر 3.6725 درهم للدولار.",
-    "caps_note_en": "Claude 47.82 AED ($13.02) and Gemini 19.79 AED ($5.39) from local ledgers at 2026-12-14 09:19. Trading stays stopped; FAHEM runs via n8n. Ergo $10 cap pending verification. Higgsfield Plus $59/month (1010 credits). Peg 3.6725 AED per USD."
+    "caps_note": "كلود 47.82 درهم (13.02 دولار) وجيميناي 19.83 درهم (5.4 دولار) من السجلات المحلية في 2026-12-14 09:25. التداول موقوف وفاهم يعمل عبر n8n. إيرغو سقف 10 دولار بانتظار التحقق. هيجزفيلد بلس 59 دولار شهرياً (1010 رصيد). السعر 3.6725 درهم للدولار.",
+    "caps_note_en": "Claude 47.82 AED ($13.02) and Gemini 19.83 AED ($5.4) from local ledgers at 2026-12-14 09:25. Trading stays stopped; FAHEM runs via n8n. Ergo $10 cap pending verification. Higgsfield Plus $59/month (1010 credits). Peg 3.6725 AED per USD."
   },
   "routing": [],
   "apps": [],
   "tools": {
-    "checked": "2026-12-14 09:19",
+    "checked": "2026-12-14 09:25",
     "source": "TOOLS-ROUTING.md",
     "note": "Canonical Spend/Tools tab feed for the APK and PC web app. No keys or emails.",
     "groups": [
@@ -6010,7 +6010,7 @@
   ],
   "hq": {
     "ceo_id": "ceo",
-    "generated": "2026-12-14T09:19:46+04:00",
+    "generated": "2026-12-14T09:25:09+04:00",
     "rooms": [],
     "agents": [
       {
@@ -6307,7 +6307,7 @@
         "name": "Gemini API",
         "plan": "API cap (+ Google AI Ultra)",
         "kind": "usd",
-        "used": 5.39,
+        "used": 5.4,
         "cap": 75,
         "day_cap": 15,
         "unit": "$",
@@ -6319,7 +6319,7 @@
           "ar": "المراجعة البصرية والإيقاع والقراءة الطويلة (المرحلة 3)",
           "en": "Visual, pacing and long-context review (stage 3)"
         },
-        "day_used": 0.26,
+        "day_used": 0.27,
         "pct": 7.2,
         "status": "underused"
       },
@@ -6464,6 +6464,6 @@
         "status": "unmetered"
       }
     ],
-    "built": "2026-12-14 09:19 Asia/Dubai"
+    "built": "2026-12-14 09:25 Asia/Dubai"
   }
 }

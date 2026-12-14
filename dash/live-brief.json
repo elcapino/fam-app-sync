@@ -1,7 +1,7 @@
 {
  "ok": true,
  "version": 2,
- "updated_at": "2026-12-14T16:46:38+04:00",
+ "updated_at": "2026-12-14T16:51:58+04:00",
  "timezone": "Asia/Dubai",
  "source": {
   "ar": "مكتب أبوظبي الإعلامي (RSS رسمي)",
@@ -14,6 +14,36 @@
  },
  "errors": [],
  "items": [
+  {
+   "id": "a92e567ef1b8",
+   "cat": "technology",
+   "cat_label": {
+    "ar": "تكنولوجيا",
+    "en": "Technology"
+   },
+   "topic": "invest",
+   "topics": [
+    "invest"
+   ],
+   "date": "2026-12-14T00:00:00+04:00",
+   "score": "medium",
+   "title": {
+    "ar": "مكتب أبوظبي للاستثمار يتعاون مع «فيرجن غالاكتيك» لدراسة جدوى إطلاق رحلات فضائية من الإمارة",
+    "en": "Abu Dhabi Investment Office partners with Virgin Galactic to assess feasibility of spaceflight operations in the emirate"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/technology/abu-dhabi-investment-office-partners-with-virgin-galactic-to-assess-feasibility-of-spaceflight-operations-in-the-emirate/",
+    "en": "https://www.mediaoffice.abudhabi/en/technology/abu-dhabi-investment-office-partners-with-virgin-galactic-to-assess-feasibility-of-spaceflight-operations-in-the-emirate/"
+   },
+   "why": {
+    "ar": "خبر رسمي في مجال «فرصة شراكة» قد يفتح طلباً على خدماتنا.",
+    "en": "Official news in the \"Partnership lead\" area that can open demand for our services."
+   },
+   "act": {
+    "ar": "جهّز عرض «فرصة شراكة» قصيراً مرتبطاً بهذا الخبر.",
+    "en": "Prepare a short \"Partnership lead\" offer tied to this news."
+   }
+  },
   {
    "id": "efcd8c6f5fe0",
    "cat": "health",
@@ -352,37 +382,6 @@
    }
   },
   {
-   "id": "bfa462a56b2e",
-   "cat": "technology",
-   "cat_label": {
-    "ar": "تكنولوجيا",
-    "en": "Technology"
-   },
-   "topic": "ai",
-   "topics": [
-    "ai",
-    "digital"
-   ],
-   "date": "2026-12-10T00:00:00+04:00",
-   "score": "high",
-   "title": {
-    "ar": "أبوظبي تعزز منظومة التجارة المدعومة بالذكاء الاصطناعي مع إطلاق نظام العمليات الجمركية المتكامل CustomsGX خلال معرض «جيتكس العالمي للتقنية 2026»",
-    "en": "Abu Dhabi advances AI-enabled trade ecosystem with launch of CustomsGX at GITEX Global 2026"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/technology/abu-dhabi-advances-ai-enabled-trade-ecosystem-with-launch-of-customsgx-at-gitex-global-2026/",
-    "en": "https://www.mediaoffice.abudhabi/en/technology/abu-dhabi-advances-ai-enabled-trade-ecosystem-with-launch-of-customsgx-at-gitex-global-2026/"
-   },
-   "why": {
-    "ar": "خبر رسمي في مجال «وكيل ذكاء اصطناعي» قد يفتح طلباً على خدماتنا.",
-    "en": "Official news in the \"AI agent\" area that can open demand for our services."
-   },
-   "act": {
-    "ar": "جهّز عرض «وكيل ذكاء اصطناعي» قصيراً مرتبطاً بهذا الخبر.",
-    "en": "Prepare a short \"AI agent\" offer tied to this news."
-   }
-  },
-  {
    "id": "9b4a24254ffe",
    "cat": "economy",
    "cat_label": {
@@ -632,6 +631,27 @@
  ],
  "opps": [
   {
+   "id": "o-a92e567ef1b8",
+   "topic": "invest",
+   "service": "invest",
+   "title": {
+    "ar": "مكتب أبوظبي للاستثمار يتعاون مع «فيرجن غالاكتيك» لدراسة جدوى إطلاق رحلات فضائية من الإمارة",
+    "en": "Abu Dhabi Investment Office partners with Virgin Galactic to assess feasibility of spaceflight operations in the emirate"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/technology/abu-dhabi-investment-office-partners-with-virgin-galactic-to-assess-feasibility-of-spaceflight-operations-in-the-emirate/",
+    "en": "https://www.mediaoffice.abudhabi/en/technology/abu-dhabi-investment-office-partners-with-virgin-galactic-to-assess-feasibility-of-spaceflight-operations-in-the-emirate/"
+   },
+   "service_label": {
+    "ar": "فرصة شراكة",
+    "en": "Partnership lead"
+   },
+   "step": {
+    "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
+    "en": "Write a one-page service offer for this sector, citing the official news source."
+   }
+  },
+  {
    "id": "o-efcd8c6f5fe0",
    "topic": "health",
    "service": "health",
@@ -777,30 +797,25 @@
     "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
     "en": "Write a one-page service offer for this sector, citing the official news source."
    }
-  },
-  {
-   "id": "o-3a698ec611ce",
-   "topic": "ai",
-   "service": "agent",
-   "title": {
-    "ar": "أبوظبي تعرض نهجها في توظيف الذكاء الاصطناعي لتعزيز الأداء الحكومي والمنظومة الرقابية خلال معرض «جيتكس العالمي للتقنية 2026»",
-    "en": "Abu Dhabi showcases AI-powered approaches to government performance and oversight at GITEX Global 2026"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/technology/abu-dhabi-showcases-ai-powered-approaches-to-government-performance-and-oversight-at-gitex-global-2026/",
-    "en": "https://www.mediaoffice.abudhabi/en/technology/abu-dhabi-showcases-ai-powered-approaches-to-government-performance-and-oversight-at-gitex-global-2026/"
-   },
-   "service_label": {
-    "ar": "وكيل ذكاء اصطناعي",
-    "en": "AI agent"
-   },
-   "step": {
-    "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
-    "en": "Write a one-page service offer for this sector, citing the official news source."
-   }
   }
  ],
  "sugg": [
+  {
+   "id": "s-o-a92e567ef1b8",
+   "topic": "invest",
+   "t": {
+    "ar": "جهّز عرض «فرصة شراكة» من فرصة اليوم",
+    "en": "Prepare an offer for: Partnership lead (from today’s opportunity)"
+   },
+   "b": {
+    "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
+    "en": "Write a one-page service offer for this sector, citing the official news source."
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/technology/abu-dhabi-investment-office-partners-with-virgin-galactic-to-assess-feasibility-of-spaceflight-operations-in-the-emirate/",
+    "en": "https://www.mediaoffice.abudhabi/en/technology/abu-dhabi-investment-office-partners-with-virgin-galactic-to-assess-feasibility-of-spaceflight-operations-in-the-emirate/"
+   }
+  },
   {
    "id": "s-o-efcd8c6f5fe0",
    "topic": "health",
@@ -911,22 +926,6 @@
    "link": {
     "ar": "https://www.mediaoffice.abudhabi/ar/education/abu-dhabi-centre-for-technical-and-vocational-education-and-training-launches-skills-xplore-bus-encouraging-exploration-of-emerging-technologies-and-practical-skills/",
     "en": "https://www.mediaoffice.abudhabi/en/education/abu-dhabi-centre-for-technical-and-vocational-education-and-training-launches-skills-xplore-bus-encouraging-exploration-of-emerging-technologies-and-practical-skills/"
-   }
-  },
-  {
-   "id": "s-o-3a698ec611ce",
-   "topic": "ai",
-   "t": {
-    "ar": "جهّز عرض «وكيل ذكاء اصطناعي» من فرصة اليوم",
-    "en": "Prepare an offer for: AI agent (from today’s opportunity)"
-   },
-   "b": {
-    "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
-    "en": "Write a one-page service offer for this sector, citing the official news source."
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/technology/abu-dhabi-showcases-ai-powered-approaches-to-government-performance-and-oversight-at-gitex-global-2026/",
-    "en": "https://www.mediaoffice.abudhabi/en/technology/abu-dhabi-showcases-ai-powered-approaches-to-government-performance-and-oversight-at-gitex-global-2026/"
    }
   }
  ],

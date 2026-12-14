@@ -1,7 +1,7 @@
 {
- "ok": true,
+ "ok": false,
  "version": 2,
- "updated_at": "2026-12-14T16:57:51+04:00",
+ "updated_at": "2026-12-14T17:03:14+04:00",
  "timezone": "Asia/Dubai",
  "source": {
   "ar": "مكتب أبوظبي الإعلامي (RSS رسمي)",
@@ -12,7 +12,9 @@
   "legislation": "https://www.uaelegislation.gov.ae/en",
   "procurement": "https://www.adgpg.gov.ae/"
  },
- "errors": [],
+ "errors": [
+  "education/ar: URLError"
+ ],
  "items": [
   {
    "id": "a92e567ef1b8",
@@ -520,11 +522,11 @@
    "date": "2026-12-10T00:00:00+04:00",
    "score": "high",
    "title": {
-    "ar": "جامعة خليفة تسهم في بحوث دولية ومبادرات للشباب لتعزيز الأمن المائي العالمي ضمن مشاركتها في مؤتمر الأمم المتحدة للمياه 2026",
+    "ar": "Khalifa University contributes to international research and youth initiatives to advance global water security at 2026 UN Water Conference",
     "en": "Khalifa University contributes to international research and youth initiatives to advance global water security at 2026 UN Water Conference"
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/education/khalifa-university-contributes-to-international-research-and-youth-initiatives-to-advance-global-water-security-at-2026-un-water-conference/",
+    "ar": "https://www.mediaoffice.abudhabi/en/education/khalifa-university-contributes-to-international-research-and-youth-initiatives-to-advance-global-water-security-at-2026-un-water-conference/",
     "en": "https://www.mediaoffice.abudhabi/en/education/khalifa-university-contributes-to-international-research-and-youth-initiatives-to-advance-global-water-security-at-2026-un-water-conference/"
    },
    "why": {
@@ -582,11 +584,11 @@
    "date": "2026-12-08T00:00:00+04:00",
    "score": "medium",
    "title": {
-    "ar": "أبوظبي تعزّز ارتباط الطلبة بدولة الإمارات عبر تطبيق نموذج متكامل للهوية الوطنية في المدارس الخاصة ومدارس الشراكات التعليمية",
+    "ar": "Abu Dhabi to strengthen students’ connection to the UAE by introducing integrated National Identity model across private and charter schools",
     "en": "Abu Dhabi to strengthen students’ connection to the UAE by introducing integrated National Identity model across private and charter schools"
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/education/abu-dhabi-to-strengthen-students-connection-to-the-uae-by-introducing-integrated-national-identity-model-across-private-and-charter-schools/",
+    "ar": "https://www.mediaoffice.abudhabi/en/education/abu-dhabi-to-strengthen-students-connection-to-the-uae-by-introducing-integrated-national-identity-model-across-private-and-charter-schools/",
     "en": "https://www.mediaoffice.abudhabi/en/education/abu-dhabi-to-strengthen-students-connection-to-the-uae-by-introducing-integrated-national-identity-model-across-private-and-charter-schools/"
    },
    "why": {

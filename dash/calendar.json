@@ -1,9 +1,9 @@
 {
-"built": "2026-12-14 08:47",
+"built": "2026-12-14 08:52",
 "tz": "Asia/Dubai",
 "window_from": "2026-11-14",
 "counts": {
-"bot_delivery": 62,
+"bot_delivery": 63,
 "comp_start": 9,
 "comp_deadline": 24,
 "comp_round": 8,
@@ -1891,6 +1891,28 @@
 "act": {
 "ar": "منجز · التالي: EXE-00",
 "en": "Done · next: EXE-00"
+},
+"st": "done",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b193",
+"d": "2026-12-14",
+"tm": null,
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "PRD-09 المصادر الشرعية",
+"en": "PRD-09 المصادر الشرعية"
+},
+"t": {
+"ar": "zayed-founder-day-brief-2026-12-14",
+"en": "zayed-founder-day-brief-2026-12-14"
+},
+"act": {
+"ar": "منجز · التالي: HQ-60 content draft; EXE-00/CEO + owner approval before any publishing",
+"en": "Done · next: HQ-60 content draft; EXE-00/CEO + owner approval before any publishing"
 },
 "st": "done",
 "imp": 1,

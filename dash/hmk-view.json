@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14 05:54",
-  "built": "2026-12-14 05:54",
+  "updated": "2026-12-14 05:59",
+  "built": "2026-12-14 05:59",
   "brief": [
     {
       "ar": "رخصة HMK AI صدرت في 27 نوفمبر",
@@ -510,7 +510,7 @@
       {
         "ar": "مراقب القنوات",
         "en": "Channel monitor",
-        "s": "stop"
+        "s": "go"
       },
       {
         "ar": "طابور الردود",
@@ -520,7 +520,7 @@
       {
         "ar": "طابور التقارير",
         "en": "Report queue",
-        "s": "stop"
+        "s": "go"
       }
     ]
   },
@@ -587,7 +587,7 @@
     }
   ],
   "usage": {
-    "updated": "2026-12-14 05:54 Asia/Dubai",
+    "updated": "2026-12-14 05:59 Asia/Dubai",
     "free_calls_month": 0,
     "saved_usd_month": 0,
     "tools": [
@@ -636,13 +636,13 @@
         "unit": "$"
       }
     ],
-    "caps_note": "كلود 47.82 درهم (13.02 دولار) وجيميناي 18.84 درهم (5.13 دولار) من السجلات المحلية في 2026-12-14 05:54. التداول موقوف وفاهم يعمل عبر n8n. إيرغو سقف 10 دولار بانتظار التحقق. هيجزفيلد بلس 59 دولار شهرياً (1010 رصيد). السعر 3.6725 درهم للدولار.",
-    "caps_note_en": "Claude 47.82 AED ($13.02) and Gemini 18.84 AED ($5.13) from local ledgers at 2026-12-14 05:54. Trading stays stopped; FAHEM runs via n8n. Ergo $10 cap pending verification. Higgsfield Plus $59/month (1010 credits). Peg 3.6725 AED per USD."
+    "caps_note": "كلود 47.82 درهم (13.02 دولار) وجيميناي 18.84 درهم (5.13 دولار) من السجلات المحلية في 2026-12-14 05:59. التداول موقوف وفاهم يعمل عبر n8n. إيرغو سقف 10 دولار بانتظار التحقق. هيجزفيلد بلس 59 دولار شهرياً (1010 رصيد). السعر 3.6725 درهم للدولار.",
+    "caps_note_en": "Claude 47.82 AED ($13.02) and Gemini 18.84 AED ($5.13) from local ledgers at 2026-12-14 05:59. Trading stays stopped; FAHEM runs via n8n. Ergo $10 cap pending verification. Higgsfield Plus $59/month (1010 credits). Peg 3.6725 AED per USD."
   },
   "routing": [],
   "apps": [],
   "tools": {
-    "checked": "2026-12-14 05:54",
+    "checked": "2026-12-14 05:59",
     "source": "TOOLS-ROUTING.md",
     "note": "Canonical Spend/Tools tab feed for the APK and PC web app. No keys or emails.",
     "groups": [
@@ -5991,7 +5991,7 @@
   ],
   "hq": {
     "ceo_id": "ceo",
-    "generated": "2026-12-14T05:54:17+04:00",
+    "generated": "2026-12-14T05:59:48+04:00",
     "rooms": [],
     "agents": [
       {
@@ -6445,6 +6445,6 @@
         "status": "unmetered"
       }
     ],
-    "built": "2026-12-14 05:54 Asia/Dubai"
+    "built": "2026-12-14 05:59 Asia/Dubai"
   }
 }

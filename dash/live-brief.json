@@ -1,7 +1,7 @@
 {
  "ok": true,
  "version": 2,
- "updated_at": "2026-12-14T17:59:36+04:00",
+ "updated_at": "2026-12-14T18:05:14+04:00",
  "timezone": "Asia/Dubai",
  "source": {
   "ar": "مكتب أبوظبي الإعلامي (RSS رسمي)",
@@ -42,6 +42,36 @@
    "act": {
     "ar": "جهّز عرض «فرصة شراكة» قصيراً مرتبطاً بهذا الخبر.",
     "en": "Prepare a short \"Partnership lead\" offer tied to this news."
+   }
+  },
+  {
+   "id": "aa3935b01523",
+   "cat": "technology",
+   "cat_label": {
+    "ar": "تكنولوجيا",
+    "en": "Technology"
+   },
+   "topic": "ai",
+   "topics": [
+    "ai"
+   ],
+   "date": "2026-12-14T00:00:00+04:00",
+   "score": "high",
+   "title": {
+    "ar": "Abu Dhabi Government Pavilion showcases AI-native government in action at GITEX Global 2026",
+    "en": "Abu Dhabi Government Pavilion showcases AI-native government in action at GITEX Global 2026"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/en/technology/abu-dhabi-government-pavilion-showcases-ai-native-government-in-action-at-gitex-global-2026/",
+    "en": "https://www.mediaoffice.abudhabi/en/technology/abu-dhabi-government-pavilion-showcases-ai-native-government-in-action-at-gitex-global-2026/"
+   },
+   "why": {
+    "ar": "خبر رسمي في مجال «وكيل ذكاء اصطناعي» قد يفتح طلباً على خدماتنا.",
+    "en": "Official news in the \"AI agent\" area that can open demand for our services."
+   },
+   "act": {
+    "ar": "جهّز عرض «وكيل ذكاء اصطناعي» قصيراً مرتبطاً بهذا الخبر.",
+    "en": "Prepare a short \"AI agent\" offer tied to this news."
    }
   },
   {
@@ -352,36 +382,6 @@
    }
   },
   {
-   "id": "27da1e73996b",
-   "cat": "technology",
-   "cat_label": {
-    "ar": "تكنولوجيا",
-    "en": "Technology"
-   },
-   "topic": "digital",
-   "topics": [
-    "digital"
-   ],
-   "date": "2026-12-10T00:00:00+04:00",
-   "score": "high",
-   "title": {
-    "ar": "أبوظبي تفتح آفاقاً لتسريع اختبار الحلول المبتكرة والتحقق من فاعليتها وتطبيقها عبر إطلاق مركز الابتكار في الماء",
-    "en": "Abu Dhabi creates pathway to rapidly test, validate, and deploy solutions at scale with launch of Water Innovation Centre"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/energy/abu-dhabi-creates-pathway-to-rapidly-test-validate-and-deploy-solutions-at-scale-with-launch-of-water-innovation-centre/",
-    "en": "https://www.mediaoffice.abudhabi/en/energy/abu-dhabi-creates-pathway-to-rapidly-test-validate-and-deploy-solutions-at-scale-with-launch-of-water-innovation-centre/"
-   },
-   "why": {
-    "ar": "خبر رسمي في مجال «تحول رقمي» قد يفتح طلباً على خدماتنا.",
-    "en": "Official news in the \"Digital service\" area that can open demand for our services."
-   },
-   "act": {
-    "ar": "جهّز عرض «تحول رقمي» قصيراً مرتبطاً بهذا الخبر.",
-    "en": "Prepare a short \"Digital service\" offer tied to this news."
-   }
-  },
-  {
    "id": "9b4a24254ffe",
    "cat": "economy",
    "cat_label": {
@@ -652,6 +652,27 @@
    }
   },
   {
+   "id": "o-aa3935b01523",
+   "topic": "ai",
+   "service": "agent",
+   "title": {
+    "ar": "Abu Dhabi Government Pavilion showcases AI-native government in action at GITEX Global 2026",
+    "en": "Abu Dhabi Government Pavilion showcases AI-native government in action at GITEX Global 2026"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/en/technology/abu-dhabi-government-pavilion-showcases-ai-native-government-in-action-at-gitex-global-2026/",
+    "en": "https://www.mediaoffice.abudhabi/en/technology/abu-dhabi-government-pavilion-showcases-ai-native-government-in-action-at-gitex-global-2026/"
+   },
+   "service_label": {
+    "ar": "وكيل ذكاء اصطناعي",
+    "en": "AI agent"
+   },
+   "step": {
+    "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
+    "en": "Write a one-page service offer for this sector, citing the official news source."
+   }
+  },
+  {
    "id": "o-efcd8c6f5fe0",
    "topic": "health",
    "service": "health",
@@ -776,27 +797,6 @@
     "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
     "en": "Write a one-page service offer for this sector, citing the official news source."
    }
-  },
-  {
-   "id": "o-e12e1f018f7b",
-   "topic": "digital",
-   "service": "digital",
-   "title": {
-    "ar": "مركز أبوظبي للتعليم والتدريب التقني والمهني يطلق حافلة «اكتشِف المهارات» لتشجيع استكشاف التقنيات الناشئة واكتساب المهارات العملية",
-    "en": "Abu Dhabi Centre for Technical and Vocational Education and Training launches Skills Xplore bus, encouraging exploration of emerging technologies and practical skills"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/education/abu-dhabi-centre-for-technical-and-vocational-education-and-training-launches-skills-xplore-bus-encouraging-exploration-of-emerging-technologies-and-practical-skills/",
-    "en": "https://www.mediaoffice.abudhabi/en/education/abu-dhabi-centre-for-technical-and-vocational-education-and-training-launches-skills-xplore-bus-encouraging-exploration-of-emerging-technologies-and-practical-skills/"
-   },
-   "service_label": {
-    "ar": "تحول رقمي",
-    "en": "Digital service"
-   },
-   "step": {
-    "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
-    "en": "Write a one-page service offer for this sector, citing the official news source."
-   }
   }
  ],
  "sugg": [
@@ -814,6 +814,22 @@
    "link": {
     "ar": "https://www.mediaoffice.abudhabi/ar/technology/abu-dhabi-investment-office-partners-with-virgin-galactic-to-assess-feasibility-of-spaceflight-operations-in-the-emirate/",
     "en": "https://www.mediaoffice.abudhabi/en/technology/abu-dhabi-investment-office-partners-with-virgin-galactic-to-assess-feasibility-of-spaceflight-operations-in-the-emirate/"
+   }
+  },
+  {
+   "id": "s-o-aa3935b01523",
+   "topic": "ai",
+   "t": {
+    "ar": "جهّز عرض «وكيل ذكاء اصطناعي» من فرصة اليوم",
+    "en": "Prepare an offer for: AI agent (from today’s opportunity)"
+   },
+   "b": {
+    "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
+    "en": "Write a one-page service offer for this sector, citing the official news source."
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/en/technology/abu-dhabi-government-pavilion-showcases-ai-native-government-in-action-at-gitex-global-2026/",
+    "en": "https://www.mediaoffice.abudhabi/en/technology/abu-dhabi-government-pavilion-showcases-ai-native-government-in-action-at-gitex-global-2026/"
    }
   },
   {
@@ -910,22 +926,6 @@
    "link": {
     "ar": "https://www.mediaoffice.abudhabi/ar/government-affairs/statistics-centre-abu-dhabi-scad-showcases-ai-enabled-solutions-to-enhance-statistical-production-and-evidence-based-decision-making/",
     "en": "https://www.mediaoffice.abudhabi/en/government-affairs/statistics-centre-abu-dhabi-scad-showcases-ai-enabled-solutions-to-enhance-statistical-production-and-evidence-based-decision-making/"
-   }
-  },
-  {
-   "id": "s-o-e12e1f018f7b",
-   "topic": "digital",
-   "t": {
-    "ar": "جهّز عرض «تحول رقمي» من فرصة اليوم",
-    "en": "Prepare an offer for: Digital service (from today’s opportunity)"
-   },
-   "b": {
-    "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
-    "en": "Write a one-page service offer for this sector, citing the official news source."
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/education/abu-dhabi-centre-for-technical-and-vocational-education-and-training-launches-skills-xplore-bus-encouraging-exploration-of-emerging-technologies-and-practical-skills/",
-    "en": "https://www.mediaoffice.abudhabi/en/education/abu-dhabi-centre-for-technical-and-vocational-education-and-training-launches-skills-xplore-bus-encouraging-exploration-of-emerging-technologies-and-practical-skills/"
    }
   }
  ],

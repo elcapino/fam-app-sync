@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14 08:04",
-  "built": "2026-12-14 08:04",
+  "updated": "2026-12-14 08:05",
+  "built": "2026-12-14 08:05",
   "brief": [
     {
       "ar": "رخصة HMK AI صدرت في 27 نوفمبر",
@@ -587,7 +587,7 @@
     }
   ],
   "usage": {
-    "updated": "2026-12-14 08:04 Asia/Dubai",
+    "updated": "2026-12-14 08:05 Asia/Dubai",
     "free_calls_month": 0,
     "saved_usd_month": 0,
     "tools": [
@@ -636,13 +636,13 @@
         "unit": "$"
       }
     ],
-    "caps_note": "كلود 47.82 درهم (13.02 دولار) وجيميناي 18.88 درهم (5.14 دولار) من السجلات المحلية في 2026-12-14 08:04. التداول موقوف وفاهم يعمل عبر n8n. إيرغو سقف 10 دولار بانتظار التحقق. هيجزفيلد بلس 59 دولار شهرياً (1010 رصيد). السعر 3.6725 درهم للدولار.",
-    "caps_note_en": "Claude 47.82 AED ($13.02) and Gemini 18.88 AED ($5.14) from local ledgers at 2026-12-14 08:04. Trading stays stopped; FAHEM runs via n8n. Ergo $10 cap pending verification. Higgsfield Plus $59/month (1010 credits). Peg 3.6725 AED per USD."
+    "caps_note": "كلود 47.82 درهم (13.02 دولار) وجيميناي 18.88 درهم (5.14 دولار) من السجلات المحلية في 2026-12-14 08:05. التداول موقوف وفاهم يعمل عبر n8n. إيرغو سقف 10 دولار بانتظار التحقق. هيجزفيلد بلس 59 دولار شهرياً (1010 رصيد). السعر 3.6725 درهم للدولار.",
+    "caps_note_en": "Claude 47.82 AED ($13.02) and Gemini 18.88 AED ($5.14) from local ledgers at 2026-12-14 08:05. Trading stays stopped; FAHEM runs via n8n. Ergo $10 cap pending verification. Higgsfield Plus $59/month (1010 credits). Peg 3.6725 AED per USD."
   },
   "routing": [],
   "apps": [],
   "tools": {
-    "checked": "2026-12-14 08:04",
+    "checked": "2026-12-14 08:05",
     "source": "TOOLS-ROUTING.md",
     "note": "Canonical Spend/Tools tab feed for the APK and PC web app. No keys or emails.",
     "groups": [
@@ -5991,7 +5991,7 @@
   ],
   "hq": {
     "ceo_id": "ceo",
-    "generated": "2026-12-14T08:04:44+04:00",
+    "generated": "2026-12-14T08:05:19+04:00",
     "rooms": [],
     "agents": [
       {
@@ -6210,7 +6210,7 @@
     }
   ],
   "memberships": {
-    "asof": "2026-12-13T20:04:04+04:00",
+    "asof": "2026-12-14T08:04:54+04:00",
     "tz": "Asia/Dubai",
     "note": {
       "ar": "«مورّد» = رقم قرأناه من حساب المورّد مباشرة. «محلي» = من سجلات فريقنا. «بانتظار» = المورّد لا يعطي رقماً آلياً بعد.",
@@ -6221,7 +6221,7 @@
         "name": "Grok Bot",
         "plan": "Ultra",
         "kind": "pct",
-        "used": 1.7,
+        "used": 3.5,
         "cap": 100,
         "unit": "%",
         "window": "weekly",
@@ -6231,7 +6231,7 @@
           "ar": "للتنسيق والفحص النهائي فقط",
           "en": "Coordination and final checks only"
         },
-        "pct": 1.7,
+        "pct": 3.5,
         "status": "active"
       },
       {
@@ -6445,6 +6445,6 @@
         "status": "unmetered"
       }
     ],
-    "built": "2026-12-14 08:04 Asia/Dubai"
+    "built": "2026-12-14 08:05 Asia/Dubai"
   }
 }

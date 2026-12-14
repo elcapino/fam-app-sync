@@ -1,0 +1,2349 @@
+{
+ "title": "مكتبة مهارات HMK",
+ "updated": "2026-12-14 Asia/Dubai",
+ "trigger": "شغّل مهارة <skill-id> عبر <primary_ai>: <الطلب>",
+ "rule": "Check this catalog before starting any production. Every production still goes through multi-ai-5-stage-relay; nothing is published without Hamad's explicit OK.",
+ "categories": [
+  "فيديو وصوت ومونتاج",
+  "ألعاب",
+  "تطبيقات وويب",
+  "تسويق ومحتوى",
+  "3D وتصميم",
+  "كتب ومستندات",
+  "تعليم ودراسة",
+  "أبحاث وتحليل",
+  "أدوات الفريق"
+ ],
+ "ai_policy": "Mapped from TOOLS-ROUTING.md and proposals/quota-aware-routing-2026-12-13.md. Quota-aware routing may swap to an underused engine of the same relay role. Family/kids/school/house/bank data: PC Ollama only.",
+ "category_best": {
+  "فيديو وصوت ومونتاج": "hyperframes",
+  "ألعاب": "reference-to-game",
+  "تطبيقات وويب": "android-release-check",
+  "تسويق ومحتوى": "social",
+  "3D وتصميم": "photo-to-3d-viewer",
+  "كتب ومستندات": "islamic-source-verification",
+  "تعليم ودراسة": "deepread",
+  "أبحاث وتحليل": "stock-analysis",
+  "أدوات الفريق": "multi-ai-5-stage-relay"
+ },
+ "rating_method": "Each criterion 0-2: proven use in team production (handoffs, reports, books, pipelines, changelog), SKILL.md completeness (length, helper files, scripts, examples), source trust and security audit, fit to HMK production. Total 0-8 -> stars: 8=5, 6-7=4, 4-5=3, 2-3=2, 0-1=1. No usage numbers invented; evidence strings cite the records.",
+ "schema_version": 2,
+ "feed": "hmk-skills-catalog",
+ "count": 75,
+ "command_template": "شغّل مهارة {id} عبر {primary_ai}: {request}",
+ "skills": [
+  {
+   "id": "hyperframes",
+   "category": "فيديو وصوت ومونتاج",
+   "name_ar": "فيديو موشن جرافيك",
+   "makes": "يصنع فيديو أو موشن جرافيك من HTML بنصوص وحركة وترجمة.",
+   "example": "مقطع 30 ثانية يشرح ميزة جديدة في Claude",
+   "trigger": "شغّل مهارة hyperframes عبر Claude Code: مقطع 30 ثانية يشرح ميزة جديدة في Claude",
+   "alternatives": [
+    "programmatic-video-pipeline"
+   ],
+   "primary_ai": "Claude Code",
+   "fallback_ai": "Amazon Ergo",
+   "review_ai": "Gemini",
+   "rating": 5,
+   "rating_score": 8,
+   "rating_breakdown": {
+    "proven_use": 2,
+    "completeness": 2,
+    "source_security": 2,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "changelog: real runs 13 Dec (relay gate PASS, hyperframes lint 0/0, MP4 rendered)",
+    "completeness": "80-line SKILL.md, 87 files, 15 scripts, 23 example refs",
+    "source_security": "Security audit: CLEAN (Apache-2.0/MIT per changelog)",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": false,
+   "rating_reason": "مستخدمة فعلاً في شغل الفريق، ملفاتها كاملة، فحص الأمان ناجح.",
+   "badge": "⭐ الأفضل",
+   "rank_in_category": 1
+  },
+  {
+   "id": "ffmpeg-video-edit",
+   "category": "فيديو وصوت ومونتاج",
+   "name_ar": "مونتاج سريع",
+   "makes": "قص ودمج وتحويل 16:9 إلى 9:16 وترجمة عربية وضبط الصوت.",
+   "example": "حوّل هذا الفيديو إلى ريل عمودي مع ترجمة",
+   "trigger": "شغّل مهارة ffmpeg-video-edit عبر Claude Code: حوّل هذا الفيديو إلى ريل عمودي مع ترجمة",
+   "alternatives": [
+    "short-video-editing-coach",
+    "blender-video-editing"
+   ],
+   "primary_ai": "Claude Code",
+   "fallback_ai": "Amazon Ergo",
+   "review_ai": "Gemini",
+   "rating": 4,
+   "rating_score": 7,
+   "rating_breakdown": {
+    "proven_use": 2,
+    "completeness": 1,
+    "source_security": 2,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "loaded/used in 2 production handoffs/reports",
+    "completeness": "76-line SKILL.md, no helper scripts/examples",
+    "source_security": "staging AUDIT.md (MIT upstream, scripts removed)",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": false,
+   "rating_reason": "مستخدمة فعلاً في شغل الفريق، ملفاتها متوسطة، فحص الأمان ناجح.",
+   "badge": "",
+   "rank_in_category": 2
+  },
+  {
+   "id": "arabic-rtl-subtitles",
+   "category": "فيديو وصوت ومونتاج",
+   "name_ar": "ترجمة عربية على الفيديو",
+   "makes": "يكتب ويوقّت ويحرق ترجمة عربية أو ثنائية اللغة بشكل صحيح.",
+   "example": "ترجمة عربية مضبوطة لمقطع ripgrep",
+   "trigger": "شغّل مهارة arabic-rtl-subtitles عبر بوابة ask المجانية: ترجمة عربية مضبوطة لمقطع ripgrep",
+   "alternatives": [],
+   "primary_ai": "بوابة ask المجانية",
+   "fallback_ai": "Claude Code",
+   "review_ai": "GPT-6.3 Astra",
+   "rating": 3,
+   "rating_score": 5,
+   "rating_breakdown": {
+    "proven_use": 2,
+    "completeness": 0,
+    "source_security": 1,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "loaded/used in 2 production handoffs/reports",
+    "completeness": "short SKILL.md (30 lines), no helper scripts/examples",
+    "source_security": "team/own skill, no audit record found",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": false,
+   "rating_reason": "مستخدمة فعلاً في شغل الفريق، ملفها قصير بلا أمثلة، ما لها فحص أمان مسجّل أو فيه ملاحظة.",
+   "badge": "",
+   "rank_in_category": 3
+  },
+  {
+   "id": "audio-mix-master",
+   "category": "فيديو وصوت ومونتاج",
+   "name_ar": "ميكس وماستر",
+   "makes": "يضبط مستويات الصوت والكلام والموسيقى في الفيديو أو البودكاست.",
+   "example": "وازن صوت التعليق مع الموسيقى",
+   "trigger": "شغّل مهارة audio-mix-master عبر محلي على الجهاز: وازن صوت التعليق مع الموسيقى",
+   "alternatives": [],
+   "primary_ai": "محلي على الجهاز",
+   "fallback_ai": "Claude Code",
+   "review_ai": "Gemini",
+   "rating": 3,
+   "rating_score": 5,
+   "rating_breakdown": {
+    "proven_use": 2,
+    "completeness": 0,
+    "source_security": 1,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "loaded/used in 2 production handoffs/reports",
+    "completeness": "short SKILL.md (35 lines), no helper scripts/examples",
+    "source_security": "team/own skill, no audit record found",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": false,
+   "rating_reason": "مستخدمة فعلاً في شغل الفريق، ملفها قصير بلا أمثلة، ما لها فحص أمان مسجّل أو فيه ملاحظة.",
+   "badge": "",
+   "rank_in_category": 4
+  },
+  {
+   "id": "arabic-native-tts",
+   "category": "فيديو وصوت ومونتاج",
+   "name_ar": "تعليق صوتي عربي",
+   "makes": "تعليق صوتي عربي فصيح أو خليجي بصوت طبيعي.",
+   "example": "تعليق خليجي لنص مقطع اليوم",
+   "trigger": "شغّل مهارة arabic-native-tts عبر ElevenLabs: تعليق خليجي لنص مقطع اليوم",
+   "alternatives": [],
+   "primary_ai": "ElevenLabs",
+   "fallback_ai": "محلي على الجهاز",
+   "review_ai": "Gemini",
+   "rating": 3,
+   "rating_score": 4,
+   "rating_breakdown": {
+    "proven_use": 1,
+    "completeness": 0,
+    "source_security": 1,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "named in 3 production files (handoffs/reports/books), no explicit run record",
+    "completeness": "short SKILL.md (40 lines), no helper scripts/examples",
+    "source_security": "team/own skill, no audit record found",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": false,
+   "rating_reason": "استخدام محدود موثّق، ملفها قصير بلا أمثلة، ما لها فحص أمان مسجّل أو فيه ملاحظة.",
+   "badge": "",
+   "rank_in_category": 5
+  },
+  {
+   "id": "reverse-any-video",
+   "category": "فيديو وصوت ومونتاج",
+   "name_ar": "إعادة بناء فيديو",
+   "makes": "يعيد بناء أي فيديو كمشروع قابل للتعديل بنفس الأسلوب.",
+   "example": "أعد بناء هذا المقطع بأسلوبنا",
+   "trigger": "شغّل مهارة reverse-any-video عبر Claude Code: أعد بناء هذا المقطع بأسلوبنا",
+   "alternatives": [],
+   "primary_ai": "Claude Code",
+   "fallback_ai": "Amazon Ergo",
+   "review_ai": "Gemini",
+   "rating": 3,
+   "rating_score": 4,
+   "rating_breakdown": {
+    "proven_use": 0,
+    "completeness": 1,
+    "source_security": 1,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "no production-use record found (0 production files name it)",
+    "completeness": "short SKILL.md (39 lines), 5 files, 0 scripts, 4 example refs",
+    "source_security": "team/own skill, no audit record found",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": true,
+   "rating_reason": "ما لها سجل استخدام بعد، ملفاتها متوسطة، ما لها فحص أمان مسجّل أو فيه ملاحظة.",
+   "badge": "تجريبي",
+   "rank_in_category": 6
+  },
+  {
+   "id": "make-the-film",
+   "category": "فيديو وصوت ومونتاج",
+   "name_ar": "فيلم قصير",
+   "makes": "يصنع فيلماً قصيراً أو مقطع موشن بصورة وصوت من فكرة مفتوحة.",
+   "example": "فيلم دقيقة عن يوم زايد المؤسس (مسودة داخلية)",
+   "trigger": "شغّل مهارة make-the-film عبر Claude Code: فيلم دقيقة عن يوم زايد المؤسس (مسودة داخلية)",
+   "alternatives": [],
+   "primary_ai": "Claude Code",
+   "fallback_ai": "Amazon Ergo",
+   "review_ai": "Gemini",
+   "rating": 3,
+   "rating_score": 4,
+   "rating_breakdown": {
+    "proven_use": 0,
+    "completeness": 1,
+    "source_security": 1,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "no production-use record found (0 production files name it)",
+    "completeness": "short SKILL.md (57 lines), 4 files, 0 scripts, 0 example refs",
+    "source_security": "known open licence source (Apache-2.0), no audit record found",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": true,
+   "rating_reason": "ما لها سجل استخدام بعد، ملفاتها متوسطة، ما لها فحص أمان مسجّل أو فيه ملاحظة.",
+   "badge": "تجريبي",
+   "rank_in_category": 7
+  },
+  {
+   "id": "filming-software",
+   "category": "فيديو وصوت ومونتاج",
+   "name_ar": "فيلم لتطبيق",
+   "makes": "يصوّر موقعك أو تطبيقك كأنه على شاشة حقيقية بعدسة سينمائية.",
+   "example": "فيلم ترويجي 20 ثانية لتطبيق فاهم",
+   "trigger": "شغّل مهارة filming-software عبر Claude Code: فيلم ترويجي 20 ثانية لتطبيق فاهم",
+   "alternatives": [],
+   "primary_ai": "Claude Code",
+   "fallback_ai": "Amazon Ergo",
+   "review_ai": "Gemini",
+   "rating": 3,
+   "rating_score": 4,
+   "rating_breakdown": {
+    "proven_use": 0,
+    "completeness": 1,
+    "source_security": 1,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "no production-use record found (0 production files name it)",
+    "completeness": "172-line SKILL.md, no helper scripts/examples",
+    "source_security": "known open licence source (MIT), no audit record found",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": true,
+   "rating_reason": "ما لها سجل استخدام بعد، ملفاتها متوسطة، ما لها فحص أمان مسجّل أو فيه ملاحظة.",
+   "badge": "تجريبي",
+   "rank_in_category": 8
+  },
+  {
+   "id": "cinematic-shot-prompting",
+   "category": "فيديو وصوت ومونتاج",
+   "name_ar": "لقطات سينمائية بالذكاء",
+   "makes": "أوامر حركة كاميرا وزوايا سينمائية لمولّدات الفيديو.",
+   "example": "5 لقطات سينمائية لبرج خليفة وقت الغروب",
+   "trigger": "شغّل مهارة cinematic-shot-prompting عبر Gemini: 5 لقطات سينمائية لبرج خليفة وقت الغروب",
+   "alternatives": [],
+   "primary_ai": "Gemini",
+   "fallback_ai": "Claude Code",
+   "review_ai": "Gemini",
+   "rating": 3,
+   "rating_score": 4,
+   "rating_breakdown": {
+    "proven_use": 0,
+    "completeness": 1,
+    "source_security": 1,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "no production-use record found (2 production files name it)",
+    "completeness": "99-line SKILL.md, no helper scripts/examples",
+    "source_security": "known open licence source (MIT), no audit record found",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": true,
+   "rating_reason": "ما لها سجل استخدام بعد، ملفاتها متوسطة، ما لها فحص أمان مسجّل أو فيه ملاحظة.",
+   "badge": "تجريبي",
+   "rank_in_category": 9
+  },
+  {
+   "id": "faster-whisper-transcription",
+   "category": "فيديو وصوت ومونتاج",
+   "name_ar": "تفريغ صوتي",
+   "makes": "يحوّل الكلام إلى نص محلياً، يدعم العربي، ويطلع ملف ترجمة.",
+   "example": "فرّغ هذا المقطع إلى نص وملف SRT",
+   "trigger": "شغّل مهارة faster-whisper-transcription عبر محلي على الجهاز: فرّغ هذا المقطع إلى نص وملف SRT",
+   "alternatives": [],
+   "primary_ai": "محلي على الجهاز",
+   "fallback_ai": null,
+   "review_ai": "GPT-6.3 Astra",
+   "rating": 2,
+   "rating_score": 3,
+   "rating_breakdown": {
+    "proven_use": 0,
+    "completeness": 0,
+    "source_security": 1,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "no production-use record found (1 production files name it)",
+    "completeness": "short SKILL.md (34 lines), no helper scripts/examples",
+    "source_security": "team/own skill, no audit record found",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": true,
+   "rating_reason": "ما لها سجل استخدام بعد، ملفها قصير بلا أمثلة، ما لها فحص أمان مسجّل أو فيه ملاحظة.",
+   "badge": "تجريبي",
+   "rank_in_category": 10
+  },
+  {
+   "id": "programmatic-video-pipeline",
+   "category": "فيديو وصوت ومونتاج",
+   "name_ar": "خط إنتاج الفيديو",
+   "makes": "يخطط ويجمع الفيديو بالكود: ستوريبورد وقائمة لقطات وتركيب.",
+   "example": "ركّب مقطع اليوم من المشاهد والتعليق الصوتي",
+   "trigger": "شغّل مهارة programmatic-video-pipeline عبر Claude Code: ركّب مقطع اليوم من المشاهد والتعليق الصوتي",
+   "alternatives": [],
+   "primary_ai": "Claude Code",
+   "fallback_ai": "Amazon Ergo",
+   "review_ai": "Gemini",
+   "rating": 2,
+   "rating_score": 3,
+   "rating_breakdown": {
+    "proven_use": 0,
+    "completeness": 0,
+    "source_security": 1,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "no production-use record found (1 production files name it)",
+    "completeness": "short SKILL.md (35 lines), no helper scripts/examples",
+    "source_security": "team/own skill, no audit record found",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": true,
+   "rating_reason": "ما لها سجل استخدام بعد، ملفها قصير بلا أمثلة، ما لها فحص أمان مسجّل أو فيه ملاحظة.",
+   "badge": "تجريبي",
+   "rank_in_category": 11
+  },
+  {
+   "id": "open-music-sfx",
+   "category": "فيديو وصوت ومونتاج",
+   "name_ar": "موسيقى ومؤثرات",
+   "makes": "موسيقى ومؤثرات أصلية بأدوات مفتوحة لفيديو أو لعبة.",
+   "example": "موسيقى هادئة 20 ثانية لنهاية المقطع",
+   "trigger": "شغّل مهارة open-music-sfx عبر Suno: موسيقى هادئة 20 ثانية لنهاية المقطع",
+   "alternatives": [],
+   "primary_ai": "Suno",
+   "fallback_ai": null,
+   "review_ai": "Gemini",
+   "rating": 2,
+   "rating_score": 3,
+   "rating_breakdown": {
+    "proven_use": 0,
+    "completeness": 0,
+    "source_security": 1,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "no production-use record found (1 production files name it)",
+    "completeness": "short SKILL.md (39 lines), no helper scripts/examples",
+    "source_security": "team/own skill, no audit record found",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": true,
+   "rating_reason": "ما لها سجل استخدام بعد، ملفها قصير بلا أمثلة، ما لها فحص أمان مسجّل أو فيه ملاحظة.",
+   "badge": "تجريبي",
+   "rank_in_category": 12
+  },
+  {
+   "id": "reference-to-game",
+   "category": "ألعاب",
+   "name_ar": "تحويل مرجع إلى لعبة",
+   "makes": "يحوّل صورة أو فيديو أو رسمة أو فكرة مكتوبة إلى لعبة تشتغل وتحافظ على روح المرجع.",
+   "example": "سوِّ لعبة تعليمية عن أركان الإسلام من هذي الرسمة",
+   "trigger": "شغّل مهارة reference-to-game عبر Claude Code: سوِّ لعبة تعليمية عن أركان الإسلام من هذي الرسمة",
+   "alternatives": [
+    "dream-loop",
+    "game-developer"
+   ],
+   "primary_ai": "Claude Code",
+   "fallback_ai": "Amazon Ergo",
+   "review_ai": "Gemini",
+   "rating": 3,
+   "rating_score": 5,
+   "rating_breakdown": {
+    "proven_use": 1,
+    "completeness": 1,
+    "source_security": 1,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "EXECUTION-PLAYBOOK retro 21-27 Nov: \"reference-to-game video tool and client offer\" delivered",
+    "completeness": "short SKILL.md (28 lines), 1 files, 0 scripts, 2 example refs",
+    "source_security": "team/own skill, no audit record found",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": false,
+   "rating_reason": "استخدام محدود موثّق، ملفاتها متوسطة، ما لها فحص أمان مسجّل أو فيه ملاحظة.",
+   "badge": "⭐ الأفضل",
+   "rank_in_category": 1
+  },
+  {
+   "id": "dream-loop",
+   "category": "ألعاب",
+   "name_ar": "لعبة بجودة رسومية عالية",
+   "makes": "يبني لعبة أو تطبيق ويقارن لقطة الشاشة بتصميم مولَّد حتى تطابقه.",
+   "example": "لعبة ألغاز بشكل سفينة فضاء فخمة",
+   "trigger": "شغّل مهارة dream-loop عبر Claude Code: لعبة ألغاز بشكل سفينة فضاء فخمة",
+   "alternatives": [],
+   "primary_ai": "Claude Code",
+   "fallback_ai": "Amazon Ergo",
+   "review_ai": "Gemini",
+   "rating": 3,
+   "rating_score": 4,
+   "rating_breakdown": {
+    "proven_use": 0,
+    "completeness": 1,
+    "source_security": 1,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "no production-use record found (0 production files name it)",
+    "completeness": "short SKILL.md (49 lines), 10 files, 3 scripts, 6 example refs",
+    "source_security": "team/own skill, no audit record found",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": true,
+   "rating_reason": "ما لها سجل استخدام بعد، ملفاتها متوسطة، ما لها فحص أمان مسجّل أو فيه ملاحظة.",
+   "badge": "تجريبي",
+   "rank_in_category": 2
+  },
+  {
+   "id": "game-audio",
+   "category": "ألعاب",
+   "name_ar": "أصوات اللعبة",
+   "makes": "يجهّز موسيقى ومؤثرات اللعبة ومستويات الصوت.",
+   "example": "نظام أصوات للعبة الجري مع أزرار كتم",
+   "trigger": "شغّل مهارة game-audio عبر Claude Code: نظام أصوات للعبة الجري مع أزرار كتم",
+   "alternatives": [],
+   "primary_ai": "Claude Code",
+   "fallback_ai": "Amazon Ergo",
+   "review_ai": "Gemini",
+   "rating": 2,
+   "rating_score": 3,
+   "rating_breakdown": {
+    "proven_use": 0,
+    "completeness": 0,
+    "source_security": 1,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "no production-use record found (1 production files name it)",
+    "completeness": "short SKILL.md (27 lines), no helper scripts/examples",
+    "source_security": "team/own skill, no audit record found",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": true,
+   "rating_reason": "ما لها سجل استخدام بعد، ملفها قصير بلا أمثلة، ما لها فحص أمان مسجّل أو فيه ملاحظة.",
+   "badge": "تجريبي",
+   "rank_in_category": 3
+  },
+  {
+   "id": "level-design",
+   "category": "ألعاب",
+   "name_ar": "تصميم المراحل",
+   "makes": "يرسم مراحل اللعبة ويضبط الصعوبة والمسار.",
+   "example": "صمّم 5 مراحل متدرجة للعبة الحروف",
+   "trigger": "شغّل مهارة level-design عبر Claude Code: صمّم 5 مراحل متدرجة للعبة الحروف",
+   "alternatives": [],
+   "primary_ai": "Claude Code",
+   "fallback_ai": "Amazon Ergo",
+   "review_ai": "Gemini",
+   "rating": 2,
+   "rating_score": 3,
+   "rating_breakdown": {
+    "proven_use": 0,
+    "completeness": 0,
+    "source_security": 1,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "no production-use record found (1 production files name it)",
+    "completeness": "short SKILL.md (26 lines), no helper scripts/examples",
+    "source_security": "team/own skill, no audit record found",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": true,
+   "rating_reason": "ما لها سجل استخدام بعد، ملفها قصير بلا أمثلة، ما لها فحص أمان مسجّل أو فيه ملاحظة.",
+   "badge": "تجريبي",
+   "rank_in_category": 4
+  },
+  {
+   "id": "unity-personal",
+   "category": "ألعاب",
+   "name_ar": "لعبة Unity",
+   "makes": "يخطط ويراجع لعبة Unity بالرخصة المجانية: المشاهد والكود والبناء.",
+   "example": "خطة لعبة منصات Unity لعالية",
+   "trigger": "شغّل مهارة unity-personal عبر Claude Code: خطة لعبة منصات Unity لعالية",
+   "alternatives": [],
+   "primary_ai": "Claude Code",
+   "fallback_ai": "Amazon Ergo",
+   "review_ai": "GPT-6.3 Astra",
+   "rating": 2,
+   "rating_score": 3,
+   "rating_breakdown": {
+    "proven_use": 0,
+    "completeness": 0,
+    "source_security": 1,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "no production-use record found (1 production files name it)",
+    "completeness": "short SKILL.md (29 lines), no helper scripts/examples",
+    "source_security": "team/own skill, no audit record found",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": true,
+   "rating_reason": "ما لها سجل استخدام بعد، ملفها قصير بلا أمثلة، ما لها فحص أمان مسجّل أو فيه ملاحظة.",
+   "badge": "تجريبي",
+   "rank_in_category": 5
+  },
+  {
+   "id": "web-game-engines",
+   "category": "ألعاب",
+   "name_ar": "لعبة متصفح",
+   "makes": "يبني لعبة ويب بـ Three.js أو Phaser تشتغل على الجوال والكمبيوتر.",
+   "example": "لعبة جري ثلاثية الأبعاد في صحراء ليوا للأطفال",
+   "trigger": "شغّل مهارة web-game-engines عبر Claude Code: لعبة جري ثلاثية الأبعاد في صحراء ليوا للأطفال",
+   "alternatives": [],
+   "primary_ai": "Claude Code",
+   "fallback_ai": "Amazon Ergo",
+   "review_ai": "Gemini",
+   "rating": 2,
+   "rating_score": 3,
+   "rating_breakdown": {
+    "proven_use": 0,
+    "completeness": 0,
+    "source_security": 1,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "no production-use record found (1 production files name it)",
+    "completeness": "short SKILL.md (43 lines), no helper scripts/examples",
+    "source_security": "team/own skill, no audit record found",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": true,
+   "rating_reason": "ما لها سجل استخدام بعد، ملفها قصير بلا أمثلة، ما لها فحص أمان مسجّل أو فيه ملاحظة.",
+   "badge": "تجريبي",
+   "rank_in_category": 6
+  },
+  {
+   "id": "game-feel-juice",
+   "category": "ألعاب",
+   "name_ar": "متعة اللعب",
+   "makes": "يضيف للعبة اهتزاز الشاشة والمؤثرات واللمسات اللي تخليها ممتعة.",
+   "example": "خلِّ القفز في لعبة عالية أمتع",
+   "trigger": "شغّل مهارة game-feel-juice عبر Claude Code: خلِّ القفز في لعبة عالية أمتع",
+   "alternatives": [],
+   "primary_ai": "Claude Code",
+   "fallback_ai": "Amazon Ergo",
+   "review_ai": "Gemini",
+   "rating": 2,
+   "rating_score": 3,
+   "rating_breakdown": {
+    "proven_use": 0,
+    "completeness": 0,
+    "source_security": 1,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "no production-use record found (1 production files name it)",
+    "completeness": "short SKILL.md (35 lines), no helper scripts/examples",
+    "source_security": "team/own skill, no audit record found",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": true,
+   "rating_reason": "ما لها سجل استخدام بعد، ملفها قصير بلا أمثلة، ما لها فحص أمان مسجّل أو فيه ملاحظة.",
+   "badge": "تجريبي",
+   "rank_in_category": 7
+  },
+  {
+   "id": "android-release-check",
+   "category": "تطبيقات وويب",
+   "name_ar": "إصدار أندرويد",
+   "makes": "يجهّز نسخة APK: رقم الإصدار والتوقيع والفحص والرفع.",
+   "example": "جهّز إصدار 1.3 من تطبيق صلاتي",
+   "trigger": "شغّل مهارة android-release-check عبر Claude Code: جهّز إصدار 1.3 من تطبيق صلاتي",
+   "alternatives": [],
+   "primary_ai": "Claude Code",
+   "fallback_ai": "Amazon Ergo",
+   "review_ai": "GPT-6.3 Astra",
+   "rating": 4,
+   "rating_score": 6,
+   "rating_breakdown": {
+    "proven_use": 2,
+    "completeness": 0,
+    "source_security": 2,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "loaded/used in 2 production handoffs/reports",
+    "completeness": "short SKILL.md (32 lines), no helper scripts/examples",
+    "source_security": "security audit 19 Nov: PASS",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": false,
+   "rating_reason": "مستخدمة فعلاً في شغل الفريق، ملفها قصير بلا أمثلة، فحص الأمان ناجح.",
+   "badge": "⭐ الأفضل",
+   "rank_in_category": 1
+  },
+  {
+   "id": "nextjs-developer",
+   "category": "تطبيقات وويب",
+   "name_ar": "تطبيق ويب Next.js",
+   "makes": "يبني تطبيق ويب حديث بـ Next.js.",
+   "example": "لوحة متابعة طلبات المتجر",
+   "trigger": "شغّل مهارة nextjs-developer عبر Claude Code: لوحة متابعة طلبات المتجر",
+   "alternatives": [],
+   "primary_ai": "Claude Code",
+   "fallback_ai": "Amazon Ergo",
+   "review_ai": "GPT-6.3 Astra",
+   "rating": 4,
+   "rating_score": 6,
+   "rating_breakdown": {
+    "proven_use": 0,
+    "completeness": 2,
+    "source_security": 2,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "no production-use record found (1 production files name it)",
+    "completeness": "151-line SKILL.md, 7 files, 0 scripts, 6 example refs",
+    "source_security": "security audit 19 Nov: PASS",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": true,
+   "rating_reason": "ما لها سجل استخدام بعد، ملفاتها كاملة، فحص الأمان ناجح.",
+   "badge": "تجريبي",
+   "rank_in_category": 2
+  },
+  {
+   "id": "ui-recreate-loop",
+   "category": "تطبيقات وويب",
+   "name_ar": "إعادة تصميم من مرجع",
+   "makes": "يعيد بناء نمط شاشة مرجعية كمنتج خاص بنا بهوية مختلفة.",
+   "example": "شاشة دفع مثل هذا المرجع بهويتنا",
+   "trigger": "شغّل مهارة ui-recreate-loop عبر Claude Code: شاشة دفع مثل هذا المرجع بهويتنا",
+   "alternatives": [],
+   "primary_ai": "Claude Code",
+   "fallback_ai": "Amazon Ergo",
+   "review_ai": "Gemini",
+   "rating": 3,
+   "rating_score": 5,
+   "rating_breakdown": {
+    "proven_use": 0,
+    "completeness": 2,
+    "source_security": 1,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "no production-use record found (1 production files name it)",
+    "completeness": "60-line SKILL.md, 4 files, 1 scripts, 0 example refs",
+    "source_security": "known open licence source (MIT), no audit record found",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": true,
+   "rating_reason": "ما لها سجل استخدام بعد، ملفاتها كاملة، ما لها فحص أمان مسجّل أو فيه ملاحظة.",
+   "badge": "تجريبي",
+   "rank_in_category": 3
+  },
+  {
+   "id": "hallmark",
+   "category": "تطبيقات وويب",
+   "name_ar": "موقع بتصميم مميز",
+   "makes": "مواقع وصفحات هبوط شكلها مصمم مو مولَّد.",
+   "example": "صفحة هبوط لخدمات HMK AI",
+   "trigger": "شغّل مهارة hallmark عبر Claude Code: صفحة هبوط لخدمات HMK AI",
+   "alternatives": [
+    "frontend-design",
+    "taste-skill",
+    "ui-ux-pro-max"
+   ],
+   "primary_ai": "Claude Code",
+   "fallback_ai": "Amazon Ergo",
+   "review_ai": "Gemini",
+   "rating": 3,
+   "rating_score": 5,
+   "rating_breakdown": {
+    "proven_use": 0,
+    "completeness": 2,
+    "source_security": 1,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "no production-use record found (0 production files name it)",
+    "completeness": "157-line SKILL.md, 153 files, 0 scripts, 151 example refs",
+    "source_security": "known open licence source (MIT), no audit record found",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": true,
+   "rating_reason": "ما لها سجل استخدام بعد، ملفاتها كاملة، ما لها فحص أمان مسجّل أو فيه ملاحظة.",
+   "badge": "تجريبي",
+   "rank_in_category": 4
+  },
+  {
+   "id": "replica-build",
+   "category": "تطبيقات وويب",
+   "name_ar": "بناء تطبيقنا شاشة شاشة",
+   "makes": "يبني تطبيقنا من خريطة الشاشات والتصميم، الهيكل أولاً ثم الميزات.",
+   "example": "ابنِ شاشات تطبيق مصحفي من الخريطة",
+   "trigger": "شغّل مهارة replica-build عبر Claude Code: ابنِ شاشات تطبيق مصحفي من الخريطة",
+   "alternatives": [
+    "replica-recon",
+    "replica-design",
+    "replica-architect"
+   ],
+   "primary_ai": "Claude Code",
+   "fallback_ai": "Amazon Ergo",
+   "review_ai": "Gemini",
+   "rating": 3,
+   "rating_score": 4,
+   "rating_breakdown": {
+    "proven_use": 0,
+    "completeness": 1,
+    "source_security": 1,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "no production-use record found (1 production files name it)",
+    "completeness": "93-line SKILL.md, no helper scripts/examples",
+    "source_security": "known open licence source (MIT), no audit record found",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": true,
+   "rating_reason": "ما لها سجل استخدام بعد، ملفاتها متوسطة، ما لها فحص أمان مسجّل أو فيه ملاحظة.",
+   "badge": "تجريبي",
+   "rank_in_category": 5
+  },
+  {
+   "id": "mobile-app-builder",
+   "category": "تطبيقات وويب",
+   "name_ar": "تطبيق جوال",
+   "makes": "يبني تطبيق جوال أندرويد أو متعدد المنصات (Flutter, React Native, Capacitor).",
+   "example": "تطبيق متابعة مصاريف بالعربي",
+   "trigger": "شغّل مهارة mobile-app-builder عبر Claude Code: تطبيق متابعة مصاريف بالعربي",
+   "alternatives": [
+    "flutter-expert",
+    "capacitor-app-development",
+    "appllama-app-design-skill"
+   ],
+   "primary_ai": "Claude Code",
+   "fallback_ai": "Amazon Ergo",
+   "review_ai": "GPT-6.3 Astra",
+   "rating": 3,
+   "rating_score": 4,
+   "rating_breakdown": {
+    "proven_use": 0,
+    "completeness": 1,
+    "source_security": 1,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "no production-use record found (1 production files name it)",
+    "completeness": "503-line SKILL.md, no helper scripts/examples",
+    "source_security": "known open licence source (MIT), no audit record found",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": true,
+   "rating_reason": "ما لها سجل استخدام بعد، ملفاتها متوسطة، ما لها فحص أمان مسجّل أو فيه ملاحظة.",
+   "badge": "تجريبي",
+   "rank_in_category": 6
+  },
+  {
+   "id": "emil-animate",
+   "category": "تطبيقات وويب",
+   "name_ar": "حركات الواجهة",
+   "makes": "حركات وانتقالات ويب احترافية تحس طبيعية.",
+   "example": "حركة فتح بطاقة سلسة في تطبيق الويب",
+   "trigger": "شغّل مهارة emil-animate عبر Claude Code: حركة فتح بطاقة سلسة في تطبيق الويب",
+   "alternatives": [
+    "emil-animate-expo",
+    "lottie-rive-animation"
+   ],
+   "primary_ai": "Claude Code",
+   "fallback_ai": "Amazon Ergo",
+   "review_ai": "Gemini",
+   "rating": 3,
+   "rating_score": 4,
+   "rating_breakdown": {
+    "proven_use": 0,
+    "completeness": 1,
+    "source_security": 1,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "no production-use record found (0 production files name it)",
+    "completeness": "209-line SKILL.md, no helper scripts/examples",
+    "source_security": "team/own skill, no audit record found",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": true,
+   "rating_reason": "ما لها سجل استخدام بعد، ملفاتها متوسطة، ما لها فحص أمان مسجّل أو فيه ملاحظة.",
+   "badge": "تجريبي",
+   "rank_in_category": 7
+  },
+  {
+   "id": "app-store-screenshots",
+   "category": "تطبيقات وويب",
+   "name_ar": "صور المتجر",
+   "makes": "يخطط ويجهّز صور Google Play وApp Store بالعربي.",
+   "example": "6 صور متجر لتطبيق فاهم",
+   "trigger": "شغّل مهارة app-store-screenshots عبر Gemini: 6 صور متجر لتطبيق فاهم",
+   "alternatives": [],
+   "primary_ai": "Gemini",
+   "fallback_ai": "Claude Code",
+   "review_ai": "Gemini",
+   "rating": 2,
+   "rating_score": 3,
+   "rating_breakdown": {
+    "proven_use": 0,
+    "completeness": 0,
+    "source_security": 1,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "no production-use record found (1 production files name it)",
+    "completeness": "short SKILL.md (29 lines), no helper scripts/examples",
+    "source_security": "team/own skill, no audit record found",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": true,
+   "rating_reason": "ما لها سجل استخدام بعد، ملفها قصير بلا أمثلة، ما لها فحص أمان مسجّل أو فيه ملاحظة.",
+   "badge": "تجريبي",
+   "rank_in_category": 8
+  },
+  {
+   "id": "social",
+   "category": "تسويق ومحتوى",
+   "name_ar": "محتوى التواصل",
+   "makes": "منشورات لينكدإن وX وإنستغرام وتيك توك وفيسبوك.",
+   "example": "منشور لينكدإن عن إطلاق HMK AI",
+   "trigger": "شغّل مهارة social عبر بوابة ask المجانية: منشور لينكدإن عن إطلاق HMK AI",
+   "alternatives": [],
+   "primary_ai": "بوابة ask المجانية",
+   "fallback_ai": "DeepSeek",
+   "review_ai": "Kimi 3.1",
+   "rating": 5,
+   "rating_score": 8,
+   "rating_breakdown": {
+    "proven_use": 2,
+    "completeness": 2,
+    "source_security": 2,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "loaded/used in 2 production handoffs/reports",
+    "completeness": "462-line SKILL.md, 12 files, 0 scripts, 11 example refs",
+    "source_security": "security audit 19 Nov: PASS",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": false,
+   "rating_reason": "مستخدمة فعلاً في شغل الفريق، ملفاتها كاملة، فحص الأمان ناجح.",
+   "badge": "⭐ الأفضل",
+   "rank_in_category": 1
+  },
+  {
+   "id": "gulf-arabic-writing",
+   "category": "تسويق ومحتوى",
+   "name_ar": "كتابة خليجية",
+   "makes": "يكتب أو يعدّل النص بلهجة إماراتية أو خليجية طبيعية.",
+   "example": "خلِّ هذا الكابشن إماراتي",
+   "trigger": "شغّل مهارة gulf-arabic-writing عبر بوابة ask المجانية: خلِّ هذا الكابشن إماراتي",
+   "alternatives": [
+    "arabic-writing",
+    "content-humanizer"
+   ],
+   "primary_ai": "بوابة ask المجانية",
+   "fallback_ai": "PC Ollama",
+   "review_ai": "GPT-6.3 Astra",
+   "rating": 4,
+   "rating_score": 7,
+   "rating_breakdown": {
+    "proven_use": 2,
+    "completeness": 1,
+    "source_security": 2,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "loaded/used in 10 production handoffs/reports",
+    "completeness": "128-line SKILL.md, no helper scripts/examples",
+    "source_security": "security audit 19 Nov: PASS",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": false,
+   "rating_reason": "مستخدمة فعلاً في شغل الفريق، ملفاتها متوسطة، فحص الأمان ناجح.",
+   "badge": "",
+   "rank_in_category": 2
+  },
+  {
+   "id": "arabic-seo-aso",
+   "category": "تسويق ومحتوى",
+   "name_ar": "وصف متجر التطبيقات",
+   "makes": "وصف وكلمات مفتاحية للتطبيق بالعربي والإنجليزي.",
+   "example": "وصف Google Play لتطبيق مصحفي",
+   "trigger": "شغّل مهارة arabic-seo-aso عبر بوابة ask المجانية: وصف Google Play لتطبيق مصحفي",
+   "alternatives": [
+    "aso"
+   ],
+   "primary_ai": "بوابة ask المجانية",
+   "fallback_ai": "DeepSeek",
+   "review_ai": "GPT-6.3 Astra",
+   "rating": 4,
+   "rating_score": 7,
+   "rating_breakdown": {
+    "proven_use": 2,
+    "completeness": 1,
+    "source_security": 2,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "loaded/used in 2 production handoffs/reports",
+    "completeness": "147-line SKILL.md, no helper scripts/examples",
+    "source_security": "security audit 19 Nov: PASS",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": false,
+   "rating_reason": "مستخدمة فعلاً في شغل الفريق، ملفاتها متوسطة، فحص الأمان ناجح.",
+   "badge": "",
+   "rank_in_category": 3
+  },
+  {
+   "id": "positioning-angles",
+   "category": "تسويق ومحتوى",
+   "name_ar": "زاوية البيع",
+   "makes": "يلقى الزاوية والعرض اللي يخلي المنتج يبيع.",
+   "example": "زاوية بيع لخدمة استشارات الذكاء",
+   "trigger": "شغّل مهارة positioning-angles عبر بوابة ask المجانية: زاوية بيع لخدمة استشارات الذكاء",
+   "alternatives": [],
+   "primary_ai": "بوابة ask المجانية",
+   "fallback_ai": "DeepSeek",
+   "review_ai": "GPT-6.3 Astra",
+   "rating": 4,
+   "rating_score": 7,
+   "rating_breakdown": {
+    "proven_use": 1,
+    "completeness": 2,
+    "source_security": 2,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "loaded in 1 production handoff/report",
+    "completeness": "442-line SKILL.md, 7 files, 0 scripts, 7 example refs",
+    "source_security": "PASS (hq02 re-run)",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": false,
+   "rating_reason": "استخدام محدود موثّق، ملفاتها كاملة، فحص الأمان ناجح.",
+   "badge": "",
+   "rank_in_category": 4
+  },
+  {
+   "id": "copywriting",
+   "category": "تسويق ومحتوى",
+   "name_ar": "كتابة نصوص البيع",
+   "makes": "نصوص صفحات وعناوين وأزرار تبيع.",
+   "example": "نص صفحة منتج للمبخرة",
+   "trigger": "شغّل مهارة copywriting عبر بوابة ask المجانية: نص صفحة منتج للمبخرة",
+   "alternatives": [],
+   "primary_ai": "بوابة ask المجانية",
+   "fallback_ai": "DeepSeek",
+   "review_ai": "Kimi 3.1",
+   "rating": 4,
+   "rating_score": 7,
+   "rating_breakdown": {
+    "proven_use": 1,
+    "completeness": 2,
+    "source_security": 2,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "loaded in 1 production handoff/report",
+    "completeness": "342-line SKILL.md, 5 files, 0 scripts, 4 example refs",
+    "source_security": "security audit 19 Nov: PASS",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": false,
+   "rating_reason": "استخدام محدود موثّق، ملفاتها كاملة، فحص الأمان ناجح.",
+   "badge": "",
+   "rank_in_category": 5
+  },
+  {
+   "id": "ig-reel",
+   "category": "تسويق ومحتوى",
+   "name_ar": "ريل إنستغرام",
+   "makes": "يكتب ريل من فكرة: الافتتاحية والنص المنطوق ونص الشاشة.",
+   "example": "ريل عن 3 أدوات ذكاء مجانية",
+   "trigger": "شغّل مهارة ig-reel عبر بوابة ask المجانية: ريل عن 3 أدوات ذكاء مجانية",
+   "alternatives": [
+    "ig-carousel",
+    "ig-caption",
+    "ig-story",
+    "ig-plan"
+   ],
+   "primary_ai": "بوابة ask المجانية",
+   "fallback_ai": "DeepSeek",
+   "review_ai": "Kimi 3.1",
+   "rating": 3,
+   "rating_score": 5,
+   "rating_breakdown": {
+    "proven_use": 0,
+    "completeness": 2,
+    "source_security": 1,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "no production-use record found (0 production files name it)",
+    "completeness": "147-line SKILL.md, 6 files, 2 scripts, 1 example refs",
+    "source_security": "team/own skill, no audit record found",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": true,
+   "rating_reason": "ما لها سجل استخدام بعد، ملفاتها كاملة، ما لها فحص أمان مسجّل أو فيه ملاحظة.",
+   "badge": "تجريبي",
+   "rank_in_category": 6
+  },
+  {
+   "id": "tiktok-strategist",
+   "category": "تسويق ومحتوى",
+   "name_ar": "خطة تيك توك",
+   "makes": "افتتاحيات 3 ثوانٍ وخطط For You وتكييف المقاطع.",
+   "example": "5 افتتاحيات لمقطع اليوم على محتوى مفيد",
+   "trigger": "شغّل مهارة tiktok-strategist عبر بوابة ask المجانية: 5 افتتاحيات لمقطع اليوم على محتوى مفيد",
+   "alternatives": [],
+   "primary_ai": "بوابة ask المجانية",
+   "fallback_ai": "DeepSeek",
+   "review_ai": "Kimi 3.1",
+   "rating": 3,
+   "rating_score": 4,
+   "rating_breakdown": {
+    "proven_use": 0,
+    "completeness": 1,
+    "source_security": 1,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "no production-use record found (0 production files name it)",
+    "completeness": "135-line SKILL.md, no helper scripts/examples",
+    "source_security": "known open licence source (MIT), no audit record found",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": true,
+   "rating_reason": "ما لها سجل استخدام بعد، ملفاتها متوسطة، ما لها فحص أمان مسجّل أو فيه ملاحظة.",
+   "badge": "تجريبي",
+   "rank_in_category": 7
+  },
+  {
+   "id": "video-content-strategist",
+   "category": "تسويق ومحتوى",
+   "name_ar": "سكربت وخطة فيديو",
+   "makes": "سكربتات يوتيوب وسيو وخطط المقاطع القصيرة.",
+   "example": "سكربت دقيقة عن GPT-6.3 Astra",
+   "trigger": "شغّل مهارة video-content-strategist عبر بوابة ask المجانية: سكربت دقيقة عن GPT-6.3 Astra",
+   "alternatives": [
+    "video-optimization-specialist"
+   ],
+   "primary_ai": "بوابة ask المجانية",
+   "fallback_ai": "DeepSeek",
+   "review_ai": "Kimi 3.1",
+   "rating": 3,
+   "rating_score": 4,
+   "rating_breakdown": {
+    "proven_use": 0,
+    "completeness": 1,
+    "source_security": 1,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "no production-use record found (1 production files name it)",
+    "completeness": "235-line SKILL.md, no helper scripts/examples",
+    "source_security": "team/own skill, no audit record found",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": true,
+   "rating_reason": "ما لها سجل استخدام بعد، ملفاتها متوسطة، ما لها فحص أمان مسجّل أو فيه ملاحظة.",
+   "badge": "تجريبي",
+   "rank_in_category": 8
+  },
+  {
+   "id": "product-idea-to-ad-campaign",
+   "category": "تسويق ومحتوى",
+   "name_ar": "فكرة منتج إلى حملة",
+   "makes": "يحوّل فكرة منتج أو منتج مورّد إلى حملة إعلانية كاملة.",
+   "example": "حملة لمنتج مبخرة ذكية للمتجر",
+   "trigger": "شغّل مهارة product-idea-to-ad-campaign عبر Claude Code: حملة لمنتج مبخرة ذكية للمتجر",
+   "alternatives": [
+    "ad-creative"
+   ],
+   "primary_ai": "Claude Code",
+   "fallback_ai": "Amazon Ergo",
+   "review_ai": "Gemini",
+   "rating": 3,
+   "rating_score": 4,
+   "rating_breakdown": {
+    "proven_use": 0,
+    "completeness": 0,
+    "source_security": 2,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "no production-use record found (0 production files name it)",
+    "completeness": "short SKILL.md (43 lines), no helper scripts/examples",
+    "source_security": "auditor PASS",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": true,
+   "rating_reason": "ما لها سجل استخدام بعد، ملفها قصير بلا أمثلة، فحص الأمان ناجح.",
+   "badge": "تجريبي",
+   "rank_in_category": 9
+  },
+  {
+   "id": "photo-to-3d-viewer",
+   "category": "3D وتصميم",
+   "name_ar": "صورة إلى عارض 3D",
+   "makes": "يحوّل صورة منتج أو غرض واضح إلى عارض ثلاثي الأبعاد تدوّره في صفحة ويب.",
+   "example": "عارض 3D لهذي الساعة لصفحة المتجر",
+   "trigger": "شغّل مهارة photo-to-3d-viewer عبر Gemini: عارض 3D لهذي الساعة لصفحة المتجر",
+   "alternatives": [],
+   "primary_ai": "Gemini",
+   "fallback_ai": "Claude Code",
+   "review_ai": "Gemini",
+   "rating": 3,
+   "rating_score": 5,
+   "rating_breakdown": {
+    "proven_use": 1,
+    "completeness": 0,
+    "source_security": 2,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "changelog 14 Dec: installed and tested (lamp viewer in headless Chrome), no production use yet",
+    "completeness": "short SKILL.md (43 lines), no helper scripts/examples",
+    "source_security": "auditor PASS",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": false,
+   "rating_reason": "استخدام محدود موثّق، ملفها قصير بلا أمثلة، فحص الأمان ناجح.",
+   "badge": "⭐ الأفضل",
+   "rank_in_category": 1
+  },
+  {
+   "id": "banner-design",
+   "category": "3D وتصميم",
+   "name_ar": "تصميم بانر",
+   "makes": "بانرات لوسائل التواصل والإعلانات وواجهات المواقع بأكثر من اتجاه فني.",
+   "example": "بانر تخفيضات اليوم الوطني للمتجر",
+   "trigger": "شغّل مهارة banner-design عبر Gemini: بانر تخفيضات اليوم الوطني للمتجر",
+   "alternatives": [
+    "canvas-design"
+   ],
+   "primary_ai": "Gemini",
+   "fallback_ai": "Claude Code",
+   "review_ai": "Gemini",
+   "rating": 3,
+   "rating_score": 5,
+   "rating_breakdown": {
+    "proven_use": 0,
+    "completeness": 2,
+    "source_security": 1,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "no production-use record found (1 production files name it)",
+    "completeness": "147-line SKILL.md, 3 files, 0 scripts, 2 example refs",
+    "source_security": "known open licence source (MIT), no audit record found",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": true,
+   "rating_reason": "ما لها سجل استخدام بعد، ملفاتها كاملة، ما لها فحص أمان مسجّل أو فيه ملاحظة.",
+   "badge": "تجريبي",
+   "rank_in_category": 2
+  },
+  {
+   "id": "inkworks",
+   "category": "3D وتصميم",
+   "name_ar": "شرح 3D: كيف يعمل",
+   "makes": "صفحة تفاعلية ثلاثية الأبعاد تشرح طريقة عمل آلة أو جهاز بأجزاء مرقّمة.",
+   "example": "كيف يشتغل محرك السيارة، صفحة 3D بالعربي",
+   "trigger": "شغّل مهارة inkworks عبر Claude Code: كيف يشتغل محرك السيارة، صفحة 3D بالعربي",
+   "alternatives": [],
+   "primary_ai": "Claude Code",
+   "fallback_ai": "Amazon Ergo",
+   "review_ai": "Gemini",
+   "rating": 3,
+   "rating_score": 5,
+   "rating_breakdown": {
+    "proven_use": 0,
+    "completeness": 2,
+    "source_security": 1,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "no production-use record found (0 production files name it)",
+    "completeness": "60-line SKILL.md, 26 files, 16 scripts, 5 example refs",
+    "source_security": "known open licence source (MIT), no audit record found",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": true,
+   "rating_reason": "ما لها سجل استخدام بعد، ملفاتها كاملة، ما لها فحص أمان مسجّل أو فيه ملاحظة.",
+   "badge": "تجريبي",
+   "rank_in_category": 3
+  },
+  {
+   "id": "papercraft",
+   "category": "3D وتصميم",
+   "name_ar": "عالم من ورق",
+   "makes": "لعبة أو مشهد أو فيديو بأسلوب كتاب الورق المنبثق (pop-up).",
+   "example": "فيديو عمودي لقرية تراثية من ورق",
+   "trigger": "شغّل مهارة papercraft عبر Claude Code: فيديو عمودي لقرية تراثية من ورق",
+   "alternatives": [],
+   "primary_ai": "Claude Code",
+   "fallback_ai": "Amazon Ergo",
+   "review_ai": "Gemini",
+   "rating": 3,
+   "rating_score": 5,
+   "rating_breakdown": {
+    "proven_use": 0,
+    "completeness": 2,
+    "source_security": 1,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "no production-use record found (1 production files name it)",
+    "completeness": "361-line SKILL.md, 67 files, 18 scripts, 27 example refs",
+    "source_security": "known open licence source (MIT), no audit record found",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": true,
+   "rating_reason": "ما لها سجل استخدام بعد، ملفاتها كاملة، ما لها فحص أمان مسجّل أو فيه ملاحظة.",
+   "badge": "تجريبي",
+   "rank_in_category": 4
+  },
+  {
+   "id": "generate-icons",
+   "category": "3D وتصميم",
+   "name_ar": "مكتبة أيقونات",
+   "makes": "يولّد مجموعة أيقونات أصلية تطابق تصميم مشروعك.",
+   "example": "أيقونات لتطبيق صلاتي",
+   "trigger": "شغّل مهارة generate-icons عبر Claude Code: أيقونات لتطبيق صلاتي",
+   "alternatives": [],
+   "primary_ai": "Claude Code",
+   "fallback_ai": "Amazon Ergo",
+   "review_ai": "Gemini",
+   "rating": 3,
+   "rating_score": 5,
+   "rating_breakdown": {
+    "proven_use": 0,
+    "completeness": 2,
+    "source_security": 1,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "no production-use record found (0 production files name it)",
+    "completeness": "206-line SKILL.md, 110 files, 8 scripts, 90 example refs",
+    "source_security": "known open licence source (MIT), no audit record found",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": true,
+   "rating_reason": "ما لها سجل استخدام بعد، ملفاتها كاملة، ما لها فحص أمان مسجّل أو فيه ملاحظة.",
+   "badge": "تجريبي",
+   "rank_in_category": 5
+  },
+  {
+   "id": "uiux-design",
+   "category": "3D وتصميم",
+   "name_ar": "هوية وشعار",
+   "makes": "هوية بصرية كاملة: ألوان وخطوط وتوليد شعار.",
+   "example": "هوية لمتجر عطور أونلاين",
+   "trigger": "شغّل مهارة uiux-design عبر Gemini: هوية لمتجر عطور أونلاين",
+   "alternatives": [
+    "uiux-brand"
+   ],
+   "primary_ai": "Gemini",
+   "fallback_ai": "Claude Code",
+   "review_ai": "Gemini",
+   "rating": 3,
+   "rating_score": 5,
+   "rating_breakdown": {
+    "proven_use": 0,
+    "completeness": 2,
+    "source_security": 1,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "no production-use record found (1 production files name it)",
+    "completeness": "348-line SKILL.md, 37 files, 9 scripts, 18 example refs",
+    "source_security": "known open licence source (MIT), no audit record found",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": true,
+   "rating_reason": "ما لها سجل استخدام بعد، ملفاتها كاملة، ما لها فحص أمان مسجّل أو فيه ملاحظة.",
+   "badge": "تجريبي",
+   "rank_in_category": 6
+  },
+  {
+   "id": "image-prompt-engineer",
+   "category": "3D وتصميم",
+   "name_ar": "أوامر الصور",
+   "makes": "يكتب أوامر تصوير احترافية لتوليد صور الغلاف والمنتجات والمصغّرات.",
+   "example": "أمر لصورة منتج عطر بإضاءة فاخرة",
+   "trigger": "شغّل مهارة image-prompt-engineer عبر Gemini: أمر لصورة منتج عطر بإضاءة فاخرة",
+   "alternatives": [],
+   "primary_ai": "Gemini",
+   "fallback_ai": "بوابة ask المجانية",
+   "review_ai": "Kimi 3.1",
+   "rating": 3,
+   "rating_score": 4,
+   "rating_breakdown": {
+    "proven_use": 0,
+    "completeness": 1,
+    "source_security": 1,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "no production-use record found (0 production files name it)",
+    "completeness": "246-line SKILL.md, no helper scripts/examples",
+    "source_security": "known open licence source (MIT), no audit record found",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": true,
+   "rating_reason": "ما لها سجل استخدام بعد، ملفاتها متوسطة، ما لها فحص أمان مسجّل أو فيه ملاحظة.",
+   "badge": "تجريبي",
+   "rank_in_category": 7
+  },
+  {
+   "id": "device-frames",
+   "category": "3D وتصميم",
+   "name_ar": "لقطات داخل أجهزة",
+   "makes": "يضع لقطات التطبيق أو الموقع داخل إطار جوال أو لابتوب للعرض.",
+   "example": "حط شاشات فاهم داخل جوال S26",
+   "trigger": "شغّل مهارة device-frames عبر Claude Code: حط شاشات فاهم داخل جوال S26",
+   "alternatives": [
+    "photographing-software"
+   ],
+   "primary_ai": "Claude Code",
+   "fallback_ai": "Amazon Ergo",
+   "review_ai": "Gemini",
+   "rating": 3,
+   "rating_score": 4,
+   "rating_breakdown": {
+    "proven_use": 0,
+    "completeness": 1,
+    "source_security": 1,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "no production-use record found (0 production files name it)",
+    "completeness": "228-line SKILL.md, no helper scripts/examples",
+    "source_security": "known open licence source (MIT), no audit record found",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": true,
+   "rating_reason": "ما لها سجل استخدام بعد، ملفاتها متوسطة، ما لها فحص أمان مسجّل أو فيه ملاحظة.",
+   "badge": "تجريبي",
+   "rank_in_category": 8
+  },
+  {
+   "id": "blender-workflow-recipes",
+   "category": "3D وتصميم",
+   "name_ar": "وصفات Blender الكاملة",
+   "makes": "خطوات كاملة لبناء أصل 3D من البداية للتصدير مع فحوصات الجودة (يربط 30 مهارة blender-*).",
+   "example": "أصل كرسي مجلس إماراتي جاهز للعبة",
+   "trigger": "شغّل مهارة blender-workflow-recipes عبر Claude Code: أصل كرسي مجلس إماراتي جاهز للعبة",
+   "alternatives": [
+    "blender-hardsurface-modeling",
+    "blender-sculpting",
+    "blender-export-pipelines"
+   ],
+   "primary_ai": "Claude Code",
+   "fallback_ai": "Amazon Ergo",
+   "review_ai": "Gemini",
+   "rating": 3,
+   "rating_score": 4,
+   "rating_breakdown": {
+    "proven_use": 0,
+    "completeness": 1,
+    "source_security": 1,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "no production-use record found (0 production files name it)",
+    "completeness": "75-line SKILL.md, no helper scripts/examples",
+    "source_security": "team/own skill, no audit record found",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": true,
+   "rating_reason": "ما لها سجل استخدام بعد، ملفاتها متوسطة، ما لها فحص أمان مسجّل أو فيه ملاحظة.",
+   "badge": "تجريبي",
+   "rank_in_category": 9
+  },
+  {
+   "id": "rgb-mocap",
+   "category": "3D وتصميم",
+   "name_ar": "التقاط الحركة من فيديو",
+   "makes": "يستخرج حركة شخص من فيديو عادي ويركّبها على شخصية في Blender.",
+   "example": "خذ الحركة من هذا الفيديو لشخصية حزاوي",
+   "trigger": "شغّل مهارة rgb-mocap عبر Claude Code: خذ الحركة من هذا الفيديو لشخصية حزاوي",
+   "alternatives": [],
+   "primary_ai": "Claude Code",
+   "fallback_ai": "Amazon Ergo",
+   "review_ai": "Gemini",
+   "rating": 2,
+   "rating_score": 3,
+   "rating_breakdown": {
+    "proven_use": 0,
+    "completeness": 0,
+    "source_security": 1,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "no production-use record found (1 production files name it)",
+    "completeness": "short SKILL.md (30 lines), no helper scripts/examples",
+    "source_security": "team/own skill, no audit record found",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": true,
+   "rating_reason": "ما لها سجل استخدام بعد، ملفها قصير بلا أمثلة، ما لها فحص أمان مسجّل أو فيه ملاحظة.",
+   "badge": "تجريبي",
+   "rank_in_category": 10
+  },
+  {
+   "id": "blender-headless-render",
+   "category": "3D وتصميم",
+   "name_ar": "لقطة Blender جاهزة",
+   "makes": "يخطط ويرندر مشهد Blender: لقطات منتجات، دوران 360، أصول ألعاب.",
+   "example": "رندر دوران 360 لكوب القهوة بخلفية بيضاء",
+   "trigger": "شغّل مهارة blender-headless-render عبر Claude Code: رندر دوران 360 لكوب القهوة بخلفية بيضاء",
+   "alternatives": [
+    "blender-rendering",
+    "blender-lighting-lookdev"
+   ],
+   "primary_ai": "Claude Code",
+   "fallback_ai": "Amazon Ergo",
+   "review_ai": "Gemini",
+   "rating": 2,
+   "rating_score": 3,
+   "rating_breakdown": {
+    "proven_use": 0,
+    "completeness": 0,
+    "source_security": 1,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "no production-use record found (1 production files name it)",
+    "completeness": "short SKILL.md (28 lines), no helper scripts/examples",
+    "source_security": "team/own skill, no audit record found",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": true,
+   "rating_reason": "ما لها سجل استخدام بعد، ملفها قصير بلا أمثلة، ما لها فحص أمان مسجّل أو فيه ملاحظة.",
+   "badge": "تجريبي",
+   "rank_in_category": 11
+  },
+  {
+   "id": "islamic-source-verification",
+   "category": "كتب ومستندات",
+   "name_ar": "تحقق المصادر الشرعية",
+   "makes": "يتحقق من الآيات والأحاديث والأدعية في أي محتوى قبل النشر.",
+   "example": "راجع أحاديث فصل الكتاب",
+   "trigger": "شغّل مهارة islamic-source-verification عبر GPT-6.3 Astra: راجع أحاديث فصل الكتاب",
+   "alternatives": [
+    "quran-hadith-quote-auditor"
+   ],
+   "primary_ai": "GPT-6.3 Astra",
+   "fallback_ai": "Claude Code",
+   "review_ai": "Kimi 3.1",
+   "rating": 4,
+   "rating_score": 7,
+   "rating_breakdown": {
+    "proven_use": 2,
+    "completeness": 1,
+    "source_security": 2,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "books/ramadan-planner-2027 HQ41 review names it as the verification method; loaded in 2 handoffs",
+    "completeness": "108-line SKILL.md, no helper scripts/examples",
+    "source_security": "security audit 19 Nov: PASS",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": false,
+   "rating_reason": "مستخدمة فعلاً في شغل الفريق، ملفاتها متوسطة، فحص الأمان ناجح.",
+   "badge": "⭐ الأفضل",
+   "rank_in_category": 1
+  },
+  {
+   "id": "docx",
+   "category": "كتب ومستندات",
+   "name_ar": "مستند Word",
+   "makes": "ينشئ ويعدّل ملفات Word.",
+   "example": "مستند Word لعرض خدمات HMK",
+   "trigger": "شغّل مهارة docx عبر Claude Code: مستند Word لعرض خدمات HMK",
+   "alternatives": [],
+   "primary_ai": "Claude Code",
+   "fallback_ai": "Amazon Ergo",
+   "review_ai": "GPT-6.3 Astra",
+   "rating": 4,
+   "rating_score": 7,
+   "rating_breakdown": {
+    "proven_use": 1,
+    "completeness": 2,
+    "source_security": 2,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "named in 5 production files (handoffs/reports/books), no explicit run record",
+    "completeness": "95-line SKILL.md, 61 files, 15 scripts, 6 example refs",
+    "source_security": "security audit 19 Nov: PASS",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": false,
+   "rating_reason": "استخدام محدود موثّق، ملفاتها كاملة، فحص الأمان ناجح.",
+   "badge": "",
+   "rank_in_category": 2
+  },
+  {
+   "id": "pdf",
+   "category": "كتب ومستندات",
+   "name_ar": "ملفات PDF",
+   "makes": "ينشئ ويقرأ ويدمج ويعبّئ ملفات PDF.",
+   "example": "حوّل الكتاب إلى PDF جاهز للبيع",
+   "trigger": "شغّل مهارة pdf عبر Claude Code: حوّل الكتاب إلى PDF جاهز للبيع",
+   "alternatives": [],
+   "primary_ai": "Claude Code",
+   "fallback_ai": "Amazon Ergo",
+   "review_ai": "GPT-6.3 Astra",
+   "rating": 4,
+   "rating_score": 7,
+   "rating_breakdown": {
+    "proven_use": 1,
+    "completeness": 2,
+    "source_security": 2,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "named in 60 production files (handoffs/reports/books), no explicit run record",
+    "completeness": "317-line SKILL.md, 12 files, 8 scripts, 2 example refs",
+    "source_security": "security audit 19 Nov: PASS",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": false,
+   "rating_reason": "استخدام محدود موثّق، ملفاتها كاملة، فحص الأمان ناجح.",
+   "badge": "",
+   "rank_in_category": 3
+  },
+  {
+   "id": "contract-and-proposal-writer",
+   "category": "كتب ومستندات",
+   "name_ar": "عقد أو عرض سعر",
+   "makes": "يكتب عقد عمل حر أو عرض سعر أو اتفاقية سرية.",
+   "example": "عرض سعر لبناء تطبيق لعميل",
+   "trigger": "شغّل مهارة contract-and-proposal-writer عبر Claude Code: عرض سعر لبناء تطبيق لعميل",
+   "alternatives": [],
+   "primary_ai": "Claude Code",
+   "fallback_ai": "Amazon Ergo",
+   "review_ai": "GPT-6.3 Astra",
+   "rating": 4,
+   "rating_score": 6,
+   "rating_breakdown": {
+    "proven_use": 2,
+    "completeness": 1,
+    "source_security": 2,
+    "fit": 1
+   },
+   "evidence": {
+    "proven_use": "loaded/used in 4 production handoffs/reports",
+    "completeness": "426-line SKILL.md, no helper scripts/examples",
+    "source_security": "security audit 19 Nov: PASS",
+    "fit": "supporting / occasional for HMK production"
+   },
+   "never_used": false,
+   "rating_reason": "مستخدمة فعلاً في شغل الفريق، ملفاتها متوسطة، فحص الأمان ناجح.",
+   "badge": "",
+   "rank_in_category": 4
+  },
+  {
+   "id": "xlsx",
+   "category": "كتب ومستندات",
+   "name_ar": "جدول Excel",
+   "makes": "ينشئ ويحلل ملفات Excel.",
+   "example": "جدول أرباح المتجر الشهرية",
+   "trigger": "شغّل مهارة xlsx عبر Claude Code: جدول أرباح المتجر الشهرية",
+   "alternatives": [],
+   "primary_ai": "Claude Code",
+   "fallback_ai": "Amazon Ergo",
+   "review_ai": "GPT-6.3 Astra",
+   "rating": 4,
+   "rating_score": 6,
+   "rating_breakdown": {
+    "proven_use": 1,
+    "completeness": 2,
+    "source_security": 1,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "named in 10 production files (handoffs/reports/books), no explicit run record",
+    "completeness": "107-line SKILL.md, 54 files, 12 scripts, 2 example refs",
+    "source_security": "WARN, 1 high flag reviewed as benign (base64 of uploaded xlsx)",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": false,
+   "rating_reason": "استخدام محدود موثّق، ملفاتها كاملة، ما لها فحص أمان مسجّل أو فيه ملاحظة.",
+   "badge": "",
+   "rank_in_category": 5
+  },
+  {
+   "id": "pptx",
+   "category": "كتب ومستندات",
+   "name_ar": "عرض تقديمي",
+   "makes": "ينشئ ويعدّل عروض PowerPoint.",
+   "example": "عرض 10 شرائح عن خدماتنا",
+   "trigger": "شغّل مهارة pptx عبر Claude Code: عرض 10 شرائح عن خدماتنا",
+   "alternatives": [],
+   "primary_ai": "Claude Code",
+   "fallback_ai": "Amazon Ergo",
+   "review_ai": "Gemini",
+   "rating": 4,
+   "rating_score": 6,
+   "rating_breakdown": {
+    "proven_use": 0,
+    "completeness": 2,
+    "source_security": 2,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "no production-use record found (0 production files name it)",
+    "completeness": "274-line SKILL.md, 58 files, 17 scripts, 1 example refs",
+    "source_security": "security audit 19 Nov: PASS",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": true,
+   "rating_reason": "ما لها سجل استخدام بعد، ملفاتها كاملة، فحص الأمان ناجح.",
+   "badge": "تجريبي",
+   "rank_in_category": 6
+  },
+  {
+   "id": "book-co-author",
+   "category": "كتب ومستندات",
+   "name_ar": "تأليف كتاب",
+   "makes": "يحوّل الملاحظات والأفكار إلى فصول كتاب منظمة.",
+   "example": "فصل أول لكتاب عن الذكاء للمبتدئين",
+   "trigger": "شغّل مهارة book-co-author عبر Claude Code: فصل أول لكتاب عن الذكاء للمبتدئين",
+   "alternatives": [],
+   "primary_ai": "Claude Code",
+   "fallback_ai": "Amazon Ergo",
+   "review_ai": "Kimi 3.1",
+   "rating": 3,
+   "rating_score": 4,
+   "rating_breakdown": {
+    "proven_use": 0,
+    "completeness": 1,
+    "source_security": 1,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "no production-use record found (1 production files name it)",
+    "completeness": "120-line SKILL.md, no helper scripts/examples",
+    "source_security": "known open licence source (MIT), no audit record found",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": true,
+   "rating_reason": "ما لها سجل استخدام بعد، ملفاتها متوسطة، ما لها فحص أمان مسجّل أو فيه ملاحظة.",
+   "badge": "تجريبي",
+   "rank_in_category": 7
+  },
+  {
+   "id": "deepread",
+   "category": "تعليم ودراسة",
+   "name_ar": "قراءة عميقة",
+   "makes": "يقرأ كتاباً أو مقالاً أو ملف PDF بعمق ويستخرج الأفكار والأدلة.",
+   "example": "اقرأ هذا الكتاب وطلّع أهم 10 أفكار",
+   "trigger": "شغّل مهارة deepread عبر Amazon Ergo: اقرأ هذا الكتاب وطلّع أهم 10 أفكار",
+   "alternatives": [],
+   "primary_ai": "Amazon Ergo",
+   "fallback_ai": "Gemini",
+   "review_ai": "GPT-6.3 Astra",
+   "rating": 4,
+   "rating_score": 6,
+   "rating_breakdown": {
+    "proven_use": 1,
+    "completeness": 2,
+    "source_security": 1,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "named in 5 production files (handoffs/reports/books), no explicit run record",
+    "completeness": "173-line SKILL.md, 3 files, 0 scripts, 3 example refs",
+    "source_security": "team/own skill, no audit record found",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": false,
+   "rating_reason": "استخدام محدود موثّق، ملفاتها كاملة، ما لها فحص أمان مسجّل أو فيه ملاحظة.",
+   "badge": "⭐ الأفضل",
+   "rank_in_category": 1
+  },
+  {
+   "id": "diagram-design",
+   "category": "تعليم ودراسة",
+   "name_ar": "مخططات وشروحات",
+   "makes": "مخططات انسيابية وتسلسلية وبيانية واضحة للشرح والتوثيق.",
+   "example": "مخطط يشرح كيف يشتغل الإنترنت",
+   "trigger": "شغّل مهارة diagram-design عبر Claude Code: مخطط يشرح كيف يشتغل الإنترنت",
+   "alternatives": [
+    "archify",
+    "markdown-mermaid-writing"
+   ],
+   "primary_ai": "Claude Code",
+   "fallback_ai": "Amazon Ergo",
+   "review_ai": "Gemini",
+   "rating": 4,
+   "rating_score": 6,
+   "rating_breakdown": {
+    "proven_use": 1,
+    "completeness": 2,
+    "source_security": 1,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "loaded in 1 production handoff/report",
+    "completeness": "385-line SKILL.md, 321 files, 8 scripts, 311 example refs",
+    "source_security": "machine FAIL at drawio_extract.py (hq02)",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": false,
+   "rating_reason": "استخدام محدود موثّق، ملفاتها كاملة، ما لها فحص أمان مسجّل أو فيه ملاحظة.",
+   "badge": "",
+   "rank_in_category": 2
+  },
+  {
+   "id": "teach",
+   "category": "تعليم ودراسة",
+   "name_ar": "معلّم شخصي",
+   "makes": "يعلّمك أي موضوع على عدة جلسات بدروس تفاعلية وملخصات ومراجع.",
+   "example": "علّمني أساسيات Blender خطوة خطوة",
+   "trigger": "شغّل مهارة teach عبر Claude Code: علّمني أساسيات Blender خطوة خطوة",
+   "alternatives": [
+    "mattpocock-teach"
+   ],
+   "primary_ai": "Claude Code",
+   "fallback_ai": "بوابة ask المجانية",
+   "review_ai": "Kimi 3.1",
+   "rating": 4,
+   "rating_score": 6,
+   "rating_breakdown": {
+    "proven_use": 0,
+    "completeness": 2,
+    "source_security": 2,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "no production-use record found (2 production files name it)",
+    "completeness": "140-line SKILL.md, 6 files, 0 scripts, 0 example refs",
+    "source_security": "skill_security_auditor PASS (MIT, Matt Pocock)",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": true,
+   "rating_reason": "ما لها سجل استخدام بعد، ملفاتها كاملة، فحص الأمان ناجح.",
+   "badge": "تجريبي",
+   "rank_in_category": 3
+  },
+  {
+   "id": "litreview",
+   "category": "تعليم ودراسة",
+   "name_ar": "مراجعة أدبيات",
+   "makes": "يخطط ويكتب مراجعة أبحاث لموضوع دراسي أو بحثي.",
+   "example": "مراجعة أبحاث عن الذكاء الاصطناعي في التعليم",
+   "trigger": "شغّل مهارة litreview عبر Amazon Ergo: مراجعة أبحاث عن الذكاء الاصطناعي في التعليم",
+   "alternatives": [],
+   "primary_ai": "Amazon Ergo",
+   "fallback_ai": "Gemini",
+   "review_ai": "GPT-6.3 Astra",
+   "rating": 3,
+   "rating_score": 5,
+   "rating_breakdown": {
+    "proven_use": 0,
+    "completeness": 2,
+    "source_security": 2,
+    "fit": 1
+   },
+   "evidence": {
+    "proven_use": "no production-use record found (2 production files name it)",
+    "completeness": "287-line SKILL.md, 9 files, 4 scripts, 4 example refs",
+    "source_security": "security audit 19 Nov: PASS",
+    "fit": "supporting / occasional for HMK production"
+   },
+   "never_used": true,
+   "rating_reason": "ما لها سجل استخدام بعد، ملفاتها كاملة، فحص الأمان ناجح.",
+   "badge": "تجريبي",
+   "rank_in_category": 4
+  },
+  {
+   "id": "slideshow",
+   "category": "تعليم ودراسة",
+   "name_ar": "عرض شرائح متحرك",
+   "makes": "عرض شرائح متحرك بـ HyperFrames للدروس والشرح.",
+   "example": "عرض عن دورة الماء لطلاب الصف الرابع",
+   "trigger": "شغّل مهارة slideshow عبر Claude Code: عرض عن دورة الماء لطلاب الصف الرابع",
+   "alternatives": [],
+   "primary_ai": "Claude Code",
+   "fallback_ai": "Amazon Ergo",
+   "review_ai": "Gemini",
+   "rating": 3,
+   "rating_score": 4,
+   "rating_breakdown": {
+    "proven_use": 0,
+    "completeness": 1,
+    "source_security": 1,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "no production-use record found (0 production files name it)",
+    "completeness": "64-line SKILL.md, no helper scripts/examples",
+    "source_security": "team/own skill, no audit record found",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": true,
+   "rating_reason": "ما لها سجل استخدام بعد، ملفاتها متوسطة، ما لها فحص أمان مسجّل أو فيه ملاحظة.",
+   "badge": "تجريبي",
+   "rank_in_category": 5
+  },
+  {
+   "id": "stock-analysis",
+   "category": "أبحاث وتحليل",
+   "name_ar": "تحليل سهم",
+   "makes": "يحلل سهماً أو شركة مدرجة ببيانات موثقة.",
+   "example": "حلّل سهم إعمار",
+   "trigger": "شغّل مهارة stock-analysis عبر Amazon Ergo: حلّل سهم إعمار",
+   "alternatives": [],
+   "primary_ai": "Amazon Ergo",
+   "fallback_ai": "DeepSeek",
+   "review_ai": "GPT-6.3 Astra",
+   "rating": 4,
+   "rating_score": 6,
+   "rating_breakdown": {
+    "proven_use": 1,
+    "completeness": 2,
+    "source_security": 2,
+    "fit": 1
+   },
+   "evidence": {
+    "proven_use": "named in 3 production files (handoffs/reports/books), no explicit run record",
+    "completeness": "324-line SKILL.md, 56 files, 5 scripts, 49 example refs",
+    "source_security": "security audit 19 Nov: PASS",
+    "fit": "supporting / occasional for HMK production"
+   },
+   "never_used": false,
+   "rating_reason": "استخدام محدود موثّق، ملفاتها كاملة، فحص الأمان ناجح.",
+   "badge": "⭐ الأفضل",
+   "rank_in_category": 1
+  },
+  {
+   "id": "market-research",
+   "category": "أبحاث وتحليل",
+   "name_ar": "حجم السوق",
+   "makes": "حجم السوق وتقسيم الشرائح وتقييمها.",
+   "example": "حجم سوق الألعاب التعليمية في الإمارات",
+   "trigger": "شغّل مهارة market-research عبر Amazon Ergo: حجم سوق الألعاب التعليمية في الإمارات",
+   "alternatives": [],
+   "primary_ai": "Amazon Ergo",
+   "fallback_ai": "DeepSeek",
+   "review_ai": "GPT-6.3 Astra",
+   "rating": 4,
+   "rating_score": 6,
+   "rating_breakdown": {
+    "proven_use": 1,
+    "completeness": 2,
+    "source_security": 2,
+    "fit": 1
+   },
+   "evidence": {
+    "proven_use": "loaded in 1 production handoff/report",
+    "completeness": "150-line SKILL.md, 12 files, 6 scripts, 5 example refs",
+    "source_security": "security audit 19 Nov: PASS",
+    "fit": "supporting / occasional for HMK production"
+   },
+   "never_used": false,
+   "rating_reason": "استخدام محدود موثّق، ملفاتها كاملة، فحص الأمان ناجح.",
+   "badge": "",
+   "rank_in_category": 2
+  },
+  {
+   "id": "dossier",
+   "category": "أبحاث وتحليل",
+   "name_ar": "ملف عن جهة أو شخص",
+   "makes": "ملف تحضيري عن شركة أو شخص أو جهة قبل اجتماع.",
+   "example": "ملف عن شركة Printify",
+   "trigger": "شغّل مهارة dossier عبر Amazon Ergo: ملف عن شركة Printify",
+   "alternatives": [],
+   "primary_ai": "Amazon Ergo",
+   "fallback_ai": "Gemini",
+   "review_ai": "GPT-6.3 Astra",
+   "rating": 3,
+   "rating_score": 5,
+   "rating_breakdown": {
+    "proven_use": 1,
+    "completeness": 2,
+    "source_security": 1,
+    "fit": 1
+   },
+   "evidence": {
+    "proven_use": "named in 5 production files (handoffs/reports/books), no explicit run record",
+    "completeness": "337-line SKILL.md, 4 files, 0 scripts, 4 example refs",
+    "source_security": "known open licence source (MIT), no audit record found",
+    "fit": "supporting / occasional for HMK production"
+   },
+   "never_used": false,
+   "rating_reason": "استخدام محدود موثّق، ملفاتها كاملة، ما لها فحص أمان مسجّل أو فيه ملاحظة.",
+   "badge": "",
+   "rank_in_category": 3
+  },
+  {
+   "id": "last30days-research",
+   "category": "أبحاث وتحليل",
+   "name_ar": "وش يقولون الحين",
+   "makes": "يبحث شو يقول الناس عن موضوع أو أداة آخر 30 يوم.",
+   "example": "شو يقولون عن Kimi 3.1 هالشهر",
+   "trigger": "شغّل مهارة last30days-research عبر Amazon Ergo: شو يقولون عن Kimi 3.1 هالشهر",
+   "alternatives": [],
+   "primary_ai": "Amazon Ergo",
+   "fallback_ai": "Gemini",
+   "review_ai": "GPT-6.3 Astra",
+   "rating": 3,
+   "rating_score": 5,
+   "rating_breakdown": {
+    "proven_use": 1,
+    "completeness": 1,
+    "source_security": 2,
+    "fit": 1
+   },
+   "evidence": {
+    "proven_use": "named in 9 production files (handoffs/reports/books), no explicit run record",
+    "completeness": "69-line SKILL.md, no helper scripts/examples",
+    "source_security": "staging AUDIT.md (MIT upstream, engine removed)",
+    "fit": "supporting / occasional for HMK production"
+   },
+   "never_used": false,
+   "rating_reason": "استخدام محدود موثّق، ملفاتها متوسطة، فحص الأمان ناجح.",
+   "badge": "",
+   "rank_in_category": 4
+  },
+  {
+   "id": "competitive-teardown",
+   "category": "أبحاث وتحليل",
+   "name_ar": "تفكيك منافس",
+   "makes": "تحليل منافس: أسعار ومراجعات وسيو وتجربة استخدام.",
+   "example": "حلّل أقوى متجر عطور منافس",
+   "trigger": "شغّل مهارة competitive-teardown عبر Amazon Ergo: حلّل أقوى متجر عطور منافس",
+   "alternatives": [
+    "competitor-profiling"
+   ],
+   "primary_ai": "Amazon Ergo",
+   "fallback_ai": "Gemini",
+   "review_ai": "GPT-6.3 Astra",
+   "rating": 3,
+   "rating_score": 5,
+   "rating_breakdown": {
+    "proven_use": 0,
+    "completeness": 2,
+    "source_security": 2,
+    "fit": 1
+   },
+   "evidence": {
+    "proven_use": "no production-use record found (2 production files name it)",
+    "completeness": "181-line SKILL.md, 7 files, 1 scripts, 5 example refs",
+    "source_security": "security audit 19 Nov: PASS",
+    "fit": "supporting / occasional for HMK production"
+   },
+   "never_used": true,
+   "rating_reason": "ما لها سجل استخدام بعد، ملفاتها كاملة، فحص الأمان ناجح.",
+   "badge": "تجريبي",
+   "rank_in_category": 5
+  },
+  {
+   "id": "deep-search-routing",
+   "category": "أبحاث وتحليل",
+   "name_ar": "بحث عميق",
+   "makes": "يختار أسرع محرك بحث مناسب ويتحقق من المصادر.",
+   "example": "ابحث عن شروط رخصة تاجر أبوظبي",
+   "trigger": "شغّل مهارة deep-search-routing عبر Amazon Ergo: ابحث عن شروط رخصة تاجر أبوظبي",
+   "alternatives": [],
+   "primary_ai": "Amazon Ergo",
+   "fallback_ai": "Gemini",
+   "review_ai": "GPT-6.3 Astra",
+   "rating": 2,
+   "rating_score": 3,
+   "rating_breakdown": {
+    "proven_use": 0,
+    "completeness": 0,
+    "source_security": 2,
+    "fit": 1
+   },
+   "evidence": {
+    "proven_use": "no production-use record found (0 production files name it)",
+    "completeness": "short SKILL.md (34 lines), no helper scripts/examples",
+    "source_security": "security auditor clean",
+    "fit": "supporting / occasional for HMK production"
+   },
+   "never_used": true,
+   "rating_reason": "ما لها سجل استخدام بعد، ملفها قصير بلا أمثلة، فحص الأمان ناجح.",
+   "badge": "تجريبي",
+   "rank_in_category": 6
+  },
+  {
+   "id": "data-visualization",
+   "category": "أبحاث وتحليل",
+   "name_ar": "رسوم بيانية",
+   "makes": "رسوم بيانية واضحة من بياناتك.",
+   "example": "رسم مبيعات المتجر آخر 3 أشهر",
+   "trigger": "شغّل مهارة data-visualization عبر Claude Code: رسم مبيعات المتجر آخر 3 أشهر",
+   "alternatives": [
+    "matplotlib"
+   ],
+   "primary_ai": "Claude Code",
+   "fallback_ai": "Amazon Ergo",
+   "review_ai": "Gemini",
+   "rating": 2,
+   "rating_score": 3,
+   "rating_breakdown": {
+    "proven_use": 0,
+    "completeness": 1,
+    "source_security": 1,
+    "fit": 1
+   },
+   "evidence": {
+    "proven_use": "no production-use record found (0 production files name it)",
+    "completeness": "309-line SKILL.md, no helper scripts/examples",
+    "source_security": "team/own skill, no audit record found",
+    "fit": "supporting / occasional for HMK production"
+   },
+   "never_used": true,
+   "rating_reason": "ما لها سجل استخدام بعد، ملفاتها متوسطة، ما لها فحص أمان مسجّل أو فيه ملاحظة.",
+   "badge": "تجريبي",
+   "rank_in_category": 7
+  },
+  {
+   "id": "office-hours",
+   "category": "أبحاث وتحليل",
+   "name_ar": "هل الفكرة تستاهل؟",
+   "makes": "يختبر فكرة تطبيق أو منتج قبل البناء.",
+   "example": "هل تطبيق ميزان العروض يستاهل؟",
+   "trigger": "شغّل مهارة office-hours عبر Claude Code: هل تطبيق ميزان العروض يستاهل؟",
+   "alternatives": [
+    "idea-refine"
+   ],
+   "primary_ai": "Claude Code",
+   "fallback_ai": "DeepSeek",
+   "review_ai": "GPT-6.3 Astra",
+   "rating": 2,
+   "rating_score": 3,
+   "rating_breakdown": {
+    "proven_use": 0,
+    "completeness": 0,
+    "source_security": 2,
+    "fit": 1
+   },
+   "evidence": {
+    "proven_use": "no production-use record found (0 production files name it)",
+    "completeness": "short SKILL.md (43 lines), no helper scripts/examples",
+    "source_security": "audited PASS",
+    "fit": "supporting / occasional for HMK production"
+   },
+   "never_used": true,
+   "rating_reason": "ما لها سجل استخدام بعد، ملفها قصير بلا أمثلة، فحص الأمان ناجح.",
+   "badge": "تجريبي",
+   "rank_in_category": 8
+  },
+  {
+   "id": "multi-ai-5-stage-relay",
+   "category": "أدوات الفريق",
+   "name_ar": "سلسلة الخمس مراحل",
+   "makes": "المراجعة الإلزامية لكل إنتاج عبر Claude ثم Astra ثم Gemini ثم Kimi/Ergo.",
+   "example": "مرّر مسودة مقطع اليوم على السلسلة",
+   "trigger": "شغّل مهارة multi-ai-5-stage-relay عبر Claude Code: مرّر مسودة مقطع اليوم على السلسلة",
+   "alternatives": [],
+   "primary_ai": "Claude Code",
+   "fallback_ai": "Amazon Ergo",
+   "review_ai": "GPT-6.3 Astra",
+   "rating": 4,
+   "rating_score": 6,
+   "rating_breakdown": {
+    "proven_use": 2,
+    "completeness": 0,
+    "source_security": 2,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "changelog: HMK 5-stage relay ran in the trend-tree pipeline, real run 13 Dec, relay gate PASS",
+    "completeness": "short SKILL.md (50 lines), no helper scripts/examples",
+    "source_security": "security auditor clean",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": false,
+   "rating_reason": "مستخدمة فعلاً في شغل الفريق، ملفها قصير بلا أمثلة، فحص الأمان ناجح.",
+   "badge": "⭐ الأفضل",
+   "rank_in_category": 1
+  },
+  {
+   "id": "skill-security-auditor",
+   "category": "أدوات الفريق",
+   "name_ar": "فحص أمان المهارة",
+   "makes": "يفحص أي مهارة خارجية قبل تثبيتها.",
+   "example": "افحص مهارة Anatomy",
+   "trigger": "شغّل مهارة skill-security-auditor عبر GPT-6.3 Astra: افحص مهارة Anatomy",
+   "alternatives": [],
+   "primary_ai": "GPT-6.3 Astra",
+   "fallback_ai": "Claude Code",
+   "review_ai": "Kimi 3.1",
+   "rating": 4,
+   "rating_score": 6,
+   "rating_breakdown": {
+    "proven_use": 1,
+    "completeness": 2,
+    "source_security": 2,
+    "fit": 1
+   },
+   "evidence": {
+    "proven_use": "named in 5 production files (handoffs/reports/books), no explicit run record",
+    "completeness": "169-line SKILL.md, 5 files, 1 scripts, 3 example refs",
+    "source_security": "security audit 19 Nov: PASS",
+    "fit": "supporting / occasional for HMK production"
+   },
+   "never_used": false,
+   "rating_reason": "استخدام محدود موثّق، ملفاتها كاملة، فحص الأمان ناجح.",
+   "badge": "",
+   "rank_in_category": 2
+  },
+  {
+   "id": "design-qa",
+   "category": "أدوات الفريق",
+   "name_ar": "فحص التصميم",
+   "makes": "فحص الشاشة أو الصفحة قبل اعتبارها جاهزة.",
+   "example": "افحص شاشة الدفع",
+   "trigger": "شغّل مهارة design-qa عبر Gemini: افحص شاشة الدفع",
+   "alternatives": [],
+   "primary_ai": "Gemini",
+   "fallback_ai": "Claude Code",
+   "review_ai": "Kimi 3.1",
+   "rating": 4,
+   "rating_score": 6,
+   "rating_breakdown": {
+    "proven_use": 1,
+    "completeness": 2,
+    "source_security": 1,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "loaded in 1 production handoff/report",
+    "completeness": "105-line SKILL.md, 8 files, 0 scripts, 7 example refs",
+    "source_security": "known open licence source (MIT), no audit record found",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": false,
+   "rating_reason": "استخدام محدود موثّق، ملفاتها كاملة، ما لها فحص أمان مسجّل أو فيه ملاحظة.",
+   "badge": "",
+   "rank_in_category": 3
+  },
+  {
+   "id": "deliverable-quality-bar",
+   "category": "أدوات الفريق",
+   "name_ar": "فحص الجودة النهائي",
+   "makes": "فحص أي تسليم قبل ما يوصلك.",
+   "example": "افحص صفحة الهبوط قبل التسليم",
+   "trigger": "شغّل مهارة deliverable-quality-bar عبر Kimi 3.1: افحص صفحة الهبوط قبل التسليم",
+   "alternatives": [],
+   "primary_ai": "Kimi 3.1",
+   "fallback_ai": "Amazon Ergo",
+   "review_ai": "GPT-6.3 Astra",
+   "rating": 3,
+   "rating_score": 5,
+   "rating_breakdown": {
+    "proven_use": 2,
+    "completeness": 0,
+    "source_security": 1,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "loaded/used in 9 production handoffs/reports",
+    "completeness": "short SKILL.md (35 lines), no helper scripts/examples",
+    "source_security": "team/own skill, no audit record found",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": false,
+   "rating_reason": "مستخدمة فعلاً في شغل الفريق، ملفها قصير بلا أمثلة، ما لها فحص أمان مسجّل أو فيه ملاحظة.",
+   "badge": "",
+   "rank_in_category": 4
+  },
+  {
+   "id": "arabic-ui-screen-test",
+   "category": "أدوات الفريق",
+   "name_ar": "فحص الشاشات العربية",
+   "makes": "يفحص اتجاه RTL والنصوص العربية في كل شاشة.",
+   "example": "افحص شاشات مصحفي بالعربي",
+   "trigger": "شغّل مهارة arabic-ui-screen-test عبر Gemini: افحص شاشات مصحفي بالعربي",
+   "alternatives": [],
+   "primary_ai": "Gemini",
+   "fallback_ai": "Claude Code",
+   "review_ai": "GPT-6.3 Astra",
+   "rating": 3,
+   "rating_score": 5,
+   "rating_breakdown": {
+    "proven_use": 1,
+    "completeness": 0,
+    "source_security": 2,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "loaded in 1 production handoff/report",
+    "completeness": "short SKILL.md (31 lines), no helper scripts/examples",
+    "source_security": "security audit 19 Nov: PASS",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": false,
+   "rating_reason": "استخدام محدود موثّق، ملفها قصير بلا أمثلة، فحص الأمان ناجح.",
+   "badge": "",
+   "rank_in_category": 5
+  },
+  {
+   "id": "skill-creator",
+   "category": "أدوات الفريق",
+   "name_ar": "صنع مهارة جديدة",
+   "makes": "ينشئ أو يحسّن مهارة ويقيس أداءها.",
+   "example": "اصنع مهارة لطريقة مونتاجنا",
+   "trigger": "شغّل مهارة skill-creator عبر Claude Code: اصنع مهارة لطريقة مونتاجنا",
+   "alternatives": [],
+   "primary_ai": "Claude Code",
+   "fallback_ai": "Amazon Ergo",
+   "review_ai": "GPT-6.3 Astra",
+   "rating": 3,
+   "rating_score": 5,
+   "rating_breakdown": {
+    "proven_use": 0,
+    "completeness": 2,
+    "source_security": 2,
+    "fit": 1
+   },
+   "evidence": {
+    "proven_use": "no production-use record found (1 production files name it)",
+    "completeness": "488-line SKILL.md, 18 files, 10 scripts, 2 example refs",
+    "source_security": "security audit 19 Nov: PASS",
+    "fit": "supporting / occasional for HMK production"
+   },
+   "never_used": true,
+   "rating_reason": "ما لها سجل استخدام بعد، ملفاتها كاملة، فحص الأمان ناجح.",
+   "badge": "تجريبي",
+   "rank_in_category": 6
+  },
+  {
+   "id": "game-playtesting",
+   "category": "أدوات الفريق",
+   "name_ar": "اختبار اللعبة",
+   "makes": "خطط اختبار اللعب والفحوص الآلية.",
+   "example": "خطة اختبار لعبة عالية",
+   "trigger": "شغّل مهارة game-playtesting عبر Claude Code: خطة اختبار لعبة عالية",
+   "alternatives": [],
+   "primary_ai": "Claude Code",
+   "fallback_ai": "Amazon Ergo",
+   "review_ai": "Gemini",
+   "rating": 2,
+   "rating_score": 3,
+   "rating_breakdown": {
+    "proven_use": 0,
+    "completeness": 0,
+    "source_security": 1,
+    "fit": 2
+   },
+   "evidence": {
+    "proven_use": "no production-use record found (1 production files name it)",
+    "completeness": "short SKILL.md (30 lines), no helper scripts/examples",
+    "source_security": "team/own skill, no audit record found",
+    "fit": "core HMK production (clips, games, apps, books, Arabic content)"
+   },
+   "never_used": true,
+   "rating_reason": "ما لها سجل استخدام بعد، ملفها قصير بلا أمثلة، ما لها فحص أمان مسجّل أو فيه ملاحظة.",
+   "badge": "تجريبي",
+   "rank_in_category": 7
+  },
+  {
+   "id": "video-to-skill",
+   "category": "أدوات الفريق",
+   "name_ar": "فيديو شرح إلى مهارة",
+   "makes": "يحوّل فيديو تعليمي إلى مهارة جديدة للفريق.",
+   "example": "حوّل هذا المقطع إلى مهارة",
+   "trigger": "شغّل مهارة video-to-skill عبر Gemini: حوّل هذا المقطع إلى مهارة",
+   "alternatives": [],
+   "primary_ai": "Gemini",
+   "fallback_ai": "Claude Code",
+   "review_ai": "GPT-6.3 Astra",
+   "rating": 2,
+   "rating_score": 3,
+   "rating_breakdown": {
+    "proven_use": 0,
+    "completeness": 1,
+    "source_security": 1,
+    "fit": 1
+   },
+   "evidence": {
+    "proven_use": "no production-use record found (0 production files name it)",
+    "completeness": "short SKILL.md (48 lines), 17 files, 6 scripts, 4 example refs",
+    "source_security": "team/own skill, no audit record found",
+    "fit": "supporting / occasional for HMK production"
+   },
+   "never_used": true,
+   "rating_reason": "ما لها سجل استخدام بعد، ملفاتها متوسطة، ما لها فحص أمان مسجّل أو فيه ملاحظة.",
+   "badge": "تجريبي",
+   "rank_in_category": 8
+  }
+ ]
+}

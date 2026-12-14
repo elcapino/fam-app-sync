@@ -1,7 +1,7 @@
 {
  "ok": true,
  "version": 2,
- "updated_at": "2026-12-14T10:41:03+04:00",
+ "updated_at": "2026-12-14T14:49:29+04:00",
  "timezone": "Asia/Dubai",
  "source": {
   "ar": "مكتب أبوظبي الإعلامي (RSS رسمي)",
@@ -14,6 +14,36 @@
  },
  "errors": [],
  "items": [
+  {
+   "id": "efcd8c6f5fe0",
+   "cat": "health",
+   "cat_label": {
+    "ar": "صحة",
+    "en": "Health"
+   },
+   "topic": "health",
+   "topics": [
+    "health"
+   ],
+   "date": "2026-12-14T00:00:00+04:00",
+   "score": "medium",
+   "title": {
+    "ar": "معهد برجيل للأورام يوفِّر علاج «كيترودا» المناعي بالحقن تحت الجلد كبديل أسرع وأكثر راحة من العلاج بالتسريب الوريدي",
+    "en": "Burjeel Cancer Institute introduces subcutaneous KEYTRUDA immunotherapy as faster, more convenient alternative to intravenous treatment"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/health/burjeel-cancer-institute-introduces-subcutaneous-keytruda-immunotherapy-as-faster-more-convenient-alternative-to-intravenous-treatment/",
+    "en": "https://www.mediaoffice.abudhabi/en/health/burjeel-cancer-institute-introduces-subcutaneous-keytruda-immunotherapy-as-faster-more-convenient-alternative-to-intravenous-treatment/"
+   },
+   "why": {
+    "ar": "خبر رسمي في مجال «حل صحي» قد يفتح طلباً على خدماتنا.",
+    "en": "Official news in the \"Health tool\" area that can open demand for our services."
+   },
+   "act": {
+    "ar": "جهّز عرض «حل صحي» قصيراً مرتبطاً بهذا الخبر.",
+    "en": "Prepare a short \"Health tool\" offer tied to this news."
+   }
+  },
   {
    "id": "a73d79bb42a1",
    "cat": "technology",
@@ -598,39 +628,30 @@
     "ar": "جهّز عرض «حل صحي» قصيراً مرتبطاً بهذا الخبر.",
     "en": "Prepare a short \"Health tool\" offer tied to this news."
    }
-  },
-  {
-   "id": "a1c479ab5a86",
-   "cat": "health",
-   "cat_label": {
-    "ar": "صحة",
-    "en": "Health"
-   },
-   "topic": "health",
-   "topics": [
-    "health"
-   ],
-   "date": "2026-12-08T00:00:00+04:00",
-   "score": "medium",
-   "title": {
-    "ar": "برنامج الجينوم الإماراتي يطلق التقارير الجينومية الشخصية لـ900 ألف مشارك",
-    "en": "Emirati Genome Program launches personalised genomic health reports for 900,000 participants"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/health/emirati-genome-program-launches-personalised-genomic-health-reports-for-900-thousand-plus-participants/",
-    "en": "https://www.mediaoffice.abudhabi/en/health/emirati-genome-program-launches-personalised-genomic-health-reports-for-900-thousand-plus-participants/"
-   },
-   "why": {
-    "ar": "خبر رسمي في مجال «حل صحي» قد يفتح طلباً على خدماتنا.",
-    "en": "Official news in the \"Health tool\" area that can open demand for our services."
-   },
-   "act": {
-    "ar": "جهّز عرض «حل صحي» قصيراً مرتبطاً بهذا الخبر.",
-    "en": "Prepare a short \"Health tool\" offer tied to this news."
-   }
   }
  ],
  "opps": [
+  {
+   "id": "o-efcd8c6f5fe0",
+   "topic": "health",
+   "service": "health",
+   "title": {
+    "ar": "معهد برجيل للأورام يوفِّر علاج «كيترودا» المناعي بالحقن تحت الجلد كبديل أسرع وأكثر راحة من العلاج بالتسريب الوريدي",
+    "en": "Burjeel Cancer Institute introduces subcutaneous KEYTRUDA immunotherapy as faster, more convenient alternative to intravenous treatment"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/health/burjeel-cancer-institute-introduces-subcutaneous-keytruda-immunotherapy-as-faster-more-convenient-alternative-to-intravenous-treatment/",
+    "en": "https://www.mediaoffice.abudhabi/en/health/burjeel-cancer-institute-introduces-subcutaneous-keytruda-immunotherapy-as-faster-more-convenient-alternative-to-intravenous-treatment/"
+   },
+   "service_label": {
+    "ar": "حل صحي",
+    "en": "Health tool"
+   },
+   "step": {
+    "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
+    "en": "Write a one-page service offer for this sector, citing the official news source."
+   }
+  },
   {
    "id": "o-a73d79bb42a1",
    "topic": "digital",
@@ -777,30 +798,25 @@
     "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
     "en": "Write a one-page service offer for this sector, citing the official news source."
    }
-  },
-  {
-   "id": "o-5146473e2e5c",
-   "topic": "ai",
-   "service": "agent",
-   "title": {
-    "ar": "أبوظبي توظف الذكاء الاصطناعي لتعزيز الاستجابة لحالات الطوارئ والسلامة العامة من خلال خدمة «الاستجابة الذكية للطوارئ»",
-    "en": "Abu Dhabi harnesses agentic AI to enhance emergency response and public safety through Smart Emergency Response service"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/security/abu-dhabi-harnesses-agentic-ai-to-enhance-emergency-response-and-public-safety-through-smart-emergency-response-service/",
-    "en": "https://www.mediaoffice.abudhabi/en/security/abu-dhabi-harnesses-agentic-ai-to-enhance-emergency-response-and-public-safety-through-smart-emergency-response-service/"
-   },
-   "service_label": {
-    "ar": "وكيل ذكاء اصطناعي",
-    "en": "AI agent"
-   },
-   "step": {
-    "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
-    "en": "Write a one-page service offer for this sector, citing the official news source."
-   }
   }
  ],
  "sugg": [
+  {
+   "id": "s-o-efcd8c6f5fe0",
+   "topic": "health",
+   "t": {
+    "ar": "جهّز عرض «حل صحي» من فرصة اليوم",
+    "en": "Prepare an offer for: Health tool (from today’s opportunity)"
+   },
+   "b": {
+    "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
+    "en": "Write a one-page service offer for this sector, citing the official news source."
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/health/burjeel-cancer-institute-introduces-subcutaneous-keytruda-immunotherapy-as-faster-more-convenient-alternative-to-intravenous-treatment/",
+    "en": "https://www.mediaoffice.abudhabi/en/health/burjeel-cancer-institute-introduces-subcutaneous-keytruda-immunotherapy-as-faster-more-convenient-alternative-to-intravenous-treatment/"
+   }
+  },
   {
    "id": "s-o-a73d79bb42a1",
    "topic": "digital",
@@ -911,22 +927,6 @@
    "link": {
     "ar": "https://www.mediaoffice.abudhabi/ar/technology/abu-dhabi-showcases-ai-powered-approaches-to-government-performance-and-oversight-at-gitex-global-2026/",
     "en": "https://www.mediaoffice.abudhabi/en/technology/abu-dhabi-showcases-ai-powered-approaches-to-government-performance-and-oversight-at-gitex-global-2026/"
-   }
-  },
-  {
-   "id": "s-o-5146473e2e5c",
-   "topic": "ai",
-   "t": {
-    "ar": "جهّز عرض «وكيل ذكاء اصطناعي» من فرصة اليوم",
-    "en": "Prepare an offer for: AI agent (from today’s opportunity)"
-   },
-   "b": {
-    "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
-    "en": "Write a one-page service offer for this sector, citing the official news source."
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/security/abu-dhabi-harnesses-agentic-ai-to-enhance-emergency-response-and-public-safety-through-smart-emergency-response-service/",
-    "en": "https://www.mediaoffice.abudhabi/en/security/abu-dhabi-harnesses-agentic-ai-to-enhance-emergency-response-and-public-safety-through-smart-emergency-response-service/"
    }
   }
  ],

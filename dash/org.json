@@ -12,33 +12,33 @@
   "departments": [
     {
       "id": "house",
-      "ar": "البيت (مشروع 5)",
-      "en": "House (Project 5)",
+      "ar": "مشروع خاص",
+      "en": "Private project",
       "note": {
-        "ar": "مشروع 5",
-        "en": "Project 5"
+        "ar": "خاص",
+        "en": "Private"
       },
       "bots": [
         {
           "id": "house_design",
-          "ar": "تصميم البيت",
-          "en": "House design",
+          "ar": "خاص",
+          "en": "Private",
           "status": "up",
           "note": {
-            "ar": "تصميم وديكور",
-            "en": "Design and interiors"
+            "ar": "خاص",
+            "en": "Private"
           }
         },
         {
           "id": "house_eng",
-          "ar": "الهندسة والتراخيص والعقود",
-          "en": "Engineering, permits and contracts",
+          "ar": "خاص",
+          "en": "Private",
           "status": "up"
         },
         {
           "id": "house_qa",
-          "ar": "مراجع الجودة",
-          "en": "Quality reviewer",
+          "ar": "خاص",
+          "en": "Private",
           "status": "up"
         }
       ]
@@ -289,7 +289,7 @@
     }
   },
   "snapshot": {
-    "ar": "14 ديسمبر 10:41",
-    "en": "2026-12-14 10:41"
+    "ar": "14 ديسمبر 14:49",
+    "en": "2026-12-14 14:49"
   }
 }

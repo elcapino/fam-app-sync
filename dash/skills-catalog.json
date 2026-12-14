@@ -29,7 +29,7 @@
  "rating_method": "Each criterion 0-2: proven use in team production (handoffs, reports, books, pipelines, changelog), SKILL.md completeness (length, helper files, scripts, examples), source trust and security audit, fit to HMK production. Total 0-8 -> stars: 8=5, 6-7=4, 4-5=3, 2-3=2, 0-1=1. No usage numbers invented; evidence strings cite the records.",
  "schema_version": 2,
  "feed": "hmk-skills-catalog",
- "count": 75,
+ "count": 76,
  "command_template": "شغّل مهارة {id} عبر {primary_ai}: {request}",
  "skills": [
   {
@@ -2313,7 +2313,7 @@
    "never_used": true,
    "rating_reason": "ما لها سجل استخدام بعد، ملفها قصير بلا أمثلة، ما لها فحص أمان مسجّل أو فيه ملاحظة.",
    "badge": "تجريبي",
-   "rank_in_category": 7
+   "rank_in_category": 8
   },
   {
    "id": "video-to-skill",
@@ -2343,7 +2343,40 @@
    "never_used": true,
    "rating_reason": "ما لها سجل استخدام بعد، ملفاتها متوسطة، ما لها فحص أمان مسجّل أو فيه ملاحظة.",
    "badge": "تجريبي",
-   "rank_in_category": 8
+   "rank_in_category": 9
+  },
+  {
+   "id": "agent-desktop",
+   "category": "أدوات الفريق",
+   "name_ar": "تشغيل برامج الكمبيوتر",
+   "makes": "يخلي الذكاء الاصطناعي يضغط ويكتب ويقرأ في أي برنامج على الجهاز عن طريق شجرة عناصره، بدون صور شاشة.",
+   "example": "افتح نموذج الحاسبة في المتصفح، اكتب 100، اضغط احسب، وتأكد أن الناتج 105",
+   "trigger": "شغّل مهارة agent-desktop عبر Claude Code: افتح نموذج الحاسبة في المتصفح، اكتب 100، اضغط احسب، وتأكد أن الناتج 105",
+   "alternatives": [
+    "browser-testing-with-devtools",
+    "playwright-expert"
+   ],
+   "primary_ai": "Claude Code",
+   "fallback_ai": "Amazon Ergo",
+   "review_ai": "GPT-6.3 Astra",
+   "rating": 3,
+   "rating_score": 4,
+   "rating_breakdown": {
+    "proven_use": 0,
+    "completeness": 2,
+    "source_security": 1,
+    "fit": 1
+   },
+   "evidence": {
+    "proven_use": "one live test on the box 14 Dec 2026 (Chrome form: find, type, click, verified 'Total: 105.00', test/output.json); no production use yet",
+    "completeness": "upstream 20 KB core SKILL.md + Linux/Windows/macOS skills, full CLI, MCP mode; wrapper adds HMK rules and a runnable sandbox example",
+    "source_security": "skill files audit PASS (5/5); npm package audit CRITICAL on postinstall child_process, reviewed: curl/tar of GitHub release with sha256 check; binary sha256 equals GitHub release v1.4.1; Apache-2.0; PC install not done",
+    "fit": "supporting: only for GUI-only apps with no API/connector; not for private data"
+   },
+   "never_used": true,
+   "rating_reason": "مهارة جديدة من Vercel Labs، جرّبناها مرة وحدة بنجاح على مثال وهمي، ومفحوصة وملفاتها كاملة. تثبيتها على كمبيوتر صاحب الحساب ينتظر موافقته، وما تنفع مع بيانات الخاصة أو البنك.",
+   "badge": "تجريبي",
+   "rank_in_category": 7
   }
  ]
 }

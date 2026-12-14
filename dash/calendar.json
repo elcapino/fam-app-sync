@@ -1,9 +1,9 @@
 {
-"built": "2026-12-14 10:41",
+"built": "2026-12-14 14:49",
 "tz": "Asia/Dubai",
 "window_from": "2026-11-14",
 "counts": {
-"bot_delivery": 63,
+"bot_delivery": 65,
 "comp_start": 9,
 "comp_deadline": 24,
 "comp_round": 8,
@@ -1897,6 +1897,50 @@
 "src": "BOARD.md"
 },
 {
+"id": "b194",
+"d": "2026-12-14",
+"tm": "10:47",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "SAL-05 استوديو المونتاج",
+"en": "SAL-05 استوديو المونتاج"
+},
+"t": {
+"ar": "sal05-daily-2026-12-14-prompt-injection",
+"en": "sal05-daily-2026-12-14-prompt-injection"
+},
+"act": {
+"ar": "review",
+"en": "Review"
+},
+"st": "review",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b195",
+"d": "2026-12-14",
+"tm": "13:45",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "SAL-05 استوديو المونتاج",
+"en": "SAL-05 استوديو المونتاج"
+},
+"t": {
+"ar": "sal05-local-vo-render-2026-12-14",
+"en": "sal05-local-vo-render-2026-12-14"
+},
+"act": {
+"ar": "review · التالي: QAL-01 → CEO → owner (publish OK)",
+"en": "Review · next: QAL-01 → CEO → owner (publish OK)"
+},
+"st": "review",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
 "id": "b193",
 "d": "2026-12-14",
 "tm": null,
@@ -3160,10 +3204,10 @@
 "since": "2026-12-14"
 },
 {
-"id": "dfee65bd198",
+"id": "d33e4def22d",
 "t": {
-"ar": "قرار إنارة KNX/DALI",
-"en": "KNX/DALI lighting decision"
+"ar": "قرار خاص",
+"en": "Private decision"
 },
 "due": null,
 "kind": "waiting",
@@ -3218,6 +3262,24 @@
 "en": "Task board"
 },
 "since": "2026-12-11"
+},
+{
+"id": "d4bf148b80a",
+"t": {
+"ar": "sal05-daily-2026-12-14-prompt-injection",
+"en": "sal05-daily-2026-12-14-prompt-injection"
+},
+"note": {
+"ar": "review requested r0: «حقن الأوامر: هل يغيّر نصّ مخفيّ جواب الذكاء الاصطناعي؟» (prompt injection, TechMinuteAr, evergreen",
+"en": "review requested r0: «حقن الأوامر: هل يغيّر نصّ مخفيّ جواب الذكاء الاصطناعي؟» (prompt injection, TechMinuteAr, evergreen"
+},
+"due": "2026-12-17",
+"kind": "board",
+"src": {
+"ar": "لوحة المهام",
+"en": "Task board"
+},
+"since": "2026-12-14"
 }
 ],
 "sources": [

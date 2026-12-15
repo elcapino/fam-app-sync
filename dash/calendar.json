@@ -1,9 +1,9 @@
 {
-"built": "2026-12-15 10:49",
+"built": "2026-12-15 10:54",
 "tz": "Asia/Dubai",
 "window_from": "2026-11-15",
 "counts": {
-"bot_delivery": 65,
+"bot_delivery": 66,
 "comp_start": 9,
 "comp_deadline": 24,
 "comp_round": 8,
@@ -1963,6 +1963,28 @@
 "src": "BOARD.md"
 },
 {
+"id": "b196",
+"d": "2026-12-15",
+"tm": "10:55",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "SAL-05 استوديو المونتاج",
+"en": "SAL-05 استوديو المونتاج"
+},
+"t": {
+"ar": "sal05-daily-2026-12-15-forgetting-curve",
+"en": "sal05-daily-2026-12-15-forgetting-curve"
+},
+"act": {
+"ar": "review",
+"en": "Review"
+},
+"st": "review",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
 "id": "qnx-0",
 "d": "2026-12-15",
 "tm": "23:00",
@@ -3280,6 +3302,24 @@
 "en": "Task board"
 },
 "since": "2026-12-14"
+},
+{
+"id": "d06c3453513",
+"t": {
+"ar": "sal05-daily-2026-12-15-forgetting-curve",
+"en": "sal05-daily-2026-12-15-forgetting-curve"
+},
+"note": {
+"ar": "review requested r0: TikTok «محتوى مفيد» «منحنى النسيان: ليش تنسى اللي ذاكرته؟» (Ebbinghaus 1885, queue tiktok-mm--2, MS",
+"en": "review requested r0: TikTok «محتوى مفيد» «منحنى النسيان: ليش تنسى اللي ذاكرته؟» (Ebbinghaus 1885, queue tiktok-mm--2, MS"
+},
+"due": "2026-12-18",
+"kind": "board",
+"src": {
+"ar": "لوحة المهام",
+"en": "Task board"
+},
+"since": "2026-12-15"
 }
 ],
 "sources": [

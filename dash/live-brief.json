@@ -1,7 +1,7 @@
 {
- "ok": true,
+ "ok": false,
  "version": 2,
- "updated_at": "2026-12-15T15:35:59+04:00",
+ "updated_at": "2026-12-15T16:01:04+04:00",
  "timezone": "Asia/Dubai",
  "source": {
   "ar": "مكتب أبوظبي الإعلامي (RSS رسمي)",
@@ -12,7 +12,9 @@
   "legislation": "https://www.uaelegislation.gov.ae/en",
   "procurement": "https://www.adgpg.gov.ae/"
  },
- "errors": [],
+ "errors": [
+  "economy/en: ParseError"
+ ],
  "items": [
   {
    "id": "b1c498c2f4c3",
@@ -382,128 +384,6 @@
    }
   },
   {
-   "id": "9b4a24254ffe",
-   "cat": "economy",
-   "cat_label": {
-    "ar": "اقتصاد",
-    "en": "Economy"
-   },
-   "topic": "invest",
-   "topics": [
-    "invest"
-   ],
-   "date": "2026-12-10T00:00:00+04:00",
-   "score": "medium",
-   "title": {
-    "ar": "مكتب أبوظبي للاستثمار و«سيتي» يوقّعان اتفاقية لاستقطاب الشركات العالمية إلى أبوظبي",
-    "en": "Abu Dhabi Investment Office and Citi sign agreement to attract global businesses to Abu Dhabi"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/economy/abu-dhabi-investment-office-and-citi-sign-agreement-to-attract-global-businesses-to-abu-dhabi/",
-    "en": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-investment-office-and-citi-sign-agreement-to-attract-global-businesses-to-abu-dhabi/"
-   },
-   "why": {
-    "ar": "خبر رسمي في مجال «فرصة شراكة» قد يفتح طلباً على خدماتنا.",
-    "en": "Official news in the \"Partnership lead\" area that can open demand for our services."
-   },
-   "act": {
-    "ar": "جهّز عرض «فرصة شراكة» قصيراً مرتبطاً بهذا الخبر.",
-    "en": "Prepare a short \"Partnership lead\" offer tied to this news."
-   }
-  },
-  {
-   "id": "83be53825562",
-   "cat": "economy",
-   "cat_label": {
-    "ar": "اقتصاد",
-    "en": "Economy"
-   },
-   "topic": "invest",
-   "topics": [
-    "invest"
-   ],
-   "date": "2026-12-10T00:00:00+04:00",
-   "score": "medium",
-   "title": {
-    "ar": "مكتب أبوظبي للاستثمار وستاندرد تشارترد يوقعان اتفاقية لتعزيز التعاون المالي والاستثماري بين أبوظبي والأسواق العالمية",
-    "en": "Abu Dhabi Investment Office and Standard Chartered sign agreement to strengthen financial and investment cooperation between Abu Dhabi and global markets"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/economy/abu-dhabi-investment-office-and-standard-chartered-sign-agreement-to-strengthen-financial-and-investment-cooperation-between-abu-dhabi-and-global-markets/",
-    "en": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-investment-office-and-standard-chartered-sign-agreement-to-strengthen-financial-and-investment-cooperation-between-abu-dhabi-and-global-markets/"
-   },
-   "why": {
-    "ar": "خبر رسمي في مجال «فرصة شراكة» قد يفتح طلباً على خدماتنا.",
-    "en": "Official news in the \"Partnership lead\" area that can open demand for our services."
-   },
-   "act": {
-    "ar": "جهّز عرض «فرصة شراكة» قصيراً مرتبطاً بهذا الخبر.",
-    "en": "Prepare a short \"Partnership lead\" offer tied to this news."
-   }
-  },
-  {
-   "id": "3e56403137aa",
-   "cat": "economy",
-   "cat_label": {
-    "ar": "اقتصاد",
-    "en": "Economy"
-   },
-   "topic": "digital",
-   "topics": [
-    "digital",
-    "invest"
-   ],
-   "date": "2026-12-10T00:00:00+04:00",
-   "score": "high",
-   "title": {
-    "ar": "مكتب أبوظبي للاستثمار يوقع اتفاقية مع «ويشين باي» لتطوير حلول المدفوعات الرقمية في الشرق الأوسط",
-    "en": "Abu Dhabi Investment Office signs agreement with Weixin Pay to advance digital payments ecosystem in Middle East"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/economy/abu-dhabi-investment-office-signs-agreement-with-weixin-pay-to-advance-digital-payments-ecosystem-in-middle-east/",
-    "en": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-investment-office-signs-agreement-with-weixin-pay-to-advance-digital-payments-ecosystem-in-middle-east/"
-   },
-   "why": {
-    "ar": "خبر رسمي في مجال «تحول رقمي» قد يفتح طلباً على خدماتنا.",
-    "en": "Official news in the \"Digital service\" area that can open demand for our services."
-   },
-   "act": {
-    "ar": "جهّز عرض «تحول رقمي» قصيراً مرتبطاً بهذا الخبر.",
-    "en": "Prepare a short \"Digital service\" offer tied to this news."
-   }
-  },
-  {
-   "id": "631898e74fb6",
-   "cat": "economy",
-   "cat_label": {
-    "ar": "اقتصاد",
-    "en": "Economy"
-   },
-   "topic": "digital",
-   "topics": [
-    "digital",
-    "sme"
-   ],
-   "date": "2026-12-10T00:00:00+04:00",
-   "score": "high",
-   "title": {
-    "ar": "أبوظبي تعزِّز منظومتها التكنولوجية العالمية بإطلاق برنامج البيئة التنظيمية التجريبية «‎Sandbox»‎ من Hub71",
-    "en": "Abu Dhabi advances global technology ecosystem with launch of Hub71 Sandbox Programme"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/economy/abu-dhabi-advances-global-technology-ecosystem-with-launch-of-hub71-sandbox-programme/",
-    "en": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-advances-global-technology-ecosystem-with-launch-of-hub71-sandbox-programme/"
-   },
-   "why": {
-    "ar": "خبر رسمي في مجال «تحول رقمي» قد يفتح طلباً على خدماتنا.",
-    "en": "Official news in the \"Digital service\" area that can open demand for our services."
-   },
-   "act": {
-    "ar": "جهّز عرض «تحول رقمي» قصيراً مرتبطاً بهذا الخبر.",
-    "en": "Prepare a short \"Digital service\" offer tied to this news."
-   }
-  },
-  {
    "id": "80b483f498a0",
    "cat": "education",
    "cat_label": {
@@ -534,38 +414,6 @@
    "act": {
     "ar": "جهّز عرض «تحول رقمي» قصيراً مرتبطاً بهذا الخبر.",
     "en": "Prepare a short \"Digital service\" offer tied to this news."
-   }
-  },
-  {
-   "id": "c1cd1aea61db",
-   "cat": "economy",
-   "cat_label": {
-    "ar": "اقتصاد",
-    "en": "Economy"
-   },
-   "topic": "ai",
-   "topics": [
-    "ai",
-    "digital",
-    "invest"
-   ],
-   "date": "2026-12-09T00:00:00+04:00",
-   "score": "high",
-   "title": {
-    "ar": "حكومة أبوظبي تستعرض في اليوم الثالث من معرض «جيتكس العالمي للتقنية 2026» حلولاً رقمية تسهم في تعزيز حماية حقوق المستهلكين وتنمية رأس المال البشري والقدرات الحكومية",
-    "en": "Abu Dhabi Government showcases digital solutions enhancing consumer protection, human capital, and government capabilities on day 3 of GITEX Global 2026"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/technology/abu-dhabi-government-showcases-digital-solutions-enhancing-consumer-protection-human-capital-and-government-capabilities-on-day-3-of-gitex-global-2026/",
-    "en": "https://www.mediaoffice.abudhabi/en/technology/abu-dhabi-government-showcases-digital-solutions-enhancing-consumer-protection-human-capital-and-government-capabilities-on-day-3-of-gitex-global-2026/"
-   },
-   "why": {
-    "ar": "خبر رسمي في مجال «وكيل ذكاء اصطناعي» قد يفتح طلباً على خدماتنا.",
-    "en": "Official news in the \"AI agent\" area that can open demand for our services."
-   },
-   "act": {
-    "ar": "جهّز عرض «وكيل ذكاء اصطناعي» قصيراً مرتبطاً بهذا الخبر.",
-    "en": "Prepare a short \"AI agent\" offer tied to this news."
    }
   },
   {
@@ -626,6 +474,68 @@
    "act": {
     "ar": "جهّز عرض «حل صحي» قصيراً مرتبطاً بهذا الخبر.",
     "en": "Prepare a short \"Health tool\" offer tied to this news."
+   }
+  },
+  {
+   "id": "a1c479ab5a86",
+   "cat": "health",
+   "cat_label": {
+    "ar": "صحة",
+    "en": "Health"
+   },
+   "topic": "health",
+   "topics": [
+    "health"
+   ],
+   "date": "2026-12-08T00:00:00+04:00",
+   "score": "medium",
+   "title": {
+    "ar": "برنامج الجينوم الإماراتي يطلق التقارير الجينومية الشخصية لـ900 ألف مشارك",
+    "en": "Emirati Genome Program launches personalised genomic health reports for 900,000 participants"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/health/emirati-genome-program-launches-personalised-genomic-health-reports-for-900-thousand-plus-participants/",
+    "en": "https://www.mediaoffice.abudhabi/en/health/emirati-genome-program-launches-personalised-genomic-health-reports-for-900-thousand-plus-participants/"
+   },
+   "why": {
+    "ar": "خبر رسمي في مجال «حل صحي» قد يفتح طلباً على خدماتنا.",
+    "en": "Official news in the \"Health tool\" area that can open demand for our services."
+   },
+   "act": {
+    "ar": "جهّز عرض «حل صحي» قصيراً مرتبطاً بهذا الخبر.",
+    "en": "Prepare a short \"Health tool\" offer tied to this news."
+   }
+  },
+  {
+   "id": "53ae7dc8be13",
+   "cat": "health",
+   "cat_label": {
+    "ar": "صحة",
+    "en": "Health"
+   },
+   "topic": "sme",
+   "topics": [
+    "sme",
+    "invest",
+    "health"
+   ],
+   "date": "2026-12-06T00:00:00+04:00",
+   "score": "medium",
+   "title": {
+    "ar": "الدورة الـ14 من مؤتمر الإمارات للأورام تبحث دور فحوص الأورام والتقييم الإكلينيكي في توجيه الخيارات العلاجية للمرضى",
+    "en": "14th Emirates Oncology Conference examines how tumour testing and clinical assessments can guide treatment choices for patients"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/health/14th-emirates-oncology-conference-examines-how-tumour-testing-and-clinical-assessments-can-guide-treatment-choices-for-patients/",
+    "en": "https://www.mediaoffice.abudhabi/en/health/14th-emirates-oncology-conference-examines-how-tumour-testing-and-clinical-assessments-can-guide-treatment-choices-for-patients/"
+   },
+   "why": {
+    "ar": "خبر رسمي في مجال «خدمة للمشاريع الصغيرة» قد يفتح طلباً على خدماتنا.",
+    "en": "Official news in the \"SME service\" area that can open demand for our services."
+   },
+   "act": {
+    "ar": "جهّز عرض «خدمة للمشاريع الصغيرة» قصيراً مرتبطاً بهذا الخبر.",
+    "en": "Prepare a short \"SME service\" offer tied to this news."
    }
   }
  ],

@@ -1,7 +1,7 @@
 {
  "ok": true,
  "version": 2,
- "updated_at": "2026-12-15T13:09:11+04:00",
+ "updated_at": "2026-12-15T13:55:40+04:00",
  "timezone": "Asia/Dubai",
  "source": {
   "ar": "مكتب أبوظبي الإعلامي (RSS رسمي)",
@@ -14,6 +14,36 @@
  },
  "errors": [],
  "items": [
+  {
+   "id": "b1c498c2f4c3",
+   "cat": "technology",
+   "cat_label": {
+    "ar": "تكنولوجيا",
+    "en": "Technology"
+   },
+   "topic": "digital",
+   "topics": [
+    "digital"
+   ],
+   "date": "2026-12-15T00:00:00+04:00",
+   "score": "high",
+   "title": {
+    "ar": "النسخة الثانية من فعالية «سايبر ران آند رايد» تعزز الوعي بالأمن السيبراني في أجواء رياضية مجتمعية",
+    "en": "2nd Cyber Run & Ride event to promote cybersecurity awareness in community sporting environment"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/technology/2nd-cyber-run-ride-event-to-promote-cybersecurity-awareness-in-community-sporting-environment/",
+    "en": "https://www.mediaoffice.abudhabi/en/technology/2nd-cyber-run-ride-event-to-promote-cybersecurity-awareness-in-community-sporting-environment/"
+   },
+   "why": {
+    "ar": "خبر رسمي في مجال «تحول رقمي» قد يفتح طلباً على خدماتنا.",
+    "en": "Official news in the \"Digital service\" area that can open demand for our services."
+   },
+   "act": {
+    "ar": "جهّز عرض «تحول رقمي» قصيراً مرتبطاً بهذا الخبر.",
+    "en": "Prepare a short \"Digital service\" offer tied to this news."
+   }
+  },
   {
    "id": "a92e567ef1b8",
    "cat": "technology",
@@ -352,36 +382,6 @@
    }
   },
   {
-   "id": "d1f7bd4c95f0",
-   "cat": "technology",
-   "cat_label": {
-    "ar": "تكنولوجيا",
-    "en": "Technology"
-   },
-   "topic": "invest",
-   "topics": [
-    "invest"
-   ],
-   "date": "2026-12-11T00:00:00+04:00",
-   "score": "medium",
-   "title": {
-    "ar": "أبوظبي تعزز الإشراف على منظومة التنقل ذاتي القيادة في البر والجو والبحر عبر تحديث منصة «AViTOMS»",
-    "en": "Abu Dhabi strengthens oversight of autonomous mobility across land, air, and maritime transport through AViTOMS upgrade"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/transport/abu-dhabi-strengthens-oversight-of-autonomous-mobility-across-land-air-and-maritime-transport-through-avitoms-upgrade/",
-    "en": "https://www.mediaoffice.abudhabi/en/transport/abu-dhabi-strengthens-oversight-of-autonomous-mobility-across-land-air-and-maritime-transport-through-avitoms-upgrade/"
-   },
-   "why": {
-    "ar": "خبر رسمي في مجال «فرصة شراكة» قد يفتح طلباً على خدماتنا.",
-    "en": "Official news in the \"Partnership lead\" area that can open demand for our services."
-   },
-   "act": {
-    "ar": "جهّز عرض «فرصة شراكة» قصيراً مرتبطاً بهذا الخبر.",
-    "en": "Prepare a short \"Partnership lead\" offer tied to this news."
-   }
-  },
-  {
    "id": "9b4a24254ffe",
    "cat": "economy",
    "cat_label": {
@@ -631,6 +631,27 @@
  ],
  "opps": [
   {
+   "id": "o-b1c498c2f4c3",
+   "topic": "digital",
+   "service": "digital",
+   "title": {
+    "ar": "النسخة الثانية من فعالية «سايبر ران آند رايد» تعزز الوعي بالأمن السيبراني في أجواء رياضية مجتمعية",
+    "en": "2nd Cyber Run & Ride event to promote cybersecurity awareness in community sporting environment"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/technology/2nd-cyber-run-ride-event-to-promote-cybersecurity-awareness-in-community-sporting-environment/",
+    "en": "https://www.mediaoffice.abudhabi/en/technology/2nd-cyber-run-ride-event-to-promote-cybersecurity-awareness-in-community-sporting-environment/"
+   },
+   "service_label": {
+    "ar": "تحول رقمي",
+    "en": "Digital service"
+   },
+   "step": {
+    "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
+    "en": "Write a one-page service offer for this sector, citing the official news source."
+   }
+  },
+  {
    "id": "o-a92e567ef1b8",
    "topic": "invest",
    "service": "invest",
@@ -776,30 +797,25 @@
     "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
     "en": "Write a one-page service offer for this sector, citing the official news source."
    }
-  },
-  {
-   "id": "o-b7905cf5e12d",
-   "topic": "ai",
-   "service": "agent",
-   "title": {
-    "ar": "مركز الإحصاء - أبوظبي يستعرض حلولاً توظّف الذكاء الاصطناعي لتطوير الإنتاج الإحصائي ودعم اتخاذ قرارات قائمة على الأدلة",
-    "en": "Statistics Centre – Abu Dhabi (SCAD) showcases AI-enabled solutions to enhance statistical production and evidence-based decision-making"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/government-affairs/statistics-centre-abu-dhabi-scad-showcases-ai-enabled-solutions-to-enhance-statistical-production-and-evidence-based-decision-making/",
-    "en": "https://www.mediaoffice.abudhabi/en/government-affairs/statistics-centre-abu-dhabi-scad-showcases-ai-enabled-solutions-to-enhance-statistical-production-and-evidence-based-decision-making/"
-   },
-   "service_label": {
-    "ar": "وكيل ذكاء اصطناعي",
-    "en": "AI agent"
-   },
-   "step": {
-    "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
-    "en": "Write a one-page service offer for this sector, citing the official news source."
-   }
   }
  ],
  "sugg": [
+  {
+   "id": "s-o-b1c498c2f4c3",
+   "topic": "digital",
+   "t": {
+    "ar": "جهّز عرض «تحول رقمي» من فرصة اليوم",
+    "en": "Prepare an offer for: Digital service (from today’s opportunity)"
+   },
+   "b": {
+    "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
+    "en": "Write a one-page service offer for this sector, citing the official news source."
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/technology/2nd-cyber-run-ride-event-to-promote-cybersecurity-awareness-in-community-sporting-environment/",
+    "en": "https://www.mediaoffice.abudhabi/en/technology/2nd-cyber-run-ride-event-to-promote-cybersecurity-awareness-in-community-sporting-environment/"
+   }
+  },
   {
    "id": "s-o-a92e567ef1b8",
    "topic": "invest",
@@ -910,22 +926,6 @@
    "link": {
     "ar": "https://www.mediaoffice.abudhabi/ar/tourism/abu-dhabi-launches-programme-to-scale-100-plus-tech-startups-across-tourism-culture-and-creative-industries-to-advance-innovation/",
     "en": "https://www.mediaoffice.abudhabi/en/tourism/abu-dhabi-launches-programme-to-scale-100-plus-tech-startups-across-tourism-culture-and-creative-industries-to-advance-innovation/"
-   }
-  },
-  {
-   "id": "s-o-b7905cf5e12d",
-   "topic": "ai",
-   "t": {
-    "ar": "جهّز عرض «وكيل ذكاء اصطناعي» من فرصة اليوم",
-    "en": "Prepare an offer for: AI agent (from today’s opportunity)"
-   },
-   "b": {
-    "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
-    "en": "Write a one-page service offer for this sector, citing the official news source."
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/government-affairs/statistics-centre-abu-dhabi-scad-showcases-ai-enabled-solutions-to-enhance-statistical-production-and-evidence-based-decision-making/",
-    "en": "https://www.mediaoffice.abudhabi/en/government-affairs/statistics-centre-abu-dhabi-scad-showcases-ai-enabled-solutions-to-enhance-statistical-production-and-evidence-based-decision-making/"
    }
   }
  ],

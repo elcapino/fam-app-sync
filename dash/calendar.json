@@ -1,9 +1,9 @@
 {
-"built": "2026-12-16 10:43",
+"built": "2026-12-16 10:49",
 "tz": "Asia/Dubai",
 "window_from": "2026-11-16",
 "counts": {
-"bot_delivery": 66,
+"bot_delivery": 67,
 "comp_start": 9,
 "comp_deadline": 24,
 "comp_round": 8,
@@ -2037,6 +2037,28 @@
 "src": "registry/registrations.json"
 },
 {
+"id": "b197",
+"d": "2026-12-16",
+"tm": "10:46",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "SAL-05 استوديو المونتاج",
+"en": "SAL-05 استوديو المونتاج"
+},
+"t": {
+"ar": "sal05-daily-2026-12-16-20-20-20-eyes",
+"en": "sal05-daily-2026-12-16-20-20-20-eyes"
+},
+"act": {
+"ar": "review",
+"en": "Review"
+},
+"st": "review",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
 "id": "tatweer2-4",
 "d": "2026-12-19",
 "tm": "23:59",
@@ -3320,6 +3342,24 @@
 "en": "Task board"
 },
 "since": "2026-12-15"
+},
+{
+"id": "dfefd94f8e5",
+"t": {
+"ar": "sal05-daily-2026-12-16-20-20-20-eyes",
+"en": "sal05-daily-2026-12-16-20-20-20-eyes"
+},
+"note": {
+"ar": "review requested r0: TikTok «محتوى مفيد» «قاعدة 20-20-20 لعيونك» (AAO advice, queue tiktok-mm--3, MSA voice) 41.62 s, −1",
+"en": "review requested r0: TikTok «محتوى مفيد» «قاعدة 20-20-20 لعيونك» (AAO advice, queue tiktok-mm--3, MSA voice) 41.62 s, −1"
+},
+"due": "2026-12-19",
+"kind": "board",
+"src": {
+"ar": "لوحة المهام",
+"en": "Task board"
+},
+"since": "2026-12-16"
 }
 ],
 "sources": [

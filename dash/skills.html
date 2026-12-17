@@ -72,6 +72,18 @@ label.in{display:grid;gap:4px;font-size:12.5px;color:var(--mu)}
 .btn{font:700 14px Plex,sans-serif;background:var(--gold);color:#1b1206;border:0;border-radius:99px;padding:0 18px;min-height:44px;cursor:pointer;flex:1 1 auto}
 .btn.gh{background:transparent;color:var(--tx);border:1px solid var(--line);flex:0 1 auto}
 .btn:active{transform:translateY(1px)}
+.btn.ord{background:linear-gradient(180deg,#3ccf8e,#24a46c);color:#06210f}
+.btn[disabled]{opacity:.6;cursor:progress}
+.tag.new{border-color:var(--ok);color:var(--ok)}
+.tag.inst{border-color:var(--blue);color:#a9c4ff}
+.sheet{position:fixed;inset:0;z-index:10;background:rgba(5,3,12,.66);display:none;align-items:flex-end;justify-content:center;padding:12px}
+.sheet.on{display:flex}
+.sheet .box{background:var(--card);border:1px solid var(--gold);border-radius:18px;max-width:560px;width:100%;padding:16px;display:grid;gap:10px;margin-bottom:env(safe-area-inset-bottom)}
+.sheet h4{font-size:16.5px;color:var(--gold2)}
+.sheet p{font-size:13.5px;color:var(--mu)}
+.sheet input{font:inherit;color:var(--tx);background:#0f1a36;border:1px solid var(--line);border-radius:12px;padding:9px 12px;width:100%;min-height:44px;direction:ltr}
+.sheet .st{font-weight:600;font-size:14px}
+.sheet .st.ok{color:var(--ok)}.sheet .st.err{color:#ff8a8a}.sheet .st.wait{color:var(--warn)}
 .empty{text-align:center;color:var(--mu);padding:30px 10px}
 .toast{position:fixed;inset-inline:0;bottom:calc(18px + env(safe-area-inset-bottom));margin:auto;width:max-content;max-width:90vw;background:#0b1430;border:1px solid var(--gold);color:var(--gold2);border-radius:99px;padding:8px 18px;font-weight:600;font-size:14px;opacity:0;transform:translateY(10px);transition:.2s;pointer-events:none;z-index:9}
 .toast.on{opacity:1;transform:none}
@@ -90,7 +102,7 @@ details.how p{margin:4px 0}
     </div>
     <a class="back" href="index.html">→ لوحة HMK</a>
   </div>
-  <div class="note"><b>طريقة الاستخدام:</b> اختر المهارة، اكتب طلبك، ثم انسخ الأمر وأرسله لأي بوت أو لـ <bdi class="l">Claude Code</bdi>. كل إنتاج يمر بمراحل المراجعة الخمس، ولا يُنشر شيء بدون موافقتك.</div>
+  <div class="note"><b>طريقة الاستخدام:</b> اختر المهارة، اكتب طلبك، ثم اضغط <b>«اطلب التنفيذ»</b> ليصل الطلب مباشرة لطابور الفريق، أو انسخ الأمر وأرسله لأي بوت أو لـ <bdi class="l">Claude Code</bdi>. كل إنتاج يمر بمراحل المراجعة الخمس، ولا يُنشر شيء بدون موافقتك.</div>
   <div class="tools" role="search">
     <div class="row">
       <input type="search" id="q" placeholder="ابحث عن مهارة أو AI" aria-label="بحث في المهارات" autocomplete="off">
@@ -109,12 +121,20 @@ details.how p{margin:4px 0}
   <div class="sub" id="foot"></div>
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="shT"><div class="box">
+  <h4 id="shT">اطلب التنفيذ</h4>
+  <div id="shB"></div>
+  <div class="st" id="shS" role="status" aria-live="polite"></div>
+  <div class="acts" id="shA"></div>
+</div></div>
 <script>
 (function(){
 'use strict';
 var LIVE_BASE='https://elcapino.github.io/fam-app-sync/dash/',LIVE_RAW='https://raw.githubusercontent.com/elcapino/fam-app-sync/main/dash/',NAME='skills-catalog.json';
 var http=/^https?:$/.test(location.protocol),onPages=http&&/github\.io$/.test(location.hostname);
-var SRC=onPages?[NAME,LIVE_RAW+NAME]:[LIVE_RAW+NAME,LIVE_BASE+NAME,NAME];
+var onBridge=http&&!onPages&&(location.port==='8787'||/^\/skills\/?$/.test(location.pathname));
+var SRC=onBridge?['/api/feed/skills-catalog']:onPages?[NAME,LIVE_RAW+NAME]:[LIVE_RAW+NAME,LIVE_BASE+NAME,NAME];
+var K_TOK='hmk_bridge_token',K_URL='hmk_bridge_url',VER='1.26.0';
 if(/[?&]embed=1/.test(location.search))document.documentElement.classList.add('embed');
 var $=function(s){return document.querySelector(s)};
 var esc=function(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
@@ -124,8 +144,9 @@ function valid(j){return j&&j.feed==='hmk-skills-catalog'&&Array.isArray(j.skill
 async function load(){
   for(var i=0;i<SRC.length;i++){
     var u=SRC[i],ac=typeof AbortController==='function'?new AbortController():null,tm=ac?setTimeout(function(){ac.abort()},/^https?:/.test(u)?7000:4000):0;
-    try{var r=await fetch(bust(u),ac?{cache:'no-store',signal:ac.signal}:{cache:'no-store'});clearTimeout(tm);
-      if(r.ok){var j=await r.json();if(valid(j))return {data:j,live:/^https:\/\//.test(u)||onPages}}}catch(e){clearTimeout(tm)}
+    var o={cache:'no-store'};if(ac)o.signal=ac.signal;if(onBridge)o.headers={'Authorization':'Bearer '+tok()};
+    try{var r=await fetch(onBridge?u:bust(u),o);clearTimeout(tm);
+      if(r.ok){var j=await r.json();if(onBridge&&j&&j.data)j=j.data;if(valid(j))return {data:j,live:/^https:\/\//.test(u)||onPages||onBridge}}}catch(e){clearTimeout(tm)}
   }
   return null;
 }
@@ -136,7 +157,7 @@ function card(s){
   var q=[s.id,s.name_ar,s.makes,s.example,s.category,s.primary_ai,s.fallback_ai,s.review_ai,s.badge].join(' ').toLowerCase();
   var h='<article class="card'+(best?' best':'')+'" data-id="'+esc(s.id)+'" data-q="'+esc(q)+'">'
    +'<div class="hd"><h3>'+esc(s.name_ar||s.id)+'</h3>'+(s.badge?'<span class="badge'+(best?' top':'')+'">'+esc(s.badge)+'</span>':'')+'</div>'
-   +'<div class="meta"><bdi class="id" dir="ltr">'+esc(s.id)+'</bdi>'+stars(s.rating)+'<span class="num">'+esc(s.rating_score)+'/8</span>'+(s.never_used&&!/تجريبي/.test(s.badge||'')?'<span class="tag">تجريبي</span>':'')+'</div>'
+   +'<div class="meta"><bdi class="id" dir="ltr">'+esc(s.id)+'</bdi>'+(s.rating_score?stars(s.rating)+'<span class="num">'+esc(s.rating_score)+'/8</span>':'')+(s.never_used&&!/تجريبي/.test(s.badge||'')?'<span class="tag">تجريبي</span>':'')+(s.status==='staged'?'<span class="tag new">جديدة · بانتظار التثبيت</span>':s.status==='installed'?'<span class="tag inst">مثبّتة · غير مقيّمة</span>':'')+'</div>'
    +'<p class="makes">'+esc(s.makes)+'</p>'
    +(s.rating_reason?'<p class="why">'+esc(s.rating_reason)+'</p>':'')
    +'<div class="ais"><span class="ai p"><span class="k">ينفّذ: </span><bdi>'+esc(s.primary_ai)+'</bdi></span>'
@@ -144,7 +165,7 @@ function card(s){
    +(s.review_ai?'<span class="ai"><span class="k">يراجع: </span><bdi>'+esc(s.review_ai)+'</bdi></span>':'')+'</div>'
    +'<label class="in">اكتب طلبك<textarea rows="2" data-r="'+esc(s.id)+'" placeholder="مثال: '+esc(s.example)+'"></textarea></label>'
    +'<div class="cmd ex" data-c="'+esc(s.id)+'"></div>'
-   +'<div class="acts"><button type="button" class="btn" data-copy="'+esc(s.id)+'">نسخ الأمر</button>'
+   +'<div class="acts"><button type="button" class="btn ord" data-order="'+esc(s.id)+'">اطلب التنفيذ</button><button type="button" class="btn gh" data-copy="'+esc(s.id)+'">نسخ الأمر</button>'
    +(canShare()?'<button type="button" class="btn gh" data-share="'+esc(s.id)+'">مشاركة</button>':'')+'</div>'
    +'</article>';
   return h;
@@ -153,7 +174,7 @@ function canShare(){return !!(AND&&typeof AND.shareCommand==='function')||!!navi
 var BY={};
 function cmdText(id){var s=BY[id],t=(REQ[id]||'').trim();return cmdFor(s,t||s.example||'…')}
 function paintCmd(id){var el=document.querySelector('[data-c="'+CSS.escape(id)+'"]');if(!el)return;var t=(REQ[id]||'').trim();el.textContent=cmdText(id)+(t?'':'  (مثال)');el.classList.toggle('ex',!t)}
-function sorted(list){var a=list.slice();if(SORT==='name')a.sort(function(x,y){return String(x.name_ar).localeCompare(String(y.name_ar),'ar')});else a.sort(function(x,y){return (y.rating_score-x.rating_score)||((x.rank_in_category||99)-(y.rank_in_category||99))});return a}
+function sorted(list){var a=list.slice();if(SORT==='name')a.sort(function(x,y){return String(x.name_ar).localeCompare(String(y.name_ar),'ar')});else a.sort(function(x,y){return ((y.rating_score||0)-(x.rating_score||0))||((x.rank_in_category||99)-(y.rank_in_category||99))});return a}
 function render(){
   var cats=D.categories,html='',qs=Q.trim().toLowerCase().split(/\s+/).filter(Boolean),shown=0;
   cats.forEach(function(c){
@@ -187,13 +208,65 @@ document.addEventListener('click',async function(e){
   if(b.dataset.copy){var ok=await copy(cmdText(b.dataset.copy));toast(ok?'تم نسخ الأمر ✓':'لم ينجح النسخ، اضغط مطولاً على الأمر وانسخه');return}
   if(b.dataset.share){var txt=cmdText(b.dataset.share);if(AND&&typeof AND.shareCommand==='function'){try{AND.shareCommand(txt)}catch(x){}}else if(navigator.share){try{await navigator.share({text:txt})}catch(x){}}}
 });
+
+/* ---- اطلب التنفيذ (Order to Apply) ----
+   App: native HmkAndroid.orderSkill() posts to the private HMK Bridge (token kept in app storage, never in this file).
+   Bridge origin (http://<tailscale-ip>:8787/skills): same-origin POST /api/command with the token the PC web UI already saved.
+   GitHub Pages: cannot reach a private http bridge (mixed content + no secrets here) -> opens the bridge page for confirmation, or copies. */
+function tok(){try{return localStorage.getItem(K_TOK)||''}catch(e){return ''}}
+function bridgeUrl(){var u='';try{u=localStorage.getItem(K_URL)||''}catch(e){}return okUrl(u)?u.replace(/\/+$/,''):''}
+function okUrl(u){return /^http:\/\/(100\.(6[4-9]|[7-9]\d|1[01]\d|12[0-7])\.\d{1,3}\.\d{1,3}|127\.0\.0\.1|localhost):\d{2,5}\/?$/.test(u)||/^https:\/\/[a-z0-9-]+\.[a-z0-9-]+\.ts\.net(:\d{2,5})?\/?$/.test(u)}
+function appOrder(){return !!(AND&&typeof AND.orderSkill==='function')}
+function payload(id){var s=BY[id],req=(REQ[id]||'').trim()||s.example||'';return {action:'command',target:'grok_queue',kind:'skill_order',skill:s.id,runner:s.primary_ai||'Claude Code',reviewer:s.review_ai||'',request:req.slice(0,1500),text:cmdFor(s,req).slice(0,2000),origin:appOrder()?'app':'web',client:(appOrder()?'hmk-app-skills/':'hmk-skills-web/')+VER,ts:new Date().toISOString()}}
+var SH=null;
+function sheet(title,body,acts){SH=SH||$('#sheet');$('#shT').textContent=title;$('#shB').innerHTML=body;$('#shS').textContent='';$('#shS').className='st';$('#shA').innerHTML=acts;SH.classList.add('on');var f=SH.querySelector('button,input');if(f)f.focus()}
+function closeSheet(){if(SH)SH.classList.remove('on')}
+function status(t,k){var e=$('#shS');e.textContent=t;e.className='st '+(k||'')}
+function confirmOrder(id){var p=payload(id);
+  var mode=appOrder()?'التطبيق ← جسر HMK':onBridge?'جسر HMK (جهازك)':bridgeUrl()?'يفتح صفحة الجسر للتأكيد':'غير مربوط بالجسر';
+  sheet('اطلب التنفيذ: '+(BY[id].name_ar||id),
+   '<p>سيصل هذا الأمر إلى طابور الفريق (<bdi class="l">grok_queue</bdi>) ويتولاه المنفّذ <b><bdi>'+esc(p.runner)+'</bdi></b>'+(p.reviewer?' ويراجعه <bdi>'+esc(p.reviewer)+'</bdi>':'')+'. يمر بمراحل المراجعة الخمس، ولا يُنشر شيء ولا يُصرف شيء بدون موافقتك.</p><div class="cmd">'+esc(p.text)+'</div><p>طريقة الإرسال: <b>'+esc(mode)+'</b></p>',
+   '<button type="button" class="btn ord" data-send="'+esc(id)+'">تأكيد وإرسال</button><button type="button" class="btn gh" data-close="1">إلغاء</button>');
+}
+function errText(e){return {unauthorized:'رمز الجسر غير صحيح أو منتهي. حدّثه من «إعداد الجسر».',no_bridge:'الجسر غير مُعدّ في هذا الجهاز.',offline:'الجسر غير متصل الآن (تأكد أن Tailscale شغّال وجهاز المكتب يعمل).',rate_limited:'طلبات كثيرة، انتظر دقيقة.',bad_command:'الطلب غير مكتمل.'}[e]||('تعذّر الإرسال ('+e+').')}
+function done(r,id){if(r&&r.ok){status('تم استلام الطلب ✓ رقم '+(r.id||'')+' — في الطابور الآن','ok');$('#shA').innerHTML='<button type="button" class="btn" data-close="1">تم</button>';toast('تم إرسال الطلب ✓')}
+  else{var e=(r&&r.error)||'offline';status(errText(e),'err');$('#shA').innerHTML='<button type="button" class="btn ord" data-send="'+esc(id)+'">إعادة المحاولة</button><button type="button" class="btn gh" data-copy="'+esc(id)+'">نسخ الأمر بدلاً</button>'+((e==='unauthorized'||e==='no_bridge')?'<button type="button" class="btn gh" data-setup="'+esc(id)+'">إعداد الجسر</button>':'')}}
+async function send(id){var p=payload(id),b=$('#shA').querySelector('[data-send]');if(b)b.disabled=true;status('جاري الإرسال…','wait');
+  if(appOrder()){var r=null;try{r=JSON.parse(AND.orderSkill(JSON.stringify(p))||'null')}catch(e){r={ok:false,error:'app_error'}}return done(r,id)}
+  if(onBridge){if(!tok())return done({ok:false,error:'no_bridge'},id);
+    var ac=typeof AbortController==='function'?new AbortController():null,tm=ac?setTimeout(function(){ac.abort()},9000):0;
+    try{var res=await fetch('/api/command',{method:'POST',headers:{'Content-Type':'application/json','Authorization':'Bearer '+tok()},body:JSON.stringify(p),signal:ac?ac.signal:undefined,cache:'no-store'});clearTimeout(tm);
+      var j={};try{j=await res.json()}catch(x){}return done(res.ok?j:{ok:false,error:j.error||('http_'+res.status)},id)}catch(e){clearTimeout(tm);return done({ok:false,error:'offline'},id)}}
+  var u=bridgeUrl();
+  if(u){window.open(u+'/skills#order='+encodeURIComponent(id)+'&req='+encodeURIComponent((REQ[id]||'').slice(0,1500)),'_blank','noopener');status('فتحنا صفحة الجسر على جهازك، أكّد الطلب هناك.','ok');$('#shA').innerHTML='<button type="button" class="btn" data-close="1">تم</button>';return}
+  setup(id);
+}
+function setup(id){
+  if(appOrder()&&typeof AND.savePref==='function'){
+    sheet('إعداد الجسر (مرة واحدة)','<p>أدخل عنوان جسر HMK عبر Tailscale والرمز. يُحفظان داخل التطبيق فقط ولا يظهران في أي صفحة عامة.</p><input id="bu" placeholder="http://100.x.y.z:8787" autocomplete="off" inputmode="url"><input id="bt" type="password" placeholder="رمز الجسر" autocomplete="off">','<button type="button" class="btn ord" data-saveapp="'+esc(id)+'">حفظ</button><button type="button" class="btn gh" data-close="1">إلغاء</button>');return}
+  if(onBridge){sheet('رمز الجسر','<p>ألصق رمز الجسر مرة واحدة. يُحفظ في هذا المتصفح على جهازك فقط (نفس رمز لوحة الجسر).</p><input id="bt" type="password" placeholder="رمز الجسر" autocomplete="off">','<button type="button" class="btn ord" data-savetok="'+esc(id)+'">حفظ وإرسال</button><button type="button" class="btn gh" data-close="1">إلغاء</button>');return}
+  sheet('اربط الصفحة بالجسر','<p>هذه صفحة عامة، فلا تحفظ أي رمز. أدخل عنوان جسر HMK الخاص (عبر Tailscale) ليُحفظ في هذا الجهاز فقط، وبعدها يفتح زر «اطلب التنفيذ» صفحة الجسر لتأكيد الطلب. أو انسخ الأمر وأرسله لأي بوت.</p><input id="bu" placeholder="http://100.x.y.z:8787" autocomplete="off" inputmode="url">','<button type="button" class="btn ord" data-saveurl="'+esc(id)+'">حفظ وفتح</button><button type="button" class="btn gh" data-copy="'+esc((id||''))+'">نسخ الأمر بدلاً</button><button type="button" class="btn gh" data-close="1">إلغاء</button>');
+}
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeSheet()});
+document.addEventListener('click',async function(e){
+  var b=e.target.closest&&e.target.closest('button');if(!b){if(e.target.id==='sheet')closeSheet();return}
+  if(b.dataset.order){confirmOrder(b.dataset.order);return}
+  if(b.dataset.send){send(b.dataset.send);return}
+  if(b.dataset.close){closeSheet();return}
+  if(b.dataset.setup){setup(b.dataset.setup);return}
+  if(b.dataset.saveurl!=null){var u=($('#bu').value||'').trim();if(!okUrl(u)){status('العنوان لازم يكون عنوان Tailscale خاص (100.x.y.z أو ts.net).','err');return}try{localStorage.setItem(K_URL,u.replace(/\/+$/,''))}catch(x){}confirmOrder(b.dataset.saveurl);return}
+  if(b.dataset.savetok!=null){var t=($('#bt').value||'').trim();if(t.length<16){status('الرمز قصير.','err');return}try{localStorage.setItem(K_TOK,t)}catch(x){}if(!b.dataset.savetok||!BY[b.dataset.savetok]){location.reload();return}confirmOrder(b.dataset.savetok);return}
+  if(b.dataset.saveapp!=null){var u2=($('#bu').value||'').trim(),t2=($('#bt').value||'').trim();if(!okUrl(u2)||t2.length<16){status('تأكد من العنوان (100.x.y.z أو ts.net) والرمز.','err');return}try{AND.savePref('hmk_bridge_url',u2.replace(/\/+$/,''));AND.savePref('hmk_key_bridge',t2)}catch(x){}confirmOrder(b.dataset.saveapp);return}
+});
+function deepLink(){var m=/[#&]order=([a-z0-9._-]{1,80})/i.exec(location.hash);if(!m||!BY[m[1]])return;var id=m[1],r=/[#&]req=([^&]*)/.exec(location.hash);if(r){try{REQ[id]=decodeURIComponent(r[1]).slice(0,1500)}catch(x){}}
+  render();var el=document.querySelector('[data-id="'+CSS.escape(id)+'"]');if(el)el.scrollIntoView({block:'center'});confirmOrder(id);history.replaceState(null,'',location.pathname+location.search)}
 (async function(){
   var r=await load();
-  if(!r){$('#sub').textContent='تعذّر تحميل قائمة المهارات. تأكد من الاتصال وأعد فتح الصفحة.';return}
+  if(!r){$('#sub').textContent='تعذّر تحميل قائمة المهارات. تأكد من الاتصال وأعد فتح الصفحة.';if(onBridge)setup('');return}
   D=r.data;D.skills.forEach(function(s){BY[s.id]=s});
   $('#sub').innerHTML='<span class="num">'+D.skills.length+'</span> مهارة في <span class="num">'+D.categories.length+'</span> أقسام · <span class="src'+(r.live?'':' off')+'"><i></i>'+(r.live?'مباشر':'نسخة محفوظة')+'</span>';
   $('#foot').textContent='آخر تحديث للقائمة: '+(D.updated||'—');
-  chips();render();
+  chips();render();deepLink();
 })();
 })();
 </script>

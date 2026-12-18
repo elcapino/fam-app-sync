@@ -1,9 +1,31 @@
 {
  "v": 2,
- "generated_at": "2026-12-18T15:35:15+04:00",
+ "generated_at": "2026-12-18T15:46:15+04:00",
  "tz": "Asia/Dubai",
  "refresh_min": 30,
  "items": [
+  {
+   "cat": "company",
+   "title": "Nvidia vs. Broadcom vs. Micron: Which Is the Best Chip Stock to Buy for 2027?",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQM0JDZmJnNExUT3RMczV4c0ZGQ3A5LVk5RVMwVDZ6dzNpQlVRcGN3RmhCMG94Sm1SSmFMczdReEJIUE54X3RteTVnUXJCZ0ZMVG1sSVRFZFRLYzlFNV9YbENOa0VtYkZzOUlsaUFYQjNiMWNHemJtUXBhbnZtYWZMZ0NoRF9XaHVCUWZCOEtQMUtSZi1JekpnLVVDLU0wa29XMFdxR2JiLXVYSEhGYU5zYkN3X3V5d1pUcFNTWXlDTW0wcVZXa2E1TUNzNWd4OUVwVGg3MndlekMwR3AxanBTYWtZZW44UEU5RmJxNGttUWhqZw?oc=5",
+   "source": "The Globe and Mail",
+   "ts": "2026-12-18T15:40+04:00",
+   "players": [
+    "nvidia"
+   ],
+   "lang": "en"
+  },
+  {
+   "cat": "company",
+   "title": "From AI euphoria to anxiety: Nvidia's turbulent 2026 in five charts",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdDd2clp3bTJiVklmbFJJOFppeHBTekEyNkFOcDVJUXdudURSLUt2akJneGVfMlZHR0hkaFVuVmlYU1ZwRHMwV3Zzc2Z4WHpOTF9lUFp5ZTMwbUxYWEtaZi13WVlid1Exbk1PaDc5Z2ZyLTRUa2o2WHdqVXRtY3lFeFF5QXk4Y0Z6SEh2Sk9aQmxNSkNPZjVTVnYzTTE3dndWM3o1blhadlp3SkE?oc=5",
+   "source": "Reuters",
+   "ts": "2026-12-18T15:34+04:00",
+   "players": [
+    "nvidia"
+   ],
+   "lang": "en"
+  },
   {
    "cat": "ar",
    "title": "خبيرة: الصين تستخدم خلايا دماغية بشرية لتسريع الذكاء الاصطناعي وتقليل الطاقة",
@@ -65,6 +87,19 @@
    "ts": "2026-12-18T14:59+04:00",
    "players": [
     "openai"
+   ],
+   "lang": "en"
+  },
+  {
+   "cat": "company",
+   "title": "211 Academics Have Left Universities for OpenAI, Anthropic, Meta",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUHRPTjdBdV9BWmRtT2szZWVqa0lfM0t4X0QweWkyOVBpM3NUUm5tQmdJelA0Z3dmRTZnel9OTERaLWxHQnQ4SEgtSy13S3ozZ2VFRlZnTFlLNUpJLUVJaVBDc3dSdTlyeWFlaGdQT2t3YnlYa3pQT2lCdHNXOUVscElhT2UzQ2dpSDFJNHh3NzZmS1U?oc=5",
+   "source": "AI Weekly",
+   "ts": "2026-12-18T14:57+04:00",
+   "players": [
+    "openai",
+    "anthropic",
+    "meta"
    ],
    "lang": "en"
   },
@@ -157,13 +192,11 @@
   },
   {
    "cat": "company",
-   "title": "Foxconn cooperating with probe after report of Nvidia chip theft",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTV9MeVNJQ0tIOHIxVzAwWFdMU0hxYnVzcXF0X2I1YXk3MTVDTThpa0pHamY2bmpOaEZJbHI1aWJSWjdUTEhUczYtaVE4aTN6X20tZUktTk5rS09SZFF1S3UySDZTMHBGaThhdXBqM2NXcFFsU2M4dVVLOFc3Uk9Zbmh0Nm1mdklPTW1tTDRZbU1CREZ1dEtUSDhXd2VsdGc?oc=5",
-   "source": "China Labour Bulletin",
-   "ts": "2026-12-18T13:46+04:00",
-   "players": [
-    "nvidia"
-   ],
+   "title": "The Tug of War Between A.I. and Interest Rates",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbTBxRUFSWFlqWlZkTHlEOXZIQ3hyN05PN19Fbi10RVV1QXpKRjUyVkpZYXpKbTR1SXhETWhpUHdBdFRWOWtjNFIyMl9GRHZId0x5emZubWRxWFZBczV1ekxDbVFETzJQOUY1dEczamI4X1l3R0YyWjhCcXl5aXRUYS13RUJCRm55bzdSRw?oc=5",
+   "source": "The New York Times",
+   "ts": "2026-12-18T14:02+04:00",
+   "players": [],
    "lang": "en"
   },
   {
@@ -197,17 +230,6 @@
    "ts": "2026-12-18T13:02+04:00",
    "players": [
     "nvidia"
-   ],
-   "lang": "en"
-  },
-  {
-   "cat": "company",
-   "title": "Anthropic x Arm Physical AI Standard: 200 Clients Including Infineon, NXP Onboard, Unitree G1 Integrated",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE03ZTJmWnRVVlhzcmc3TjlUQjRzQ3BldW45Y1FvU3ZqNGNLNFpfdndCOUY4WXk2Z29scnlMYlFkc1lBbEhFdTU4Q1JaY1VmRlc3WHhR?oc=5",
-   "source": "36Kr",
-   "ts": "2026-12-18T12:44+04:00",
-   "players": [
-    "anthropic"
    ],
    "lang": "en"
   },
@@ -380,17 +402,6 @@
    "lang": "en"
   },
   {
-   "cat": "company",
-   "title": "‘Machines cannot suffer’: Microsoft AI CEO dismisses claims of AI consciousness",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbEllTG5ob2NQOVBGd1VibEs1WTRFZGpYR1VoNzVUdlVUUVBFU01ORi1abGhpTVBXR2gzVDIyQXNLd0trakpPNnpWTGFhRUlGcDRDSk11Y2JOcmZKTjlYdTFXQXpTb0h1bTk2NHdxSlhCaEc5X3NyVVd5elJfWnFEWjYtWXQyb1FrQzExanlDNFRGdFROTVBYRjlUZGgxQXlSS0VUX0JKT1B5Y0NjSnFKNW5EbEYtZ1Y4ODJna2xR0gHDAUFVX3lxTE1renQxbHVPZGJ5YXRaeUlrOFlLRUZDWmlIVVFQbmJ4UVo4d3F2bEtlNG5sbDM0cG9hSTJpUU5EejNYRXJHbC1FVXV2UnNkcDNxc2FadTB0dWxIeVAzcXhNTk5Gb1FoT3U0QzZFLTlOS3FTeFNOQk5ocGU5Vkk4R1NPVmZlRlUzbjJBN0dRZ0NSTThZSGdaUGR6XzkyMTJKclNUczJ6MGR3QVp5TnFQLUV5bWhNZWZyRDJxZ054ZXdDN0E3UQ?oc=5",
-   "source": "Firstpost",
-   "ts": "2026-12-18T11:37+04:00",
-   "players": [
-    "microsoft"
-   ],
-   "lang": "en"
-  },
-  {
    "cat": "ar",
    "title": "سرقة رقائق \"إنفيديا\".. الوجه الخفي لسباق الذكاء الاصطناعي",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE56WFNIUnpGYk1mckNXMjFkYkUzX05hRkFlS0txR0J4ZDh3R1Vfbi1LdURhZDMtVENOZU11cW1McFRGN0RIc0dXU0tZQkdtVFE5ekJMUDBCa2ZCMnN1blhxTUN3?oc=5",
@@ -400,17 +411,6 @@
     "nvidia"
    ],
    "lang": "ar"
-  },
-  {
-   "cat": "company",
-   "title": "Anthropic invited biologists to test hundreds of AI-generated hypotheses",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTGVJRXFRb1ZZWi1FMzJJRHFLOWhGUmctdjdtaUxpeXZacVhHX1FXajN4TmZPWnR2NzVWRkt3a1NESUVJZ3RCTzJmc3F5UWt0aFNYYURLbWZvM3Y5NklQUldEcnZObGdENmlMSXRqWWhqOExIZm9OTzBvd3RkZTNjWA?oc=5",
-   "source": "qz.com",
-   "ts": "2026-12-18T11:30+04:00",
-   "players": [
-    "anthropic"
-   ],
-   "lang": "en"
   },
   {
    "cat": "ar",
@@ -556,6 +556,17 @@
   },
   {
    "cat": "release",
+   "title": "Google Partners with Apple to Boost Mac AI Performance, Optimizing Document Summarization Speed via NPU Backend",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GM1NFR2NuSlUxalBKV25jcllxS1YtTG5RVjVVYm92ZXNZSUYzRkJXVmM1N1haTHloRXFNZ3dsNnBseTNhMjJYSThXa0pQcjVxSHgwLVFnZzVleU9LU2dhdDhDaFZ3Zw?oc=5",
+   "source": "TechRitual",
+   "ts": "2026-12-18T06:53+04:00",
+   "players": [
+    "google"
+   ],
+   "lang": "en"
+  },
+  {
+   "cat": "release",
    "title": "Musk Says Grok 4.8 Is Due Next Week, With Grok 4.9 in January",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNa2dSQ0RJZVJMSzFzS3VlRTVGV0R0cWpneXpwdTRlM1F2aW4ySDh2blg4TnM1X0h1T282Rmd2UngtaWJFMllhc1FaUUNfWmoxLUVZdEdPMEZ1LU5ZNTkxWnBNdkdoRkxBYkdaLVowZzNPdXNfUTlxX2VSdnRXOTA?oc=5",
    "source": "Tesla North",
@@ -641,17 +652,6 @@
    "lang": "en"
   },
   {
-   "cat": "release",
-   "title": "Gemini Omni Flash Video Model: Price, Free Access, Limits",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA2ZjZ6V0pJeWpmeEQwQkZRU1BWdjdvdlBHMDMxaUE2aEl0azhJaHdIZWU0Qjd2RUhnOFFDWFdsd25KZDdGMmJQeldzMGNOY0E?oc=5",
-   "source": "Fello AI",
-   "ts": "2026-12-18T02:36+04:00",
-   "players": [
-    "google"
-   ],
-   "lang": "en"
-  },
-  {
    "cat": "ar",
    "title": "الصين في مواجهة طموحات ترامب... الذكاء الاصطناعي يشعل سباقاً جديداً",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JNzRlYlZkNlNhNUV5S2pkR3BhWTVNNVV5U2VtWEVRMHprMC01QTkweDNWWW12WFB4ZzFYS1JleC1UMFA2bkplSFFBUXJYSUdtc0Q4Wkx5blFaQVlvVF84?oc=5",
@@ -668,6 +668,17 @@
    "ts": "2026-12-18T01:14+04:00",
    "players": [],
    "lang": "ar"
+  },
+  {
+   "cat": "release",
+   "title": "Protoface Launches DeepSeek V4.1 Flash 1214 API With Lower Pricing for Coding Agents",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOUJnTC1BVF9oN0hZRmpDek9wWHhfUHBHTy1yNjZqZmRRUmlsXzcybDlfTHFTbHBHSlFRMEN6VHFiVUxYTkdpOGpUcFlNMXdfV2FETHJRTGxTVzV3b0UzLWljQmVqWGNHMnl1emVETHhTSlRZQ2lybzN6MDRETW9OY1FHcjJxYVU1c1lWTUlaWDMzV09xd0Q4bUtLWTVTQ2p0VHBDdEhwbzR3YWtyZmgtM2FBNXhGVkEyd3QwZkVtRTVGWnRENUE5U2dVaFBQbWI3aFNlWmNHZkljb2FsYW1MNg?oc=5",
+   "source": "MetroWest Daily News",
+   "ts": "2026-12-18T00:57+04:00",
+   "players": [
+    "deepseek"
+   ],
+   "lang": "en"
   },
   {
    "cat": "ar",
@@ -975,17 +986,6 @@
     "anthropic"
    ],
    "lang": "ar"
-  },
-  {
-   "cat": "release",
-   "title": "Google Home update adds concise responses and richer visual content to Gemini features",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ucTE2Rjg1aWJvRk5tR2ZWWTVrMmo4elZZekZRaHl4M0NOWmwxUF9jMTZZMVQxUDJ3NGhqNy1scXRoc2dDUm5ieG5TNmM4Q0RRUlFqNTB4NmZZMzItN2h4anFCNHJwZw?oc=5",
-   "source": "TechRitual",
-   "ts": "2026-12-17T14:14+04:00",
-   "players": [
-    "google"
-   ],
-   "lang": "en"
   },
   {
    "cat": "ar",
@@ -1413,6 +1413,18 @@
    "lang": "en"
   },
   {
+   "cat": "rank",
+   "title": "DeepSeek V4.1 Flash 1214 Beats Claude Fable 5.1 on the DualEntry Accounting AI Benchmark at About 1/350th of the Cost",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOa0ZMZ01qR3ZRaUM0c0RuUG9PQVhDMDJsWTVuVFgwZDVxd3VoYXVRekQ1a3VRTHRUVUczSnhqVzFaSEV1cE81bmVNNE5KN2Q4ZEtVRXJCZkJLdUdOLVB6bWctbGVlRDhPTFZKcjhEeThBNUlyVEVyY1RXUk9KRm1jUGcyTkRsdHRfV0FhMWl6RG0yQQ?oc=5",
+   "source": "Yahoo Finance",
+   "ts": "2026-12-15T18:50+04:00",
+   "players": [
+    "anthropic",
+    "deepseek"
+   ],
+   "lang": "en"
+  },
+  {
    "cat": "gulf",
    "title": "Chip Export Controls At The G20: Where AI Computing Goes Next",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTGtnU3Nfa2U2aDhtZlg5OEc0akI0dG9wcThVYUFpRWs5S1RCNmVmR1gtNkp1TE8yNVE1ZTVkN1NOWWhFVXN5U29feHNrUTFhNnRfQlUwVXZqWUgxVXlZdE55bGYzSTVtRG5MZmZkWVpXRTRMeXdfVVc4RGY1NGNWRm41VXhabnBTNHotTHJVUjlETjFHZW1fZkpqelU5UkcyVzJMQ01IeGM5MnUyYTlPZmFhWUIzNWJfVjZmVDVVblVheXM?oc=5",
@@ -1456,15 +1468,6 @@
    "cat": "rank",
    "title": "Vals Index Leaderboard and Methodology",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Xc0k4OUtQelRpaUVNbUNrMUQ0eHA5NUxQeVdyN2p4S0dPUm5Eb0t0SjJGVjZoV1EtNHNuR0swS3pVOXRaUHJta2ZaZ015RnZGS2hr?oc=5",
-   "source": "Vals AI",
-   "ts": "2026-12-15T12:00+04:00",
-   "players": [],
-   "lang": "en"
-  },
-  {
-   "cat": "rank",
-   "title": "Legal Research Bench Leaderboard and Methodology",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8wcXVaNDNKdUdteW9QQjRaT3JNY0RTQmFiVWJ0dmNydHNoNEVBUUw2OGZpQXk2QWNqMnhNTk5uWXdwcV9KdlQ3UjlXSE5WTGg5U1FNT1NJbks?oc=5",
    "source": "Vals AI",
    "ts": "2026-12-15T12:00+04:00",
    "players": [],
@@ -1585,25 +1588,25 @@
   {
    "id": "google",
    "name": "Google",
-   "n48": 23,
+   "n48": 22,
    "latest": "Google’s Gemini Helium model appears ahead of launch, but its pricing and features remain a mystery"
-  },
-  {
-   "id": "anthropic",
-   "name": "Anthropic",
-   "n48": 15,
-   "latest": "Anthropic Puts Up $100 Million For Scientists To Test Possible AI Biology Discoveries"
   },
   {
    "id": "nvidia",
    "name": "Nvidia",
-   "n48": 15,
-   "latest": "Nvidia stock is back in rally mode. What would it take to start selling AI chips to China again?"
+   "n48": 16,
+   "latest": "Nvidia vs. Broadcom vs. Micron: Which Is the Best Chip Stock to Buy for 2027?"
+  },
+  {
+   "id": "anthropic",
+   "name": "Anthropic",
+   "n48": 14,
+   "latest": "Anthropic Puts Up $100 Million For Scientists To Test Possible AI Biology Discoveries"
   },
   {
    "id": "openai",
    "name": "OpenAI",
-   "n48": 11,
+   "n48": 12,
    "latest": "GPT-6.3 Astra launch puts ChatGPT on track to top AI leaderboard in 2026"
   },
   {
@@ -1613,34 +1616,34 @@
    "latest": "دعوى قضائية تتهم تطبيق الذكاء الاصطناعي \"غروك\" بإفلاس شاب ودفعه للانتحار"
   },
   {
+   "id": "meta",
+   "name": "Meta",
+   "n48": 5,
+   "latest": "211 Academics Have Left Universities for OpenAI, Anthropic, Meta"
+  },
+  {
    "id": "mistral",
    "name": "Mistral",
    "n48": 5,
    "latest": "Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models"
   },
   {
-   "id": "meta",
-   "name": "Meta",
-   "n48": 4,
-   "latest": "Meta's Muse Video 2 overtakes Google as the highest scoring AI video model globally, offering 30-second clips for $2.40"
-  },
-  {
    "id": "microsoft",
    "name": "Microsoft",
-   "n48": 4,
+   "n48": 3,
    "latest": "‘The Old College Try’ in AI. Lutnick, Nvidia & Microsoft. ARD #231"
+  },
+  {
+   "id": "deepseek",
+   "name": "DeepSeek",
+   "n48": 3,
+   "latest": "Protoface Launches DeepSeek V4.1 Flash 1214 API With Lower Pricing for Coding Agents"
   },
   {
    "id": "uae",
    "name": "G42 / UAE",
    "n48": 3,
    "latest": "«خبراء الإمارات» يجمع 26 موجّهاً لتأهيل قيادات وطنية في الذكاء الاصطناعي"
-  },
-  {
-   "id": "deepseek",
-   "name": "DeepSeek",
-   "n48": 2,
-   "latest": "Mistral تطلق نموذجين مفتوحين جديدين وتنافس DeepSeek وKimi بحجم أصغر وتكلفة أقل"
   },
   {
    "id": "saudi",
@@ -1654,7 +1657,7 @@
    "feed": "news.google.com",
    "cat": "release",
    "ok": true,
-   "n": 63
+   "n": 64
   },
   {
    "feed": "news.google.com",
@@ -1739,7 +1742,7 @@
    "feed": "news.google.com",
    "cat": "predict",
    "ok": true,
-   "n": 9
+   "n": 8
   }
  ],
  "quality": [
@@ -2308,7 +2311,7 @@
    "what_ar": "تقييم Elo من مواجهات يحكم فيها نموذج آلي (ليس موقع LMArena الرسمي)",
    "source": "openlm.ai",
    "url": "https://openlm.ai/chatbot-arena/",
-   "asof": "2026-12-18T15:35+04:00",
+   "asof": "2026-12-18T15:46+04:00",
    "latest_release": "",
    "items": [
     {
@@ -2455,13 +2458,13 @@
    "who": "Polymarket",
    "who_type": "crowd",
    "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
-   "asof": "2026-12-18T15:35+04:00",
+   "asof": "2026-12-18T15:46+04:00",
    "resolves": "2027-01-01",
-   "volume_usd": 7604790,
+   "volume_usd": 7609759,
    "outcomes": [
     {
      "label": "OpenAI",
-     "p": 68.3
+     "p": 68.7
     },
     {
      "label": "Anthropic",
@@ -2469,7 +2472,7 @@
     },
     {
      "label": "Google",
-     "p": 10.5
+     "p": 9.5
     }
    ],
    "topic": "race"
@@ -2480,9 +2483,9 @@
    "who": "Polymarket",
    "who_type": "crowd",
    "url": "https://polymarket.com/event/next-claude-opus-released-byptptpt-20260923144500000",
-   "asof": "2026-12-18T15:35+04:00",
+   "asof": "2026-12-18T15:46+04:00",
    "resolves": "2027-02-01",
-   "volume_usd": 572370,
+   "volume_usd": 572410,
    "outcomes": [
     {
      "label": "January 31",
@@ -2490,11 +2493,11 @@
     },
     {
      "label": "January 15",
-     "p": 84.0
+     "p": 84.5
     },
     {
      "label": "January 8",
-     "p": 76.0
+     "p": 75.5
     }
    ],
    "topic": "race"
@@ -2505,7 +2508,7 @@
    "who": "Polymarket",
    "who_type": "crowd",
    "url": "https://polymarket.com/event/openai-announces-it-has-achieved-agi-before-2027",
-   "asof": "2026-12-18T15:35+04:00",
+   "asof": "2026-12-18T15:46+04:00",
    "resolves": "2027-01-01",
    "volume_usd": 451642,
    "outcomes": [
@@ -2518,36 +2521,11 @@
   },
   {
    "kind": "market",
-   "claim": "Next Google Gemini Pro Model: Arena Debut?",
-   "who": "Polymarket",
-   "who_type": "crowd",
-   "url": "https://polymarket.com/event/next-google-gemini-pro-model-arena-debut",
-   "asof": "2026-12-18T15:35+04:00",
-   "resolves": "2027-01-01",
-   "volume_usd": 387210,
-   "outcomes": [
-    {
-     "label": "1470+",
-     "p": 3.2
-    },
-    {
-     "label": "1510+",
-     "p": 3.1
-    },
-    {
-     "label": "1490+",
-     "p": 3.0
-    }
-   ],
-   "topic": "race"
-  },
-  {
-   "kind": "market",
    "claim": "Which companies will have a #1 AI model by December 31?",
    "who": "Polymarket",
    "who_type": "crowd",
    "url": "https://polymarket.com/event/which-companies-will-have-a-1-ai-model-by-december-31",
-   "asof": "2026-12-18T15:35+04:00",
+   "asof": "2026-12-18T15:46+04:00",
    "resolves": "2027-01-01",
    "volume_usd": 369816,
    "outcomes": [
@@ -2572,7 +2550,7 @@
    "who": "Polymarket",
    "who_type": "crowd",
    "url": "https://polymarket.com/event/will-a-chinese-company-have-the-best-ai-model-by-december-31",
-   "asof": "2026-12-18T15:35+04:00",
+   "asof": "2026-12-18T15:46+04:00",
    "resolves": "2027-01-01",
    "volume_usd": 360260,
    "outcomes": [
@@ -2593,7 +2571,7 @@
    "who": "Polymarket",
    "who_type": "crowd",
    "url": "https://polymarket.com/event/will-any-ai-model-reach-coding-arena-score-by-december-31",
-   "asof": "2026-12-18T15:35+04:00",
+   "asof": "2026-12-18T15:46+04:00",
    "resolves": "2027-01-01",
    "volume_usd": 288632,
    "outcomes": [
@@ -2614,7 +2592,7 @@
    "who": "Polymarket",
    "who_type": "crowd",
    "url": "https://polymarket.com/event/chatbot-arena-how-high-will-ai-score-by-december-31",
-   "asof": "2026-12-18T15:35+04:00",
+   "asof": "2026-12-18T15:46+04:00",
    "resolves": "2027-01-01",
    "volume_usd": 242265,
    "outcomes": [
@@ -2639,7 +2617,7 @@
    "who": "Polymarket",
    "who_type": "crowd",
    "url": "https://polymarket.com/event/which-companys-ai-will-first-hit-1550-on-chatbot-arena-in-2026",
-   "asof": "2026-12-18T15:35+04:00",
+   "asof": "2026-12-18T15:46+04:00",
    "resolves": "2027-01-01",
    "volume_usd": 174991,
    "outcomes": [
@@ -2664,7 +2642,7 @@
    "who": "Polymarket",
    "who_type": "crowd",
    "url": "https://polymarket.com/event/will-any-ai-model-reach-math-arena-score-by-december-31",
-   "asof": "2026-12-18T15:35+04:00",
+   "asof": "2026-12-18T15:46+04:00",
    "resolves": "2027-01-01",
    "volume_usd": 167916,
    "outcomes": [
@@ -2681,11 +2659,36 @@
   },
   {
    "kind": "market",
+   "claim": "Claude 6 released by...?",
+   "who": "Polymarket",
+   "who_type": "crowd",
+   "url": "https://polymarket.com/event/claude-6-released-byptptpt",
+   "asof": "2026-12-18T15:46+04:00",
+   "resolves": "2027-12-31",
+   "volume_usd": 159137,
+   "outcomes": [
+    {
+     "label": "December 31, 2027",
+     "p": 92.5
+    },
+    {
+     "label": "June 30, 2027",
+     "p": 70.0
+    },
+    {
+     "label": "March 31, 2027",
+     "p": 36.5
+    }
+   ],
+   "topic": "race"
+  },
+  {
+   "kind": "market",
    "claim": "Anthropic announces bankruptcy by...?",
    "who": "Polymarket",
    "who_type": "crowd",
    "url": "https://polymarket.com/event/anthropic-announces-bankruptcy-by",
-   "asof": "2026-12-18T15:35+04:00",
+   "asof": "2026-12-18T15:46+04:00",
    "resolves": "2030-01-01",
    "volume_usd": 4162348,
    "outcomes": [
@@ -2710,9 +2713,9 @@
    "who": "Polymarket",
    "who_type": "crowd",
    "url": "https://polymarket.com/event/openai-ipo-by",
-   "asof": "2026-12-18T15:35+04:00",
+   "asof": "2026-12-18T15:46+04:00",
    "resolves": "2027-07-01",
-   "volume_usd": 3277770,
+   "volume_usd": 3278294,
    "outcomes": [
     {
      "label": "June 30, 2027",
@@ -2720,7 +2723,7 @@
     },
     {
      "label": "March 31, 2027",
-     "p": 24.0
+     "p": 22.0
     },
     {
      "label": "December 31, 2026",
@@ -2735,7 +2738,7 @@
    "who": "Polymarket",
    "who_type": "crowd",
    "url": "https://polymarket.com/event/openai-ipo-closing-market-cap",
-   "asof": "2026-12-18T15:35+04:00",
+   "asof": "2026-12-18T15:46+04:00",
    "resolves": "2027-01-01",
    "volume_usd": 2664341,
    "outcomes": [
@@ -2760,7 +2763,7 @@
    "who": "Polymarket",
    "who_type": "crowd",
    "url": "https://polymarket.com/event/openai-ipo-closing-market-cap-above",
-   "asof": "2026-12-18T15:35+04:00",
+   "asof": "2026-12-18T15:46+04:00",
    "resolves": "2028-01-01",
    "volume_usd": 1624455,
    "outcomes": [
@@ -2774,7 +2777,7 @@
     },
     {
      "label": "$1.2T",
-     "p": 46.0
+     "p": 47.0
     }
    ],
    "topic": "business"
@@ -2785,7 +2788,7 @@
    "who": "Manifold",
    "who_type": "crowd",
    "url": "https://manifold.markets/RemNi/will-we-get-agi-before-2028-ff560f9e9346",
-   "asof": "2026-12-18T15:35+04:00",
+   "asof": "2026-12-18T15:46+04:00",
    "resolves": "2028-03-04",
    "bettors": 366,
    "outcomes": [
@@ -2801,7 +2804,7 @@
    "who": "Manifold",
    "who_type": "crowd",
    "url": "https://manifold.markets/RemNi/will-we-get-agi-before-2030",
-   "asof": "2026-12-18T15:35+04:00",
+   "asof": "2026-12-18T15:46+04:00",
    "resolves": "2030-03-02",
    "bettors": 360,
    "outcomes": [
@@ -2817,7 +2820,7 @@
    "who": "Manifold",
    "who_type": "crowd",
    "url": "https://manifold.markets/RemNi/will-we-get-agi-before-2027-d7b5f2b00ace",
-   "asof": "2026-12-18T15:35+04:00",
+   "asof": "2026-12-18T15:46+04:00",
    "resolves": "2027-03-02",
    "bettors": 357,
    "outcomes": [
@@ -2833,7 +2836,7 @@
    "who": "Manifold",
    "who_type": "crowd",
    "url": "https://manifold.markets/komplexkonjugat/will-we-have-at-least-one-more-ai-w",
-   "asof": "2026-12-18T15:35+04:00",
+   "asof": "2026-12-18T15:46+04:00",
    "resolves": "",
    "bettors": 262,
    "outcomes": [
@@ -2849,7 +2852,7 @@
    "who": "Manifold",
    "who_type": "crowd",
    "url": "https://manifold.markets/RemNi/will-we-get-agi-before-2032",
-   "asof": "2026-12-18T15:35+04:00",
+   "asof": "2026-12-18T15:46+04:00",
    "resolves": "2032-03-02",
    "bettors": 249,
    "outcomes": [
@@ -2865,7 +2868,7 @@
    "who": "Manifold",
    "who_type": "crowd",
    "url": "https://manifold.markets/dreev/superhuman-mathematical-problem-sol",
-   "asof": "2026-12-18T15:35+04:00",
+   "asof": "2026-12-18T15:46+04:00",
    "resolves": "2030-01-01",
    "bettors": 199,
    "outcomes": [
@@ -2918,15 +2921,6 @@
    "who_type": "press",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMW5fSF8xNjdVcFVUTUFKbEhHbUNTNnRWRXNxR3F1NTk4SllBd2Z0T05WMlhPTVMzNDhNNXBQSzVER3hNTXhQNEc3aGpNQjhIRjlwR3BvSFNpLXJ1c1JYc2ZfSGxDU2Q4VnZBUk1pcDBiRXE1c1drSEM5UFhabmRKRDB6YW9ld1VtdUd0T2RWeWxBVWZDcm16M042MGhRWWZSR1Fwc3Z1V1VxdEV5YmFzVA?oc=5",
    "asof": "2026-12-14T12:00+04:00",
-   "lang": "en"
-  },
-  {
-   "kind": "press",
-   "claim": "1 Big Tech-Fueled Prediction For 2027: We Figure Out If We Can Trust AI",
-   "who": "Forbes",
-   "who_type": "press",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZThNOElxVmJYVC02ZkFSRFg4VGZObklOaVNVenlVaTVXODJWYy02YmhRNG5DZklsY1lCNi1FR1c4Vm1SMG5MMzlOdEtwaUxxRWg2cjZjMlpfQ0VuQ2Z1TW8wYzRnR3NXZkdRLVR1a0I2emxFM2lsaDVvUEtqbi10Q0V3ZVJKeG01WXNEXy1pMEVxMGwyWmlzUUl4VWdVa1pGWlZtNDkxb2xxb0pLelZPdHdoNl9FdUt4Z1dIQ3hfV04zenM?oc=5",
-   "asof": "2026-12-13T19:46+04:00",
    "lang": "en"
   },
   {

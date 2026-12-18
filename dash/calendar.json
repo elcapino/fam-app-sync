@@ -1,9 +1,9 @@
 {
-"built": "2026-12-18 10:16",
+"built": "2026-12-18 10:21",
 "tz": "Asia/Dubai",
 "window_from": "2026-11-18",
 "counts": {
-"bot_delivery": 67,
+"bot_delivery": 68,
 "comp_start": 9,
 "comp_deadline": 24,
 "comp_round": 8,
@@ -2059,6 +2059,28 @@
 "src": "BOARD.md"
 },
 {
+"id": "b198",
+"d": "2026-12-18",
+"tm": "10:21",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "SAL-05 استوديو المونتاج",
+"en": "SAL-05 استوديو المونتاج"
+},
+"t": {
+"ar": "sal05-daily-2026-12-17-rag",
+"en": "sal05-daily-2026-12-17-rag"
+},
+"act": {
+"ar": "review",
+"en": "Review"
+},
+"st": "review",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
 "id": "tatweer2-4",
 "d": "2026-12-19",
 "tm": "23:59",
@@ -3360,6 +3382,24 @@
 "en": "Task board"
 },
 "since": "2026-12-16"
+},
+{
+"id": "dd780977774",
+"t": {
+"ar": "sal05-daily-2026-12-17-rag",
+"en": "sal05-daily-2026-12-17-rag"
+},
+"note": {
+"ar": "review requested r0: TechMinuteAr «التوليد المعزَّز بالاسترجاع (RAG) في دقيقة» (Lewis et al. NeurIPS 2020 arXiv:2005.114",
+"en": "review requested r0: TechMinuteAr «التوليد المعزَّز بالاسترجاع (RAG) في دقيقة» (Lewis et al. NeurIPS 2020 arXiv:2005.114"
+},
+"due": "2026-12-21",
+"kind": "board",
+"src": {
+"ar": "لوحة المهام",
+"en": "Task board"
+},
+"since": "2026-12-18"
 }
 ],
 "sources": [

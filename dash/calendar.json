@@ -1,9 +1,9 @@
 {
-"built": "2026-12-20 01:19",
+"built": "2026-12-20 01:54",
 "tz": "Asia/Dubai",
 "window_from": "2026-11-20",
 "counts": {
-"bot_delivery": 74,
+"bot_delivery": 76,
 "comp_start": 9,
 "comp_deadline": 24,
 "comp_round": 8,
@@ -2263,6 +2263,50 @@
 "st": "account_created",
 "imp": 3,
 "src": "registry/registrations.json"
+},
+{
+"id": "b200",
+"d": "2026-12-20",
+"tm": null,
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "SAL-05 استوديو المونتاج",
+"en": "SAL-05 استوديو المونتاج"
+},
+"t": {
+"ar": "sal05-prd09-tiktok-blocked-batch-2026-12-20",
+"en": "sal05-prd09-tiktok-blocked-batch-2026-12-20"
+},
+"act": {
+"ar": "review · التالي: PRD-09 → SAL-04 → SAL-05",
+"en": "Review · next: PRD-09 → SAL-04 → SAL-05"
+},
+"st": "review",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b201",
+"d": "2026-12-20",
+"tm": null,
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "SAL-05 استوديو المونتاج",
+"en": "SAL-05 استوديو المونتاج"
+},
+"t": {
+"ar": "sal05-sal04-tiktok-unblock-audit-2026-12-20",
+"en": "sal05-sal04-tiktok-unblock-audit-2026-12-20"
+},
+"act": {
+"ar": "audit · التالي: SAL-04 → SAL-05",
+"en": "Audit · next: SAL-04 → SAL-05"
+},
+"st": "audit",
+"imp": 1,
+"src": "BOARD.md"
 },
 {
 "id": "tatweer2-5",

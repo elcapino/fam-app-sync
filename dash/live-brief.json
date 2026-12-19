@@ -1,7 +1,7 @@
 {
- "ok": false,
+ "ok": true,
  "version": 2,
- "updated_at": "2026-12-19T18:55:41+04:00",
+ "updated_at": "2026-12-19T19:00:55+04:00",
  "timezone": "Asia/Dubai",
  "source": {
   "ar": "مكتب أبوظبي الإعلامي (RSS رسمي)",
@@ -12,9 +12,7 @@
   "legislation": "https://www.uaelegislation.gov.ae/en",
   "procurement": "https://www.adgpg.gov.ae/"
  },
- "errors": [
-  "education/en: URLError"
- ],
+ "errors": [],
  "items": [
   {
    "id": "574cb6a992cb",
@@ -49,10 +47,10 @@
   },
   {
    "id": "305d6056d623",
-   "cat": "health",
+   "cat": "education",
    "cat_label": {
-    "ar": "صحة",
-    "en": "Health"
+    "ar": "تعليم",
+    "en": "Education"
    },
    "topic": "edu",
    "topics": [
@@ -68,6 +66,36 @@
    "link": {
     "ar": "https://www.mediaoffice.abudhabi/ar/health/purehealth-marks-graduation-of-166-students-from-4th-emirati-development-centre-programme/",
     "en": "https://www.mediaoffice.abudhabi/en/health/purehealth-marks-graduation-of-166-students-from-4th-emirati-development-centre-programme/"
+   },
+   "why": {
+    "ar": "خبر رسمي في مجال «حل تعليمي» قد يفتح طلباً على خدماتنا.",
+    "en": "Official news in the \"Education tool\" area that can open demand for our services."
+   },
+   "act": {
+    "ar": "جهّز عرض «حل تعليمي» قصيراً مرتبطاً بهذا الخبر.",
+    "en": "Prepare a short \"Education tool\" offer tied to this news."
+   }
+  },
+  {
+   "id": "3f796ec6f95a",
+   "cat": "education",
+   "cat_label": {
+    "ar": "تعليم",
+    "en": "Education"
+   },
+   "topic": "edu",
+   "topics": [
+    "edu"
+   ],
+   "date": "2026-12-16T00:00:00+04:00",
+   "score": "medium",
+   "title": {
+    "ar": "كلية الإمارات للتطوير التربوي تحتفي بتخريج 364 معلماً يدعمون مستقبل التعليم في دولة الإمارات",
+    "en": "Emirates College for Advanced Education marks graduation of 364 teachers, supporting future of UAE education"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/education/emirates-college-for-advanced-education-marks-graduation-of-364-teachers-supporting-future-of-uae-education/",
+    "en": "https://www.mediaoffice.abudhabi/en/education/emirates-college-for-advanced-education-marks-graduation-of-364-teachers-supporting-future-of-uae-education/"
    },
    "why": {
     "ar": "خبر رسمي في مجال «حل تعليمي» قد يفتح طلباً على خدماتنا.",
@@ -504,6 +532,39 @@
     "ar": "جهّز عرض «تحول رقمي» قصيراً مرتبطاً بهذا الخبر.",
     "en": "Prepare a short \"Digital service\" offer tied to this news."
    }
+  },
+  {
+   "id": "80b483f498a0",
+   "cat": "education",
+   "cat_label": {
+    "ar": "تعليم",
+    "en": "Education"
+   },
+   "topic": "digital",
+   "topics": [
+    "digital",
+    "invest",
+    "edu",
+    "law"
+   ],
+   "date": "2026-12-10T00:00:00+04:00",
+   "score": "high",
+   "title": {
+    "ar": "جامعة خليفة تسهم في بحوث دولية ومبادرات للشباب لتعزيز الأمن المائي العالمي ضمن مشاركتها في مؤتمر الأمم المتحدة للمياه 2026",
+    "en": "Khalifa University contributes to international research and youth initiatives to advance global water security at 2026 UN Water Conference"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/education/khalifa-university-contributes-to-international-research-and-youth-initiatives-to-advance-global-water-security-at-2026-un-water-conference/",
+    "en": "https://www.mediaoffice.abudhabi/en/education/khalifa-university-contributes-to-international-research-and-youth-initiatives-to-advance-global-water-security-at-2026-un-water-conference/"
+   },
+   "why": {
+    "ar": "خبر رسمي في مجال «تحول رقمي» قد يفتح طلباً على خدماتنا.",
+    "en": "Official news in the \"Digital service\" area that can open demand for our services."
+   },
+   "act": {
+    "ar": "جهّز عرض «تحول رقمي» قصيراً مرتبطاً بهذا الخبر.",
+    "en": "Prepare a short \"Digital service\" offer tied to this news."
+   }
   }
  ],
  "opps": [
@@ -539,6 +600,27 @@
    "link": {
     "ar": "https://www.mediaoffice.abudhabi/ar/health/purehealth-marks-graduation-of-166-students-from-4th-emirati-development-centre-programme/",
     "en": "https://www.mediaoffice.abudhabi/en/health/purehealth-marks-graduation-of-166-students-from-4th-emirati-development-centre-programme/"
+   },
+   "service_label": {
+    "ar": "حل تعليمي",
+    "en": "Education tool"
+   },
+   "step": {
+    "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
+    "en": "Write a one-page service offer for this sector, citing the official news source."
+   }
+  },
+  {
+   "id": "o-3f796ec6f95a",
+   "topic": "edu",
+   "service": "edu",
+   "title": {
+    "ar": "كلية الإمارات للتطوير التربوي تحتفي بتخريج 364 معلماً يدعمون مستقبل التعليم في دولة الإمارات",
+    "en": "Emirates College for Advanced Education marks graduation of 364 teachers, supporting future of UAE education"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/education/emirates-college-for-advanced-education-marks-graduation-of-364-teachers-supporting-future-of-uae-education/",
+    "en": "https://www.mediaoffice.abudhabi/en/education/emirates-college-for-advanced-education-marks-graduation-of-364-teachers-supporting-future-of-uae-education/"
    },
    "service_label": {
     "ar": "حل تعليمي",
@@ -653,27 +735,6 @@
     "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
     "en": "Write a one-page service offer for this sector, citing the official news source."
    }
-  },
-  {
-   "id": "o-684e44aeecf1",
-   "topic": "digital",
-   "service": "digital",
-   "title": {
-    "ar": "دائرة الصحة – أبوظبي تطلق مشاريع رقمية لتعزيز الوقاية ورعاية الأمومة والاستجابة للطوارئ خلال معرض «جيتكس العالمي للتقنية 2026»",
-    "en": "Department of Health – Abu Dhabi launches digital initiatives spanning prevention, maternity care and emergency response at GITEX Global 2026"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/health/department-of-health-abu-dhabi-launches-digital-initiatives-spanning-prevention-maternity-care-and-emergency-response-at-gitex-global-2026/",
-    "en": "https://www.mediaoffice.abudhabi/en/health/department-of-health-abu-dhabi-launches-digital-initiatives-spanning-prevention-maternity-care-and-emergency-response-at-gitex-global-2026/"
-   },
-   "service_label": {
-    "ar": "تحول رقمي",
-    "en": "Digital service"
-   },
-   "step": {
-    "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
-    "en": "Write a one-page service offer for this sector, citing the official news source."
-   }
   }
  ],
  "sugg": [
@@ -707,6 +768,22 @@
    "link": {
     "ar": "https://www.mediaoffice.abudhabi/ar/health/purehealth-marks-graduation-of-166-students-from-4th-emirati-development-centre-programme/",
     "en": "https://www.mediaoffice.abudhabi/en/health/purehealth-marks-graduation-of-166-students-from-4th-emirati-development-centre-programme/"
+   }
+  },
+  {
+   "id": "s-o-3f796ec6f95a",
+   "topic": "edu",
+   "t": {
+    "ar": "جهّز عرض «حل تعليمي» من فرصة اليوم",
+    "en": "Prepare an offer for: Education tool (from today’s opportunity)"
+   },
+   "b": {
+    "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
+    "en": "Write a one-page service offer for this sector, citing the official news source."
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/education/emirates-college-for-advanced-education-marks-graduation-of-364-teachers-supporting-future-of-uae-education/",
+    "en": "https://www.mediaoffice.abudhabi/en/education/emirates-college-for-advanced-education-marks-graduation-of-364-teachers-supporting-future-of-uae-education/"
    }
   },
   {
@@ -787,22 +864,6 @@
    "link": {
     "ar": "https://www.mediaoffice.abudhabi/ar/security/abu-dhabi-develops-food-safety-guidelines-for-testing-novel-foods-driving-innovation-in-food-technology-sector/",
     "en": "https://www.mediaoffice.abudhabi/en/security/abu-dhabi-develops-food-safety-guidelines-for-testing-novel-foods-driving-innovation-in-food-technology-sector/"
-   }
-  },
-  {
-   "id": "s-o-684e44aeecf1",
-   "topic": "digital",
-   "t": {
-    "ar": "جهّز عرض «تحول رقمي» من فرصة اليوم",
-    "en": "Prepare an offer for: Digital service (from today’s opportunity)"
-   },
-   "b": {
-    "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
-    "en": "Write a one-page service offer for this sector, citing the official news source."
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/health/department-of-health-abu-dhabi-launches-digital-initiatives-spanning-prevention-maternity-care-and-emergency-response-at-gitex-global-2026/",
-    "en": "https://www.mediaoffice.abudhabi/en/health/department-of-health-abu-dhabi-launches-digital-initiatives-spanning-prevention-maternity-care-and-emergency-response-at-gitex-global-2026/"
    }
   }
  ],

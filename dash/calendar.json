@@ -1,9 +1,9 @@
 {
-"built": "2026-12-20 02:25",
+"built": "2026-12-20 02:30",
 "tz": "Asia/Dubai",
 "window_from": "2026-11-20",
 "counts": {
-"bot_delivery": 77,
+"bot_delivery": 78,
 "comp_start": 9,
 "comp_deadline": 24,
 "comp_round": 8,
@@ -1897,7 +1897,7 @@
 "src": "BOARD.md"
 },
 {
-"id": "b196",
+"id": "b197",
 "d": "2026-12-15",
 "tm": "10:55",
 "cat": "bot",
@@ -1971,7 +1971,7 @@
 "src": "registry/registrations.json"
 },
 {
-"id": "b197",
+"id": "b198",
 "d": "2026-12-16",
 "tm": "10:46",
 "cat": "bot",
@@ -2059,7 +2059,7 @@
 "src": "hmk-view.json wins"
 },
 {
-"id": "b198",
+"id": "b199",
 "d": "2026-12-18",
 "tm": "10:21",
 "cat": "bot",
@@ -2195,7 +2195,7 @@
 "src": "registry/registrations.json"
 },
 {
-"id": "b199",
+"id": "b200",
 "d": "2026-12-19",
 "tm": null,
 "cat": "bot",
@@ -2239,7 +2239,7 @@
 "src": "hmk-view.json wins"
 },
 {
-"id": "b202",
+"id": "b203",
 "d": "2026-12-20",
 "tm": "02:12",
 "cat": "bot",
@@ -2257,6 +2257,28 @@
 "en": "Re-check"
 },
 "st": "re-check",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b196",
+"d": "2026-12-20",
+"tm": "02:30",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "SAL-05 استوديو المونتاج",
+"en": "SAL-05 استوديو المونتاج"
+},
+"t": {
+"ar": "sal05-local-vo-17-2-17-3-2026-12-20",
+"en": "sal05-local-vo-17-2-17-3-2026-12-20"
+},
+"act": {
+"ar": "review · التالي: QAL-01 → CEO → owner (publish OK)",
+"en": "Review · next: QAL-01 → CEO → owner (publish OK)"
+},
+"st": "review",
 "imp": 1,
 "src": "BOARD.md"
 },
@@ -2287,7 +2309,7 @@
 "src": "registry/registrations.json"
 },
 {
-"id": "b200",
+"id": "b201",
 "d": "2026-12-20",
 "tm": null,
 "cat": "bot",
@@ -2309,7 +2331,7 @@
 "src": "BOARD.md"
 },
 {
-"id": "b201",
+"id": "b202",
 "d": "2026-12-20",
 "tm": null,
 "cat": "bot",

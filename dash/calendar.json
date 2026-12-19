@@ -1,9 +1,9 @@
 {
-"built": "2026-12-19 11:37",
+"built": "2026-12-19 11:42",
 "tz": "Asia/Dubai",
 "window_from": "2026-11-19",
 "counts": {
-"bot_delivery": 69,
+"bot_delivery": 74,
 "comp_start": 9,
 "comp_deadline": 24,
 "comp_round": 8,
@@ -805,116 +805,6 @@
 "src": "hmk-view.json wins"
 },
 {
-"id": "u4",
-"d": "2026-11-27",
-"tm": "07:35",
-"cat": "bot",
-"type": "bot_delivery",
-"bot": {
-"ar": "الفريق",
-"en": "Team"
-},
-"t": {
-"ar": "صافي 0.2.0 · حاسبة المستقل التجريبية",
-"en": "Safi 0.2.0 · freelancer calculator debug"
-},
-"act": {
-"ar": "تسليم",
-"en": "Delivery"
-},
-"st": "done",
-"imp": 1,
-"src": "hmk-view.json updates"
-},
-{
-"id": "u3",
-"d": "2026-11-27",
-"tm": "07:52",
-"cat": "bot",
-"type": "bot_delivery",
-"bot": {
-"ar": "الفريق",
-"en": "Team"
-},
-"t": {
-"ar": "HMK 1.17 · نسخة تجريبية جاهزة",
-"en": "HMK 1.17 · debug build is ready"
-},
-"act": {
-"ar": "تسليم",
-"en": "Delivery"
-},
-"st": "done",
-"imp": 1,
-"src": "hmk-view.json updates"
-},
-{
-"id": "u2",
-"d": "2026-11-27",
-"tm": "07:54",
-"cat": "bot",
-"type": "bot_delivery",
-"bot": {
-"ar": "الفريق",
-"en": "Team"
-},
-"t": {
-"ar": "دراسة واجهات التطبيقات وأدوات التصميم",
-"en": "Pro UI study and a free design kit"
-},
-"act": {
-"ar": "فحص",
-"en": "Check"
-},
-"st": "done",
-"imp": 1,
-"src": "hmk-view.json updates"
-},
-{
-"id": "u1",
-"d": "2026-11-27",
-"tm": "07:55",
-"cat": "bot",
-"type": "bot_delivery",
-"bot": {
-"ar": "الفريق",
-"en": "Team"
-},
-"t": {
-"ar": "التحديث اليومي: مهارات رسم ومحاذاة",
-"en": "Daily tools update: diagram and alignment"
-},
-"act": {
-"ar": "إضافة",
-"en": "Add-on"
-},
-"st": "done",
-"imp": 1,
-"src": "hmk-view.json updates"
-},
-{
-"id": "u0",
-"d": "2026-11-27",
-"tm": "08:41",
-"cat": "bot",
-"type": "bot_delivery",
-"bot": {
-"ar": "الفريق",
-"en": "Team"
-},
-"t": {
-"ar": "مُخالَصة وحَبْك: نسختان تجريبيتان",
-"en": "Mukhalasa and Habk debug builds are ready"
-},
-"act": {
-"ar": "تسليم",
-"en": "Delivery"
-},
-"st": "done",
-"imp": 1,
-"src": "hmk-view.json updates"
-},
-{
 "id": "createagents-0",
 "d": "2026-11-27",
 "tm": "15:25",
@@ -941,6 +831,28 @@
 "src": "registry/competitions.json"
 },
 {
+"id": "w11-0",
+"d": "2026-11-27",
+"tm": null,
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الفريق",
+"en": "Team"
+},
+"t": {
+"ar": "مُخالَصة وحَبْك: نسختان تجريبيتان جاهزتان",
+"en": "Mukhalasa and Habk debug builds are ready"
+},
+"act": {
+"ar": "إنجاز",
+"en": "Win"
+},
+"st": "done",
+"imp": 1,
+"src": "hmk-view.json wins"
+},
+{
 "id": "w11-1",
 "d": "2026-11-27",
 "tm": null,
@@ -953,6 +865,28 @@
 "t": {
 "ar": "مهارات رسم ومحاذاة في صندوق التصميم",
 "en": "Diagram and alignment skills in the design kit"
+},
+"act": {
+"ar": "إنجاز",
+"en": "Win"
+},
+"st": "done",
+"imp": 1,
+"src": "hmk-view.json wins"
+},
+{
+"id": "w11-2",
+"d": "2026-11-27",
+"tm": null,
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الفريق",
+"en": "Team"
+},
+"t": {
+"ar": "دراسة الواجهات وأدوات التصميم المجانية",
+"en": "Pro UI study and a free design kit"
 },
 "act": {
 "ar": "إنجاز",
@@ -2059,6 +1993,72 @@
 "src": "BOARD.md"
 },
 {
+"id": "w12-0",
+"d": "2026-12-16",
+"tm": null,
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الفريق",
+"en": "Team"
+},
+"t": {
+"ar": "إضافة Codex وقواعد تعاون الذكاء الاصطناعي",
+"en": "Codex plugin and AI collaboration rules"
+},
+"act": {
+"ar": "إنجاز",
+"en": "Win"
+},
+"st": "done",
+"imp": 1,
+"src": "hmk-view.json wins"
+},
+{
+"id": "u4",
+"d": "2026-12-17",
+"tm": "09:31",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الفريق",
+"en": "Team"
+},
+"t": {
+"ar": "إصلاح دمج المراجعة وقاعدة اسم المستودع",
+"en": "Relay merge fix and exact repo-name rule"
+},
+"act": {
+"ar": "فحص",
+"en": "Check"
+},
+"st": "done",
+"imp": 1,
+"src": "hmk-view.json updates"
+},
+{
+"id": "w13-1",
+"d": "2026-12-17",
+"tm": null,
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الفريق",
+"en": "Team"
+},
+"t": {
+"ar": "إعادة محاولة الجلب واستعادة مسودة 17 ديسمبر",
+"en": "Intake retry added, 17 Dec draft recovered"
+},
+"act": {
+"ar": "إنجاز",
+"en": "Win"
+},
+"st": "done",
+"imp": 1,
+"src": "hmk-view.json wins"
+},
+{
 "id": "b198",
 "d": "2026-12-18",
 "tm": "10:21",
@@ -2079,6 +2079,94 @@
 "st": "review",
 "imp": 1,
 "src": "BOARD.md"
+},
+{
+"id": "u3",
+"d": "2026-12-18",
+"tm": "14:57",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الفريق",
+"en": "Team"
+},
+"t": {
+"ar": "ترقيات أدوات: n8n 2.50.16 وOllama…",
+"en": "Tool upgrades: n8n 2.50.16 and Ollama 0.40.24"
+},
+"act": {
+"ar": "إضافة",
+"en": "Add-on"
+},
+"st": "done",
+"imp": 1,
+"src": "hmk-view.json updates"
+},
+{
+"id": "u2",
+"d": "2026-12-19",
+"tm": "03:40",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الفريق",
+"en": "Team"
+},
+"t": {
+"ar": "متابعات آمنة للوحة والتدقيق طُبّقت",
+"en": "Safe dashboard and audit follow-ups applied"
+},
+"act": {
+"ar": "فحص",
+"en": "Check"
+},
+"st": "done",
+"imp": 1,
+"src": "hmk-view.json updates"
+},
+{
+"id": "u1",
+"d": "2026-12-19",
+"tm": "04:57",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الفريق",
+"en": "Team"
+},
+"t": {
+"ar": "ترقية n8n على الكمبيوتر الرئيسي إلى…",
+"en": "Main PC n8n upgraded to 2.50.16"
+},
+"act": {
+"ar": "تحديث",
+"en": "Update"
+},
+"st": "done",
+"imp": 1,
+"src": "hmk-view.json updates"
+},
+{
+"id": "u0",
+"d": "2026-12-19",
+"tm": "09:36",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الفريق",
+"en": "Team"
+},
+"t": {
+"ar": "3 نماذج Ollama محلية نُزّلت واجتازت…",
+"en": "3 local Ollama models pulled, smoke tests…"
+},
+"act": {
+"ar": "إجراء",
+"en": "Action"
+},
+"st": "done",
+"imp": 1,
+"src": "hmk-view.json updates"
 },
 {
 "id": "tatweer2-4",
@@ -2127,6 +2215,28 @@
 "st": "review",
 "imp": 1,
 "src": "BOARD.md"
+},
+{
+"id": "w15-0",
+"d": "2026-12-19",
+"tm": null,
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "الفريق",
+"en": "Team"
+},
+"t": {
+"ar": "3 نماذج Ollama محلية نُزّلت واجتازت الاختبار",
+"en": "3 local Ollama models pulled, smoke tests passed"
+},
+"act": {
+"ar": "إنجاز",
+"en": "Win"
+},
+"st": "done",
+"imp": 1,
+"src": "hmk-view.json wins"
 },
 {
 "id": "akool-film-2026-1",

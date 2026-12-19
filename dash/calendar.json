@@ -1,9 +1,9 @@
 {
-"built": "2026-12-19 10:42",
+"built": "2026-12-19 10:47",
 "tz": "Asia/Dubai",
 "window_from": "2026-11-19",
 "counts": {
-"bot_delivery": 68,
+"bot_delivery": 69,
 "comp_start": 9,
 "comp_deadline": 24,
 "comp_round": 8,
@@ -2107,6 +2107,28 @@
 "src": "registry/registrations.json"
 },
 {
+"id": "b199",
+"d": "2026-12-19",
+"tm": null,
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "SAL-05 استوديو المونتاج",
+"en": "SAL-05 استوديو المونتاج"
+},
+"t": {
+"ar": "sal05-daily-2026-12-19-attention",
+"en": "sal05-daily-2026-12-19-attention"
+},
+"act": {
+"ar": "review",
+"en": "Review"
+},
+"st": "review",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
 "id": "akool-film-2026-1",
 "d": "2026-12-20",
 "tm": null,
@@ -3400,6 +3422,24 @@
 "en": "Task board"
 },
 "since": "2026-12-18"
+},
+{
+"id": "df725d2c57b",
+"t": {
+"ar": "sal05-daily-2026-12-19-attention",
+"en": "sal05-daily-2026-12-19-attention"
+},
+"note": {
+"ar": "review requested r0: TechMinuteAr «الانتباه: كيف يقرأ الذكاء الاصطناعي الجملة كلها دفعة واحدة؟ في دقيقة» (Vaswani et al.",
+"en": "review requested r0: TechMinuteAr «الانتباه: كيف يقرأ الذكاء الاصطناعي الجملة كلها دفعة واحدة؟ في دقيقة» (Vaswani et al."
+},
+"due": "2026-12-22",
+"kind": "board",
+"src": {
+"ar": "لوحة المهام",
+"en": "Task board"
+},
+"since": "2026-12-19"
 }
 ],
 "sources": [

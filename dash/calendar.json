@@ -1,9 +1,9 @@
 {
-"built": "2026-12-20 02:10",
+"built": "2026-12-20 02:19",
 "tz": "Asia/Dubai",
 "window_from": "2026-11-20",
 "counts": {
-"bot_delivery": 76,
+"bot_delivery": 77,
 "comp_start": 9,
 "comp_deadline": 24,
 "comp_round": 8,
@@ -2239,6 +2239,28 @@
 "src": "hmk-view.json wins"
 },
 {
+"id": "b202",
+"d": "2026-12-20",
+"tm": "02:12",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "SAL-05 استوديو المونتاج",
+"en": "SAL-05 استوديو المونتاج"
+},
+"t": {
+"ar": "sal05-daily-2026-12-11-temperature-r1",
+"en": "sal05-daily-2026-12-11-temperature-r1"
+},
+"act": {
+"ar": "re-check",
+"en": "Re-check"
+},
+"st": "re-check",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
 "id": "akool-film-2026-1",
 "d": "2026-12-20",
 "tm": null,
@@ -3594,6 +3616,24 @@
 "en": "Task board"
 },
 "since": "2026-12-19"
+},
+{
+"id": "d7e66f9da6b",
+"t": {
+"ar": "sal05-daily-2026-12-11-temperature-r1",
+"en": "sal05-daily-2026-12-11-temperature-r1"
+},
+"note": {
+"ar": "re-check requested r1 (fix M-TEMP-01, visual-only: «الموسيقى: مولّدة بواسطة Suno» added to the end card, bbox x 252–826 ",
+"en": "re-check requested r1 (fix M-TEMP-01, visual-only: «الموسيقى: مولّدة بواسطة Suno» added to the end card, bbox x 252–826 "
+},
+"due": "2026-12-23",
+"kind": "board",
+"src": {
+"ar": "لوحة المهام",
+"en": "Task board"
+},
+"since": "2026-12-20"
 }
 ],
 "sources": [

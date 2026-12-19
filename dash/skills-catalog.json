@@ -29,7 +29,7 @@
  "rating_method": "Each criterion 0-2: proven use in team production (handoffs, reports, books, pipelines, changelog), SKILL.md completeness (length, helper files, scripts, examples), source trust and security audit, fit to HMK production. Total 0-8 -> stars: 8=5, 6-7=4, 4-5=3, 2-3=2, 0-1=1. No usage numbers invented; evidence strings cite the records.",
  "schema_version": 2,
  "feed": "hmk-skills-catalog",
- "count": 464,
+ "count": 466,
  "command_template": "شغّل مهارة {id} عبر {primary_ai}: {request}",
  "skills": [
   {
@@ -9431,6 +9431,46 @@
    "primary_ai": "Claude Code",
    "fallback_ai": "Amazon Ergo",
    "review_ai": "GPT-6.3 Astra",
+   "rating": 0,
+   "rating_score": 0,
+   "never_used": true,
+   "rating_reason": "مثبّتة ومفحوصة أمنياً، لم تُقيّم بعد في إنتاج فعلي.",
+   "status": "installed",
+   "rank_in_category": 99
+  },
+  {
+   "id": "n8n-sop-workflows",
+   "category": "أدوات الفريق",
+   "name_ar": "إجراءات n8n المعتمدة في HMK",
+   "makes": "يعطي قواعد بيت HMK لبناء سير عمل n8n وتعديله واختباره ونشره: فحص السجل، النسخة الاحتياطية، حدود localhost، وقواعد Execute Command، وworkflow الأخطاء hmkN8nError01، ونسخة TEST، وبوابة النشر، وقيد SOP.",
+   "example": "ابنِ سير عمل n8n جديد لتقرير أسبوعي حسب قواعد HMK",
+   "trigger": "شغّل مهارة n8n-sop-workflows عبر Claude Code: ابنِ سير عمل n8n جديد لتقرير أسبوعي حسب قواعد HMK",
+   "alternatives": [
+    "n8n-workflow-lifecycle-official"
+   ],
+   "primary_ai": "Claude Code",
+   "fallback_ai": "GPT-6.3 Astra",
+   "review_ai": "Gemini",
+   "rating": 0,
+   "rating_score": 0,
+   "never_used": true,
+   "rating_reason": "مثبّتة ومفحوصة أمنياً، لم تُقيّم بعد في إنتاج فعلي.",
+   "status": "installed",
+   "rank_in_category": 99
+  },
+  {
+   "id": "mcp-server-source-vetting",
+   "category": "تطبيقات وويب",
+   "name_ar": "فحص مصدر سيرفر MCP",
+   "makes": "يفحص سيرفر MCP أو مهارة أو إضافة وكيل من GitHub قبل التثبيت أو التشغيل، ويفحص المهارات التي يقدّمها سيرفر MCP (Skills over MCP) مع تسجيل بصمة SHA-256 وإعادة الفحص عند التغيير.",
+   "example": "افحص سيرفر MCP هذا قبل ما نثبته",
+   "trigger": "شغّل مهارة mcp-server-source-vetting عبر Claude Code: افحص سيرفر MCP هذا قبل ما نثبته",
+   "alternatives": [
+    "mcp-dependency-review"
+   ],
+   "primary_ai": "Claude Code",
+   "fallback_ai": "GPT-6.3 Astra",
+   "review_ai": "Gemini",
    "rating": 0,
    "rating_score": 0,
    "never_used": true,

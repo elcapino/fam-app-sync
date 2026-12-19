@@ -1,9 +1,9 @@
 {
-"built": "2026-12-20 02:41",
+"built": "2026-12-20 02:46",
 "tz": "Asia/Dubai",
 "window_from": "2026-11-20",
 "counts": {
-"bot_delivery": 78,
+"bot_delivery": 80,
 "comp_start": 9,
 "comp_deadline": 24,
 "comp_round": 8,
@@ -2283,6 +2283,50 @@
 "src": "BOARD.md"
 },
 {
+"id": "b204",
+"d": "2026-12-20",
+"tm": "02:42",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "SAL-05 استوديو المونتاج",
+"en": "SAL-05 استوديو المونتاج"
+},
+"t": {
+"ar": "sal05-daily-2026-12-20-chain-of-thought",
+"en": "sal05-daily-2026-12-20-chain-of-thought"
+},
+"act": {
+"ar": "review",
+"en": "Review"
+},
+"st": "review",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
+"id": "b205",
+"d": "2026-12-20",
+"tm": "02:42",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "SAL-05 استوديو المونتاج",
+"en": "SAL-05 استوديو المونتاج"
+},
+"t": {
+"ar": "sal05-daily-2026-12-20-few-shot",
+"en": "sal05-daily-2026-12-20-few-shot"
+},
+"act": {
+"ar": "review",
+"en": "Review"
+},
+"st": "review",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
 "id": "akool-film-2026-1",
 "d": "2026-12-20",
 "tm": null,
@@ -3648,6 +3692,24 @@
 "note": {
 "ar": "re-check requested r1 (fix M-TEMP-01, visual-only: «الموسيقى: مولّدة بواسطة Suno» added to the end card, bbox x 252–826 ",
 "en": "re-check requested r1 (fix M-TEMP-01, visual-only: «الموسيقى: مولّدة بواسطة Suno» added to the end card, bbox x 252–826 "
+},
+"due": "2026-12-23",
+"kind": "board",
+"src": {
+"ar": "لوحة المهام",
+"en": "Task board"
+},
+"since": "2026-12-20"
+},
+{
+"id": "d17d0644025",
+"t": {
+"ar": "sal05-daily-2026-12-20-chain-of-thought",
+"en": "sal05-daily-2026-12-20-chain-of-thought"
+},
+"note": {
+"ar": "review requested r0: TechMinuteAr «فكِّر خطوة بخطوة» (chain-of-thought, queue dc--chain-of-thought, MSA edge-tts ar-AE-H",
+"en": "review requested r0: TechMinuteAr «فكِّر خطوة بخطوة» (chain-of-thought, queue dc--chain-of-thought, MSA edge-tts ar-AE-H"
 },
 "due": "2026-12-23",
 "kind": "board",

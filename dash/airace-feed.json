@@ -1,9 +1,20 @@
 {
  "v": 2,
- "generated_at": "2026-12-20T18:04:14+04:00",
+ "generated_at": "2026-12-20T18:14:34+04:00",
  "tz": "Asia/Dubai",
  "refresh_min": 30,
  "items": [
+  {
+   "cat": "company",
+   "title": "OpenAI faces tougher lending terms as creditors scrutinize AI spending plans: FT",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNLS00c1hjOHVZOW9kUFU5ekh5RlAxd2h2Z2dXNDBqMkVHeWh1MWZXanBNXzE1ZGk4TFFtVGM0WTUtZGVNNUlrLUZvMW9YX04xYkwzYWVwMS1IYzlNa3Q5R25DU3FwaEZBTG0tMXBzMW4wVzZxLU1vM05UWWNvQ3RkRDhhN2w0M1hVYmZINXV6TS0wUV9mSHBCWUJnTFRmQmFyUEZhWW9ua2t0Qms4SjdQR3NuWkpXUFM3?oc=5",
+   "source": "Seeking Alpha",
+   "ts": "2026-12-20T18:09+04:00",
+   "players": [
+    "openai"
+   ],
+   "lang": "en"
+  },
   {
    "cat": "company",
    "title": "OpenAI shows the AI self-optimization potential Anthropic warned about",
@@ -28,7 +39,7 @@
   {
    "cat": "company",
    "title": "AI could wipe out millions of jobs: Why Microsoft AI chief Mustafa Suleyman wants to tax the rich",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPOG5qakdra3FsMWQxRU9ISzNwcWFWZFJBeEFzMzgtVEZTNW5aUERJMXJJb2UyS0lfVDdzeUpDUjdCT2V6cWtocjNuR2VNdzBUSzMxaGpSblRmZ3BnOV94VGpCVmV5U3dfeDkyenR5dmJ1MlhTa3kwbXUwaDdYdEZ2d01MWVYxNzhTNXdNNkVfU0twcmt2SDFocUlGMVpnQXRGTGZCWVNDZFdNbnlCVmVmTWVRTG5VaUxCTldyZ01HZWZHZGROZlFDMk9BRFVKckJ4OW5rSzk0Ty05WTJqSXRkSGt2OGdFSFRBM1AyTzFZYw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPOG5qakdra3FsMWQxRU9ISzNwcWFWZFJBeEFzMzgtVEZTNW5aUERJMXJJb2UyS0lfVDdzeUpDUjdCT2V6cWtocjNuR2VNdzBUSzMxaGpSblRmZ3BnOV94VGpCVmV5U3dfeDkyenR5dmJ1MlhTa3kwbXUwaDdYdEZ2d01MWVYxNzhTNXdNNkVfU0twcmt2SDFocUlGMVpnQXRGTGZCWVNDZFdNbnlCVmVmTWVRTG5VaUxCTldyZ01HZWZHZGROZlFDMk9BRFVKckJ4OW5rSzk0Ty05WTJqSXRkSGt2OGdFSFRBM1AyTzFZY9IB9AFBVV95cUxNeVZ6V01oeW9DUVhvREdYdlVuZTJQQ0c5X0o2TklzeWpHZ0M2ZXNQTGVBbnlnTnRkZXlaRzNXcXIweFdJOVRJN2dBT28yM21WckxfcnBMNjFETGREZE4xVm1qd0dReDlhOUc4QUhuR0pmQzlLeDk3TjJ2UHZQWkcwVnJNZmZnTEJHRkJqdGROTXp0VU50Q0hkSTRrZDlQY080SGZEZTBLbVV6YmdBYU1mVThyUFVyWFZNalpDQWR1aHRBdWJ3Ti1PMHZHckZfQnlaSHpVTG5CWGNKcTU2Uk9RSGktUDJaTkZFakxKS2FPYV8yOF8y?oc=5",
    "source": "Livemint",
    "ts": "2026-12-20T17:45+04:00",
    "players": [
@@ -364,17 +375,6 @@
    "ts": "2026-12-20T13:46+04:00",
    "players": [
     "nvidia"
-   ],
-   "lang": "en"
-  },
-  {
-   "cat": "company",
-   "title": "Microsoft AI CEO Calls for Wealth Taxes to Fund UBI",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeFNXdmMzZ1oyNmZFMG40UTRLbEVzbkFTaXB6VHVNdE9uOC1xdURuel9sNWE3NmJBdWZZWVhkeEVzY0tkWDdvRTBMdnFvbGFPb1V1cDN4TzF0cWVCbWRMelBJZTRUZUY0S3R2YUMyeVhoTVVYdEdWSFF4aXBMRFQ2RzlPbmJDZVdhY0tMSnlsRmMwdw?oc=5",
-   "source": "Bitcoin News",
-   "ts": "2026-12-20T13:38+04:00",
-   "players": [
-    "microsoft"
    ],
    "lang": "en"
   },
@@ -1323,9 +1323,9 @@
   },
   {
    "cat": "rank",
-   "title": "ROBOTERA Tops Embodied AI Benchmark RoboDojo Without Additional Data or Agent RSI",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tNjRadjdtS2NHU3pXWnpjUUVsQ0VyTndsMjVvZ0hkRGxCcndvT0xPMGZfMUcyZUEwN0E2T2hFQS00MjNCTEs0bE5zRVdCZkJZYkIwalVBVnR1X0VtRlE?oc=5",
-   "source": "digitimes",
+   "title": "E-Commerce Scraper: 4 Providers Benchmarked",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9UemNpRnE1ZTlkNXB1QnhEb3B0R2k4RmI4cXNFS1Zsa2RrMTQtTDdMYXcwY3JkczZ1dHQ5YVBOY3MxRU9oc2Q1SF9walp2X1JJRXc?oc=5",
+   "source": "AIMultiple",
    "ts": "2026-12-17T12:00+04:00",
    "players": [],
    "lang": "en"
@@ -1488,8 +1488,8 @@
   {
    "id": "openai",
    "name": "OpenAI",
-   "n48": 10,
-   "latest": "OpenAI shows the AI self-optimization potential Anthropic warned about"
+   "n48": 11,
+   "latest": "OpenAI faces tougher lending terms as creditors scrutinize AI spending plans: FT"
   },
   {
    "id": "nvidia",
@@ -1502,12 +1502,6 @@
    "name": "G42 / UAE",
    "n48": 5,
    "latest": "«الوطني» يدعو إلى توظيف الذكاء الاصطناعي في البرامج الأكاديمية"
-  },
-  {
-   "id": "microsoft",
-   "name": "Microsoft",
-   "n48": 4,
-   "latest": "AI could wipe out millions of jobs: Why Microsoft AI chief Mustafa Suleyman wants to tax the rich"
   },
   {
    "id": "deepseek",
@@ -1526,6 +1520,12 @@
    "name": "Meta",
    "n48": 3,
    "latest": "Apple Recap: Meta's AI Glasses Lead, Micron Deal and Trump Ballroom Scrutiny - Apple (NASDAQ:AAPL)"
+  },
+  {
+   "id": "microsoft",
+   "name": "Microsoft",
+   "n48": 3,
+   "latest": "AI could wipe out millions of jobs: Why Microsoft AI chief Mustafa Suleyman wants to tax the rich"
   },
   {
    "id": "mistral",
@@ -2199,7 +2199,7 @@
    "what_ar": "تقييم Elo من مواجهات يحكم فيها نموذج آلي (ليس موقع LMArena الرسمي)",
    "source": "openlm.ai",
    "url": "https://openlm.ai/chatbot-arena/",
-   "asof": "2026-12-20T18:04+04:00",
+   "asof": "2026-12-20T18:14+04:00",
    "latest_release": "",
    "items": [
     {
@@ -2346,13 +2346,13 @@
    "who": "Polymarket",
    "who_type": "crowd",
    "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
-   "asof": "2026-12-20T18:04+04:00",
+   "asof": "2026-12-20T18:14+04:00",
    "resolves": "2027-01-01",
-   "volume_usd": 7943063,
+   "volume_usd": 7944445,
    "outcomes": [
     {
      "label": "OpenAI",
-     "p": 77.0
+     "p": 76.6
     },
     {
      "label": "Anthropic",
@@ -2371,17 +2371,17 @@
    "who": "Polymarket",
    "who_type": "crowd",
    "url": "https://polymarket.com/event/next-claude-opus-released-byptptpt-20260923144500000",
-   "asof": "2026-12-20T18:04+04:00",
+   "asof": "2026-12-20T18:14+04:00",
    "resolves": "2027-02-01",
-   "volume_usd": 704072,
+   "volume_usd": 704151,
    "outcomes": [
     {
      "label": "January 31",
-     "p": 92.3
+     "p": 91.8
     },
     {
      "label": "January 15",
-     "p": 80.5
+     "p": 81.0
     },
     {
      "label": "January 8",
@@ -2396,7 +2396,7 @@
    "who": "Polymarket",
    "who_type": "crowd",
    "url": "https://polymarket.com/event/openai-announces-it-has-achieved-agi-before-2027",
-   "asof": "2026-12-20T18:04+04:00",
+   "asof": "2026-12-20T18:14+04:00",
    "resolves": "2027-01-01",
    "volume_usd": 453682,
    "outcomes": [
@@ -2413,13 +2413,13 @@
    "who": "Polymarket",
    "who_type": "crowd",
    "url": "https://polymarket.com/event/next-google-gemini-pro-model-arena-debut",
-   "asof": "2026-12-20T18:04+04:00",
+   "asof": "2026-12-20T18:14+04:00",
    "resolves": "2027-01-01",
    "volume_usd": 387275,
    "outcomes": [
     {
      "label": "1495+",
-     "p": 3.6
+     "p": 3.4
     },
     {
      "label": "1470+",
@@ -2438,7 +2438,7 @@
    "who": "Polymarket",
    "who_type": "crowd",
    "url": "https://polymarket.com/event/which-companies-will-have-a-1-ai-model-by-december-31",
-   "asof": "2026-12-20T18:04+04:00",
+   "asof": "2026-12-20T18:14+04:00",
    "resolves": "2027-01-01",
    "volume_usd": 379149,
    "outcomes": [
@@ -2463,7 +2463,7 @@
    "who": "Polymarket",
    "who_type": "crowd",
    "url": "https://polymarket.com/event/will-a-chinese-company-have-the-best-ai-model-by-december-31",
-   "asof": "2026-12-20T18:04+04:00",
+   "asof": "2026-12-20T18:14+04:00",
    "resolves": "2027-01-01",
    "volume_usd": 362982,
    "outcomes": [
@@ -2484,7 +2484,7 @@
    "who": "Polymarket",
    "who_type": "crowd",
    "url": "https://polymarket.com/event/will-any-ai-model-reach-coding-arena-score-by-december-31",
-   "asof": "2026-12-20T18:04+04:00",
+   "asof": "2026-12-20T18:14+04:00",
    "resolves": "2027-01-01",
    "volume_usd": 288637,
    "outcomes": [
@@ -2505,7 +2505,7 @@
    "who": "Polymarket",
    "who_type": "crowd",
    "url": "https://polymarket.com/event/chatbot-arena-how-high-will-ai-score-by-december-31",
-   "asof": "2026-12-20T18:04+04:00",
+   "asof": "2026-12-20T18:14+04:00",
    "resolves": "2027-01-01",
    "volume_usd": 242561,
    "outcomes": [
@@ -2530,7 +2530,7 @@
    "who": "Polymarket",
    "who_type": "crowd",
    "url": "https://polymarket.com/event/which-companys-ai-will-first-hit-1550-on-chatbot-arena-in-2026",
-   "asof": "2026-12-20T18:04+04:00",
+   "asof": "2026-12-20T18:14+04:00",
    "resolves": "2027-01-01",
    "volume_usd": 180367,
    "outcomes": [
@@ -2555,7 +2555,7 @@
    "who": "Polymarket",
    "who_type": "crowd",
    "url": "https://polymarket.com/event/will-any-ai-model-reach-math-arena-score-by-december-31",
-   "asof": "2026-12-20T18:04+04:00",
+   "asof": "2026-12-20T18:14+04:00",
    "resolves": "2027-01-01",
    "volume_usd": 172933,
    "outcomes": [
@@ -2576,7 +2576,7 @@
    "who": "Polymarket",
    "who_type": "crowd",
    "url": "https://polymarket.com/event/anthropic-announces-bankruptcy-by",
-   "asof": "2026-12-20T18:04+04:00",
+   "asof": "2026-12-20T18:14+04:00",
    "resolves": "2030-01-01",
    "volume_usd": 4174307,
    "outcomes": [
@@ -2601,13 +2601,13 @@
    "who": "Polymarket",
    "who_type": "crowd",
    "url": "https://polymarket.com/event/openai-ipo-by",
-   "asof": "2026-12-20T18:04+04:00",
+   "asof": "2026-12-20T18:14+04:00",
    "resolves": "2027-07-01",
-   "volume_usd": 3294329,
+   "volume_usd": 3294994,
    "outcomes": [
     {
      "label": "June 30, 2027",
-     "p": 56.5
+     "p": 55.5
     },
     {
      "label": "March 31, 2027",
@@ -2626,7 +2626,7 @@
    "who": "Polymarket",
    "who_type": "crowd",
    "url": "https://polymarket.com/event/openai-ipo-closing-market-cap-above",
-   "asof": "2026-12-20T18:04+04:00",
+   "asof": "2026-12-20T18:14+04:00",
    "resolves": "2028-01-01",
    "volume_usd": 1625415,
    "outcomes": [
@@ -2651,13 +2651,13 @@
    "who": "Polymarket",
    "who_type": "crowd",
    "url": "https://polymarket.com/event/openai-ipo-closing-market-cap-554",
-   "asof": "2026-12-20T18:04+04:00",
+   "asof": "2026-12-20T18:14+04:00",
    "resolves": "2028-01-01",
    "volume_usd": 1306968,
    "outcomes": [
     {
      "label": "1.25T–1.5T",
-     "p": 26.5
+     "p": 24.5
     },
     {
      "label": "1.5T+",
@@ -2676,7 +2676,7 @@
    "who": "Manifold",
    "who_type": "crowd",
    "url": "https://manifold.markets/RemNi/will-we-get-agi-before-2028-ff560f9e9346",
-   "asof": "2026-12-20T18:04+04:00",
+   "asof": "2026-12-20T18:14+04:00",
    "resolves": "2028-03-04",
    "bettors": 366,
    "outcomes": [
@@ -2692,7 +2692,7 @@
    "who": "Manifold",
    "who_type": "crowd",
    "url": "https://manifold.markets/RemNi/will-we-get-agi-before-2030",
-   "asof": "2026-12-20T18:04+04:00",
+   "asof": "2026-12-20T18:14+04:00",
    "resolves": "2030-03-02",
    "bettors": 360,
    "outcomes": [
@@ -2708,7 +2708,7 @@
    "who": "Manifold",
    "who_type": "crowd",
    "url": "https://manifold.markets/RemNi/will-we-get-agi-before-2027-d7b5f2b00ace",
-   "asof": "2026-12-20T18:04+04:00",
+   "asof": "2026-12-20T18:14+04:00",
    "resolves": "2027-03-02",
    "bettors": 358,
    "outcomes": [
@@ -2724,7 +2724,7 @@
    "who": "Manifold",
    "who_type": "crowd",
    "url": "https://manifold.markets/komplexkonjugat/will-we-have-at-least-one-more-ai-w",
-   "asof": "2026-12-20T18:04+04:00",
+   "asof": "2026-12-20T18:14+04:00",
    "resolves": "",
    "bettors": 262,
    "outcomes": [
@@ -2740,7 +2740,7 @@
    "who": "Manifold",
    "who_type": "crowd",
    "url": "https://manifold.markets/RemNi/will-we-get-agi-before-2032",
-   "asof": "2026-12-20T18:04+04:00",
+   "asof": "2026-12-20T18:14+04:00",
    "resolves": "2032-03-02",
    "bettors": 249,
    "outcomes": [
@@ -2756,7 +2756,7 @@
    "who": "Manifold",
    "who_type": "crowd",
    "url": "https://manifold.markets/dreev/superhuman-mathematical-problem-sol",
-   "asof": "2026-12-20T18:04+04:00",
+   "asof": "2026-12-20T18:14+04:00",
    "resolves": "2030-01-01",
    "bettors": 201,
    "outcomes": [
@@ -2765,15 +2765,6 @@
      "p": 93.1
     }
    ]
-  },
-  {
-   "kind": "press",
-   "claim": "Elad Gil's 2027 AI forecast: More powerful agents, bigger cyber risks and a widening divide",
-   "who": "CTech",
-   "who_type": "press",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrX2hUNzI5djktVnJUYzNOUHRJeHBKTXEwNE9leGwyMjBsRTNUX3BlcVVyMWJnVUg4ZGpXbFJyaVlBamxJeTRMeUZJMzcwOE1zajZuXzl3dVdLTURZMUFpU0VIclVVZWdX?oc=5",
-   "asof": "2026-12-19T21:36+04:00",
-   "lang": "en"
   },
   {
    "kind": "press",
@@ -2796,19 +2787,28 @@
   {
    "kind": "press",
    "claim": "طفرة الذكاء الاصطناعي تهز توقعات نمو الاقتصاد الأميركي في 2027",
-   "who": "العربي الجديد",
+   "who": "www.aajsa.com",
    "who_type": "press",
-   "url": "https://news.google.com/rss/articles/CBMi4wNBVV95cUxQeU5zOUVKNzJFZjNmTWUyWDk4YjViQTl1OTlHZ0Vhdm4xRmE2OHVoRk14NTFtaVhxYjM4eVdjdjBMWWtLN2ExNy1ZMkNDXy1Gd09LZkowdjRTUDQ0ZU5mc1U2eVJhV1RHVEJsb2pCRnZPUU1uRE83emt0Q1pYOUJmdWcxdXNOc0RYV0gtV3llbFhCVWo5MUl6WV9GTVVPT0ZyajNyamtRQUoyNm4wZy1iMlpIN055VURPS19nUWl0cHRPS1gwaEYzY19MN3dtcnhuVnVUTTg2OGdzcUJYQ1IzNFd2LU5HX2ZfeVJaNm9xZmVZZTJqSUppVXg2bUVrV3g5aVRLcUc2UEhpOGQ2ekZWX3VQb3ZXSjNVN3hQMmRxYmRUeWkxbi1LdXVJUzNyZkYyaWoxR25VeUY5d0cwWlB3MlNFVVZqdXlhZmRsbk1aTEc4azFEbk9MdUxoeXUxQW8xTlVMSVhBVndkQkhsMW1EbExycV93Yk9xRi1LUFlXRVFVX1NJQ0V1ZEswcW10YVp4LWdnVWs2R0tta1ZQZHJ0aGZobGwwdWJleUN0aGhob0NjSTJJZnEwTzlCWFcwMGU3Z1pEZEphcHJnLURWSU9scnNyRG9sXzZ3eFVvYk0zS3RKT1nSAegDQVVfeXFMT1Vwd1k5Mld5R0hpdkJpVVhVeURnWDdyN0RVS016X1ExR1pUelFubHo5M3FselpEZ1ZBTUlSYkhwQWtiQXBmUzV4clJ2UUpDeGtPUEd1a0FuR2R1MlFxenlzYlZNUnRyQmFWbGR1NkN2OEg5WXNuR1hDVDhQVnRUNER4TzVNWXdLNDZPUnFxNEdrOGxaN1BkS2hOejVpUDljRUhMdnJ3ajBJcGN4cjZQVkEydHktWm1BWk5Iem1WcDEzbFcxZU45ZHhpNHhPc2JXeW1ndzJQN3o5eW1WSHJyQzBxR3lZcEZXbndiM2xQbGtuQ00wWDRUR09qQTlNLV84RXNIOExFT2gtSXo2TmFHV05kRFpYaTdzRFVCSG5hbU9nSmxLX3ZiUWoxN1FlajZOcE5ZNmM3MUxxU3QzZkprNkJtVEpONzBXNzlubC1pc1NYMl80NG9wX2hQd1lId3NRR0dEcnAzY2tnOGQxTkpVYUNDTkRqNmloRW9ITE9NVVpzX0daaVFyMTVuZDk3UWlDb2tHOEk2MzNGd0JKYjBGSTRiTWwtSTRIY3dCZW5yOUZSa2oyVTZXNWE5Q0d4c281WV8zR3Y0Ui04WFp2azNhSk9jSzgxeTdvd0RTNUpmQWNzMnduc1pZS3k?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxPZ09YMElfZDNZQmdQOTZlZnBYV2s0U1N5UE04eDF0TVRNUjJVdndVcklpTWxLd2VSWEVZR05KWDMzQVZBVjBsckROMDRpQmFZamZ5cnlWTTZDcWl1S2llQ0lTN0ZkQWlaUGw1YmVfUmFvN1N6MjJVN0tmZTd3VTlUTG5rTFc3MDRPUi1VSjVPQm9VV2NzX25PUFdRMVBjQm9PZFh4NVVlMzVHS0d2VkM0al9sSURlMTlqZm9lY3RLclRlSER3RnRlWUh3ejhvMkNzNG5FQl9OT0V3TDNqOXRmX3dPcXNTeFR6R2h1dHdMWVN5bTMxcXhnbnFaa2g0NVBYZkJ1enNEWlR5bm9ZVjVhWmFnSEJhRktEV2JqcE4wMUlIVlJRc2JqS20tS0FyZGJvOThzV3hfakJ5ZmdQZHZKNnBCYkZYT1pscTFaenFuV1gwRERfZ0ZrWlVsbndSU1FCWU41OVVHVXZjMnVzbVRvLUZqcFQ0QmFZVTJZR0Jpd1hlLURPSnRVZ2ZuVlFYcjl2SWFhQkl1ZUhUT2ZoNGQ0Q0dBUGZUblpsUkxsVDJoWEt4b2p5T0ZiaV9DVGlHNDI1UnI0UWNjT3N1S1h1RlhKcWtLckJXM09BeFgteF9B?oc=5",
    "asof": "2026-12-14T23:50+04:00",
    "lang": "ar"
   },
   {
    "kind": "press",
-   "claim": "2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control",
-   "who": "SecurityWeek",
+   "claim": "Broadcom raises fiscal 2027 AI revenue forecast on strong chip demand",
+   "who": "Reuters",
    "who_type": "press",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORXp5cjBZMldGd21jVnRGWnpveTdfUUhURnl4THE2bDZGNm1wREtoNF9JOS1QQjAyZEwwanh2SFZraGRqLUhOZ0NkRlUzWlJfNzZuN195MVhLNndJUXluYVdfbF96YXlySzJWeTBRRHB4U2RTSk5TZzlZSE5uQ1VJR1RqZXdiVk9zYWJRRUlvbFVtNnhsQkxMYWYxaTNEOGpzSEhldtIBqgFBVV95cUxQUXRQc3Zwd0Zjd2FrNHkxSjJCVW9mYWRTa0J2SllmbDRsM0xxRS1XZFRLVGVBc2MzUVJBa0RtNUFWMUVaU3ZxbWhpcFpoYmJvby1YNzY2X3ZPQmNJQkozVGRuWUVPNTN2eXlJbkE1eTRzc0hOd0pnOG41dzFKMk5ZT05nZjRBUHF4cG9GOFRFVHNJOGRoMm00WXpDVDRQbGRSZURqS002dGhrUQ?oc=5",
-   "asof": "2026-12-10T12:00+04:00",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMW5fSF8xNjdVcFVUTUFKbEhHbUNTNnRWRXNxR3F1NTk4SllBd2Z0T05WMlhPTVMzNDhNNXBQSzVER3hNTXhQNEc3aGpNQjhIRjlwR3BvSFNpLXJ1c1JYc2ZfSGxDU2Q4VnZBUk1pcDBiRXE1c1drSEM5UFhabmRKRDB6YW9ld1VtdUd0T2RWeWxBVWZDcm16M042MGhRWWZSR1Fwc3Z1V1VxdEV5YmFzVA?oc=5",
+   "asof": "2026-12-14T12:00+04:00",
+   "lang": "en"
+  },
+  {
+   "kind": "press",
+   "claim": "Bill Gates Predicts AI Will Drive Weekly Cyberattacks Over Next Year",
+   "who": "PYMNTS.com",
+   "who_type": "press",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaGNmbENWT3NDUnV3ZTRnTGdfTkhpeEJWd1VDYTBrd1BLSTgtbU0wN1JJN21QLVlEdGdDN2oxZldHdG53RHl4M3o1RHhYMWQxc2lDa0x3Y1VCT1Vza3RwMS1EMC1yS05yNEE1Z2VuSm9FZXgxb1FDYll5bng5THhOQU41ZTJ5QTJKb1F6bUhGMUtkaEZjckQwcmlBWWNaNWdzU1lmcWVjamE2ZDN2M3JSWnhicFRqSERKQndXLTF3RHJ1QXEt?oc=5",
+   "asof": "2026-12-11T12:00+04:00",
    "lang": "en"
   },
   {

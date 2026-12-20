@@ -1,7 +1,7 @@
 {
  "ok": false,
  "version": 2,
- "updated_at": "2026-12-20T22:54:29+04:00",
+ "updated_at": "2026-12-20T22:59:53+04:00",
  "timezone": "Asia/Dubai",
  "source": {
   "ar": "مكتب أبوظبي الإعلامي (RSS رسمي)",
@@ -13,7 +13,8 @@
   "procurement": "https://www.adgpg.gov.ae/"
  },
  "errors": [
-  "technology/ar: URLError"
+  "economy/ar: URLError",
+  "education/ar: URLError"
  ],
  "items": [
   {
@@ -31,11 +32,11 @@
    "date": "2026-12-16T00:00:00+04:00",
    "score": "high",
    "title": {
-    "ar": "Mohamed bin Zayed University of Artificial Intelligence opens applications for Global AI Leadership Program",
+    "ar": "جامعة محمد بن زايد للذكاء الاصطناعي تفتح باب التقديم لبرنامج القيادة العالمي في الذكاء الاصطناعي",
     "en": "Mohamed bin Zayed University of Artificial Intelligence opens applications for Global AI Leadership Program"
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/en/education/mohamed-bin-zayed-university-of-artificial-intelligence-opens-applications-for-global-ai-leadership-program/",
+    "ar": "https://www.mediaoffice.abudhabi/ar/education/mohamed-bin-zayed-university-of-artificial-intelligence-opens-applications-for-global-ai-leadership-program/",
     "en": "https://www.mediaoffice.abudhabi/en/education/mohamed-bin-zayed-university-of-artificial-intelligence-opens-applications-for-global-ai-leadership-program/"
    },
    "why": {
@@ -62,11 +63,11 @@
    "date": "2026-12-16T00:00:00+04:00",
    "score": "medium",
    "title": {
-    "ar": "بيورهيلث تحتفي بتخريج 166 مواطناً ومواطنة من الدفعة الرابعة لبرنامج «مركز التطوير الإماراتي»",
+    "ar": "PureHealth marks graduation of 166 students from 4th Emirati Development Centre programme",
     "en": "PureHealth marks graduation of 166 students from 4th Emirati Development Centre programme"
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/health/purehealth-marks-graduation-of-166-students-from-4th-emirati-development-centre-programme/",
+    "ar": "https://www.mediaoffice.abudhabi/en/health/purehealth-marks-graduation-of-166-students-from-4th-emirati-development-centre-programme/",
     "en": "https://www.mediaoffice.abudhabi/en/health/purehealth-marks-graduation-of-166-students-from-4th-emirati-development-centre-programme/"
    },
    "why": {
@@ -92,11 +93,11 @@
    "date": "2026-12-16T00:00:00+04:00",
    "score": "medium",
    "title": {
-    "ar": "كلية الإمارات للتطوير التربوي تحتفي بتخريج 364 معلماً يدعمون مستقبل التعليم في دولة الإمارات",
+    "ar": "Emirates College for Advanced Education marks graduation of 364 teachers, supporting future of UAE education",
     "en": "Emirates College for Advanced Education marks graduation of 364 teachers, supporting future of UAE education"
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/education/emirates-college-for-advanced-education-marks-graduation-of-364-teachers-supporting-future-of-uae-education/",
+    "ar": "https://www.mediaoffice.abudhabi/en/education/emirates-college-for-advanced-education-marks-graduation-of-364-teachers-supporting-future-of-uae-education/",
     "en": "https://www.mediaoffice.abudhabi/en/education/emirates-college-for-advanced-education-marks-graduation-of-364-teachers-supporting-future-of-uae-education/"
    },
    "why": {
@@ -122,11 +123,11 @@
    "date": "2026-12-15T00:00:00+04:00",
    "score": "high",
    "title": {
-    "ar": "2nd Cyber Run & Ride event to promote cybersecurity awareness in community sporting environment",
+    "ar": "النسخة الثانية من فعالية «سايبر ران آند رايد» تعزز الوعي بالأمن السيبراني في أجواء رياضية مجتمعية",
     "en": "2nd Cyber Run & Ride event to promote cybersecurity awareness in community sporting environment"
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/en/technology/2nd-cyber-run-ride-event-to-promote-cybersecurity-awareness-in-community-sporting-environment/",
+    "ar": "https://www.mediaoffice.abudhabi/ar/technology/2nd-cyber-run-ride-event-to-promote-cybersecurity-awareness-in-community-sporting-environment/",
     "en": "https://www.mediaoffice.abudhabi/en/technology/2nd-cyber-run-ride-event-to-promote-cybersecurity-awareness-in-community-sporting-environment/"
    },
    "why": {
@@ -152,11 +153,11 @@
    "date": "2026-12-14T00:00:00+04:00",
    "score": "medium",
    "title": {
-    "ar": "Abu Dhabi Investment Office partners with Virgin Galactic to assess feasibility of spaceflight operations in the emirate",
+    "ar": "مكتب أبوظبي للاستثمار يتعاون مع «فيرجن غالاكتيك» لدراسة جدوى إطلاق رحلات فضائية من الإمارة",
     "en": "Abu Dhabi Investment Office partners with Virgin Galactic to assess feasibility of spaceflight operations in the emirate"
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/en/technology/abu-dhabi-investment-office-partners-with-virgin-galactic-to-assess-feasibility-of-spaceflight-operations-in-the-emirate/",
+    "ar": "https://www.mediaoffice.abudhabi/ar/technology/abu-dhabi-investment-office-partners-with-virgin-galactic-to-assess-feasibility-of-spaceflight-operations-in-the-emirate/",
     "en": "https://www.mediaoffice.abudhabi/en/technology/abu-dhabi-investment-office-partners-with-virgin-galactic-to-assess-feasibility-of-spaceflight-operations-in-the-emirate/"
    },
    "why": {
@@ -182,11 +183,11 @@
    "date": "2026-12-14T00:00:00+04:00",
    "score": "high",
    "title": {
-    "ar": "Abu Dhabi Government Pavilion showcases AI-native government in action at GITEX Global 2026",
+    "ar": "حكومة أبوظبي تستعرض التطبيقات العملية لنموذج الحكومة القائمة على الذكاء الاصطناعي خلال معرض «جيتكس العالمي للتقنية 2026»",
     "en": "Abu Dhabi Government Pavilion showcases AI-native government in action at GITEX Global 2026"
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/en/technology/abu-dhabi-government-pavilion-showcases-ai-native-government-in-action-at-gitex-global-2026/",
+    "ar": "https://www.mediaoffice.abudhabi/ar/technology/abu-dhabi-government-pavilion-showcases-ai-native-government-in-action-at-gitex-global-2026/",
     "en": "https://www.mediaoffice.abudhabi/en/technology/abu-dhabi-government-pavilion-showcases-ai-native-government-in-action-at-gitex-global-2026/"
    },
    "why": {
@@ -196,6 +197,36 @@
    "act": {
     "ar": "جهّز عرض «وكيل ذكاء اصطناعي» قصيراً مرتبطاً بهذا الخبر.",
     "en": "Prepare a short \"AI agent\" offer tied to this news."
+   }
+  },
+  {
+   "id": "f605428e6ea5",
+   "cat": "education",
+   "cat_label": {
+    "ar": "تعليم",
+    "en": "Education"
+   },
+   "topic": "edu",
+   "topics": [
+    "edu"
+   ],
+   "date": "2026-12-14T00:00:00+04:00",
+   "score": "medium",
+   "title": {
+    "ar": "United Arab Emirates University marks graduation of 507 graduate students during its Golden Jubilee",
+    "en": "United Arab Emirates University marks graduation of 507 graduate students during its Golden Jubilee"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/en/education/united-arab-emirates-university-marks-graduation-of-507-graduate-students-during-its-golden-jubilee/",
+    "en": "https://www.mediaoffice.abudhabi/en/education/united-arab-emirates-university-marks-graduation-of-507-graduate-students-during-its-golden-jubilee/"
+   },
+   "why": {
+    "ar": "خبر رسمي في مجال «حل تعليمي» قد يفتح طلباً على خدماتنا.",
+    "en": "Official news in the \"Education tool\" area that can open demand for our services."
+   },
+   "act": {
+    "ar": "جهّز عرض «حل تعليمي» قصيراً مرتبطاً بهذا الخبر.",
+    "en": "Prepare a short \"Education tool\" offer tied to this news."
    }
   },
   {
@@ -242,11 +273,11 @@
    "date": "2026-12-13T00:00:00+04:00",
    "score": "high",
    "title": {
-    "ar": "Abu Dhabi develops food safety guidelines for testing novel foods, driving innovation in food technology sector",
+    "ar": "أبوظبي تدعم الابتكار في قطاع التكنولوجيا الغذائية عبر تطوير إرشادات السلامة الغذائية لعملية تذوُّق الأغذية المستحدثة",
     "en": "Abu Dhabi develops food safety guidelines for testing novel foods, driving innovation in food technology sector"
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/en/security/abu-dhabi-develops-food-safety-guidelines-for-testing-novel-foods-driving-innovation-in-food-technology-sector/",
+    "ar": "https://www.mediaoffice.abudhabi/ar/security/abu-dhabi-develops-food-safety-guidelines-for-testing-novel-foods-driving-innovation-in-food-technology-sector/",
     "en": "https://www.mediaoffice.abudhabi/en/security/abu-dhabi-develops-food-safety-guidelines-for-testing-novel-foods-driving-innovation-in-food-technology-sector/"
    },
    "why": {
@@ -304,11 +335,11 @@
    "date": "2026-12-12T00:00:00+04:00",
    "score": "medium",
    "title": {
-    "ar": "Abu Dhabi Investment Office and Finstreet sign agreement to expand SME access to private capital markets in Abu Dhabi",
+    "ar": "مكتب أبوظبي للاستثمار وفينستريت يوقّعان اتفاقية لتسهيل وصول الشركات الصغيرة والمتوسطة إلى أسواق رأس المال الخاص في أبوظبي",
     "en": "Abu Dhabi Investment Office and Finstreet sign agreement to expand SME access to private capital markets in Abu Dhabi"
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-investment-office-and-finstreet-sign-agreement-to-expand-sme-access-to-private-capital-markets-in-abu-dhabi/",
+    "ar": "https://www.mediaoffice.abudhabi/ar/economy/abu-dhabi-investment-office-and-finstreet-sign-agreement-to-expand-sme-access-to-private-capital-markets-in-abu-dhabi/",
     "en": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-investment-office-and-finstreet-sign-agreement-to-expand-sme-access-to-private-capital-markets-in-abu-dhabi/"
    },
    "why": {
@@ -336,11 +367,11 @@
    "date": "2026-12-11T00:00:00+04:00",
    "score": "high",
    "title": {
-    "ar": "Abu Dhabi launches programme to scale 100+ tech startups across tourism, culture, and creative industries to advance innovation",
+    "ar": "أبوظبي تطلق برنامجاً لدعم نمو أكثر من 100 شركة تكنولوجية ناشئة في قطاعات السياحة والثقافة والصناعات الإبداعية لتعزيز الابتكار",
     "en": "Abu Dhabi launches programme to scale 100+ tech startups across tourism, culture, and creative industries to advance innovation"
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/en/tourism/abu-dhabi-launches-programme-to-scale-100-plus-tech-startups-across-tourism-culture-and-creative-industries-to-advance-innovation/",
+    "ar": "https://www.mediaoffice.abudhabi/ar/tourism/abu-dhabi-launches-programme-to-scale-100-plus-tech-startups-across-tourism-culture-and-creative-industries-to-advance-innovation/",
     "en": "https://www.mediaoffice.abudhabi/en/tourism/abu-dhabi-launches-programme-to-scale-100-plus-tech-startups-across-tourism-culture-and-creative-industries-to-advance-innovation/"
    },
    "why": {
@@ -366,11 +397,11 @@
    "date": "2026-12-11T00:00:00+04:00",
    "score": "high",
    "title": {
-    "ar": "Statistics Centre – Abu Dhabi (SCAD) showcases AI-enabled solutions to enhance statistical production and evidence-based decision-making",
+    "ar": "مركز الإحصاء - أبوظبي يستعرض حلولاً توظّف الذكاء الاصطناعي لتطوير الإنتاج الإحصائي ودعم اتخاذ قرارات قائمة على الأدلة",
     "en": "Statistics Centre – Abu Dhabi (SCAD) showcases AI-enabled solutions to enhance statistical production and evidence-based decision-making"
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/en/government-affairs/statistics-centre-abu-dhabi-scad-showcases-ai-enabled-solutions-to-enhance-statistical-production-and-evidence-based-decision-making/",
+    "ar": "https://www.mediaoffice.abudhabi/ar/government-affairs/statistics-centre-abu-dhabi-scad-showcases-ai-enabled-solutions-to-enhance-statistical-production-and-evidence-based-decision-making/",
     "en": "https://www.mediaoffice.abudhabi/en/government-affairs/statistics-centre-abu-dhabi-scad-showcases-ai-enabled-solutions-to-enhance-statistical-production-and-evidence-based-decision-making/"
    },
    "why": {
@@ -397,11 +428,11 @@
    "date": "2026-12-11T00:00:00+04:00",
    "score": "high",
    "title": {
-    "ar": "Abu Dhabi Centre for Technical and Vocational Education and Training launches Skills Xplore bus, encouraging exploration of emerging technologies and practical skills",
+    "ar": "مركز أبوظبي للتعليم والتدريب التقني والمهني يطلق حافلة «اكتشِف المهارات» لتشجيع استكشاف التقنيات الناشئة واكتساب المهارات العملية",
     "en": "Abu Dhabi Centre for Technical and Vocational Education and Training launches Skills Xplore bus, encouraging exploration of emerging technologies and practical skills"
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/en/education/abu-dhabi-centre-for-technical-and-vocational-education-and-training-launches-skills-xplore-bus-encouraging-exploration-of-emerging-technologies-and-practical-skills/",
+    "ar": "https://www.mediaoffice.abudhabi/ar/education/abu-dhabi-centre-for-technical-and-vocational-education-and-training-launches-skills-xplore-bus-encouraging-exploration-of-emerging-technologies-and-practical-skills/",
     "en": "https://www.mediaoffice.abudhabi/en/education/abu-dhabi-centre-for-technical-and-vocational-education-and-training-launches-skills-xplore-bus-encouraging-exploration-of-emerging-technologies-and-practical-skills/"
    },
    "why": {
@@ -427,11 +458,11 @@
    "date": "2026-12-10T00:00:00+04:00",
    "score": "medium",
    "title": {
-    "ar": "مكتب أبوظبي للاستثمار و«سيتي» يوقّعان اتفاقية لاستقطاب الشركات العالمية إلى أبوظبي",
+    "ar": "Abu Dhabi Investment Office and Citi sign agreement to attract global businesses to Abu Dhabi",
     "en": "Abu Dhabi Investment Office and Citi sign agreement to attract global businesses to Abu Dhabi"
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/economy/abu-dhabi-investment-office-and-citi-sign-agreement-to-attract-global-businesses-to-abu-dhabi/",
+    "ar": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-investment-office-and-citi-sign-agreement-to-attract-global-businesses-to-abu-dhabi/",
     "en": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-investment-office-and-citi-sign-agreement-to-attract-global-businesses-to-abu-dhabi/"
    },
    "why": {
@@ -457,11 +488,11 @@
    "date": "2026-12-10T00:00:00+04:00",
    "score": "medium",
    "title": {
-    "ar": "مكتب أبوظبي للاستثمار وستاندرد تشارترد يوقعان اتفاقية لتعزيز التعاون المالي والاستثماري بين أبوظبي والأسواق العالمية",
+    "ar": "Abu Dhabi Investment Office and Standard Chartered sign agreement to strengthen financial and investment cooperation between Abu Dhabi and global markets",
     "en": "Abu Dhabi Investment Office and Standard Chartered sign agreement to strengthen financial and investment cooperation between Abu Dhabi and global markets"
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/economy/abu-dhabi-investment-office-and-standard-chartered-sign-agreement-to-strengthen-financial-and-investment-cooperation-between-abu-dhabi-and-global-markets/",
+    "ar": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-investment-office-and-standard-chartered-sign-agreement-to-strengthen-financial-and-investment-cooperation-between-abu-dhabi-and-global-markets/",
     "en": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-investment-office-and-standard-chartered-sign-agreement-to-strengthen-financial-and-investment-cooperation-between-abu-dhabi-and-global-markets/"
    },
    "why": {
@@ -488,11 +519,11 @@
    "date": "2026-12-10T00:00:00+04:00",
    "score": "high",
    "title": {
-    "ar": "مكتب أبوظبي للاستثمار يوقع اتفاقية مع «ويشين باي» لتطوير حلول المدفوعات الرقمية في الشرق الأوسط",
+    "ar": "Abu Dhabi Investment Office signs agreement with Weixin Pay to advance digital payments ecosystem in Middle East",
     "en": "Abu Dhabi Investment Office signs agreement with Weixin Pay to advance digital payments ecosystem in Middle East"
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/economy/abu-dhabi-investment-office-signs-agreement-with-weixin-pay-to-advance-digital-payments-ecosystem-in-middle-east/",
+    "ar": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-investment-office-signs-agreement-with-weixin-pay-to-advance-digital-payments-ecosystem-in-middle-east/",
     "en": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-investment-office-signs-agreement-with-weixin-pay-to-advance-digital-payments-ecosystem-in-middle-east/"
    },
    "why": {
@@ -519,11 +550,11 @@
    "date": "2026-12-10T00:00:00+04:00",
    "score": "high",
    "title": {
-    "ar": "أبوظبي تعزِّز منظومتها التكنولوجية العالمية بإطلاق برنامج البيئة التنظيمية التجريبية «‎Sandbox»‎ من Hub71",
+    "ar": "Abu Dhabi advances global technology ecosystem with launch of Hub71 Sandbox Programme",
     "en": "Abu Dhabi advances global technology ecosystem with launch of Hub71 Sandbox Programme"
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/economy/abu-dhabi-advances-global-technology-ecosystem-with-launch-of-hub71-sandbox-programme/",
+    "ar": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-advances-global-technology-ecosystem-with-launch-of-hub71-sandbox-programme/",
     "en": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-advances-global-technology-ecosystem-with-launch-of-hub71-sandbox-programme/"
    },
    "why": {
@@ -552,11 +583,11 @@
    "date": "2026-12-10T00:00:00+04:00",
    "score": "high",
    "title": {
-    "ar": "جامعة خليفة تسهم في بحوث دولية ومبادرات للشباب لتعزيز الأمن المائي العالمي ضمن مشاركتها في مؤتمر الأمم المتحدة للمياه 2026",
+    "ar": "Khalifa University contributes to international research and youth initiatives to advance global water security at 2026 UN Water Conference",
     "en": "Khalifa University contributes to international research and youth initiatives to advance global water security at 2026 UN Water Conference"
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/education/khalifa-university-contributes-to-international-research-and-youth-initiatives-to-advance-global-water-security-at-2026-un-water-conference/",
+    "ar": "https://www.mediaoffice.abudhabi/en/education/khalifa-university-contributes-to-international-research-and-youth-initiatives-to-advance-global-water-security-at-2026-un-water-conference/",
     "en": "https://www.mediaoffice.abudhabi/en/education/khalifa-university-contributes-to-international-research-and-youth-initiatives-to-advance-global-water-security-at-2026-un-water-conference/"
    },
    "why": {
@@ -575,11 +606,11 @@
    "topic": "ai",
    "service": "agent",
    "title": {
-    "ar": "Mohamed bin Zayed University of Artificial Intelligence opens applications for Global AI Leadership Program",
+    "ar": "جامعة محمد بن زايد للذكاء الاصطناعي تفتح باب التقديم لبرنامج القيادة العالمي في الذكاء الاصطناعي",
     "en": "Mohamed bin Zayed University of Artificial Intelligence opens applications for Global AI Leadership Program"
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/en/education/mohamed-bin-zayed-university-of-artificial-intelligence-opens-applications-for-global-ai-leadership-program/",
+    "ar": "https://www.mediaoffice.abudhabi/ar/education/mohamed-bin-zayed-university-of-artificial-intelligence-opens-applications-for-global-ai-leadership-program/",
     "en": "https://www.mediaoffice.abudhabi/en/education/mohamed-bin-zayed-university-of-artificial-intelligence-opens-applications-for-global-ai-leadership-program/"
    },
    "service_label": {
@@ -596,11 +627,11 @@
    "topic": "edu",
    "service": "edu",
    "title": {
-    "ar": "بيورهيلث تحتفي بتخريج 166 مواطناً ومواطنة من الدفعة الرابعة لبرنامج «مركز التطوير الإماراتي»",
+    "ar": "PureHealth marks graduation of 166 students from 4th Emirati Development Centre programme",
     "en": "PureHealth marks graduation of 166 students from 4th Emirati Development Centre programme"
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/health/purehealth-marks-graduation-of-166-students-from-4th-emirati-development-centre-programme/",
+    "ar": "https://www.mediaoffice.abudhabi/en/health/purehealth-marks-graduation-of-166-students-from-4th-emirati-development-centre-programme/",
     "en": "https://www.mediaoffice.abudhabi/en/health/purehealth-marks-graduation-of-166-students-from-4th-emirati-development-centre-programme/"
    },
    "service_label": {
@@ -617,11 +648,11 @@
    "topic": "edu",
    "service": "edu",
    "title": {
-    "ar": "كلية الإمارات للتطوير التربوي تحتفي بتخريج 364 معلماً يدعمون مستقبل التعليم في دولة الإمارات",
+    "ar": "Emirates College for Advanced Education marks graduation of 364 teachers, supporting future of UAE education",
     "en": "Emirates College for Advanced Education marks graduation of 364 teachers, supporting future of UAE education"
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/education/emirates-college-for-advanced-education-marks-graduation-of-364-teachers-supporting-future-of-uae-education/",
+    "ar": "https://www.mediaoffice.abudhabi/en/education/emirates-college-for-advanced-education-marks-graduation-of-364-teachers-supporting-future-of-uae-education/",
     "en": "https://www.mediaoffice.abudhabi/en/education/emirates-college-for-advanced-education-marks-graduation-of-364-teachers-supporting-future-of-uae-education/"
    },
    "service_label": {
@@ -638,11 +669,11 @@
    "topic": "digital",
    "service": "digital",
    "title": {
-    "ar": "2nd Cyber Run & Ride event to promote cybersecurity awareness in community sporting environment",
+    "ar": "النسخة الثانية من فعالية «سايبر ران آند رايد» تعزز الوعي بالأمن السيبراني في أجواء رياضية مجتمعية",
     "en": "2nd Cyber Run & Ride event to promote cybersecurity awareness in community sporting environment"
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/en/technology/2nd-cyber-run-ride-event-to-promote-cybersecurity-awareness-in-community-sporting-environment/",
+    "ar": "https://www.mediaoffice.abudhabi/ar/technology/2nd-cyber-run-ride-event-to-promote-cybersecurity-awareness-in-community-sporting-environment/",
     "en": "https://www.mediaoffice.abudhabi/en/technology/2nd-cyber-run-ride-event-to-promote-cybersecurity-awareness-in-community-sporting-environment/"
    },
    "service_label": {
@@ -659,11 +690,11 @@
    "topic": "invest",
    "service": "invest",
    "title": {
-    "ar": "Abu Dhabi Investment Office partners with Virgin Galactic to assess feasibility of spaceflight operations in the emirate",
+    "ar": "مكتب أبوظبي للاستثمار يتعاون مع «فيرجن غالاكتيك» لدراسة جدوى إطلاق رحلات فضائية من الإمارة",
     "en": "Abu Dhabi Investment Office partners with Virgin Galactic to assess feasibility of spaceflight operations in the emirate"
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/en/technology/abu-dhabi-investment-office-partners-with-virgin-galactic-to-assess-feasibility-of-spaceflight-operations-in-the-emirate/",
+    "ar": "https://www.mediaoffice.abudhabi/ar/technology/abu-dhabi-investment-office-partners-with-virgin-galactic-to-assess-feasibility-of-spaceflight-operations-in-the-emirate/",
     "en": "https://www.mediaoffice.abudhabi/en/technology/abu-dhabi-investment-office-partners-with-virgin-galactic-to-assess-feasibility-of-spaceflight-operations-in-the-emirate/"
    },
    "service_label": {
@@ -680,16 +711,37 @@
    "topic": "ai",
    "service": "agent",
    "title": {
-    "ar": "Abu Dhabi Government Pavilion showcases AI-native government in action at GITEX Global 2026",
+    "ar": "حكومة أبوظبي تستعرض التطبيقات العملية لنموذج الحكومة القائمة على الذكاء الاصطناعي خلال معرض «جيتكس العالمي للتقنية 2026»",
     "en": "Abu Dhabi Government Pavilion showcases AI-native government in action at GITEX Global 2026"
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/en/technology/abu-dhabi-government-pavilion-showcases-ai-native-government-in-action-at-gitex-global-2026/",
+    "ar": "https://www.mediaoffice.abudhabi/ar/technology/abu-dhabi-government-pavilion-showcases-ai-native-government-in-action-at-gitex-global-2026/",
     "en": "https://www.mediaoffice.abudhabi/en/technology/abu-dhabi-government-pavilion-showcases-ai-native-government-in-action-at-gitex-global-2026/"
    },
    "service_label": {
     "ar": "وكيل ذكاء اصطناعي",
     "en": "AI agent"
+   },
+   "step": {
+    "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
+    "en": "Write a one-page service offer for this sector, citing the official news source."
+   }
+  },
+  {
+   "id": "o-f605428e6ea5",
+   "topic": "edu",
+   "service": "edu",
+   "title": {
+    "ar": "United Arab Emirates University marks graduation of 507 graduate students during its Golden Jubilee",
+    "en": "United Arab Emirates University marks graduation of 507 graduate students during its Golden Jubilee"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/en/education/united-arab-emirates-university-marks-graduation-of-507-graduate-students-during-its-golden-jubilee/",
+    "en": "https://www.mediaoffice.abudhabi/en/education/united-arab-emirates-university-marks-graduation-of-507-graduate-students-during-its-golden-jubilee/"
+   },
+   "service_label": {
+    "ar": "حل تعليمي",
+    "en": "Education tool"
    },
    "step": {
     "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
@@ -716,27 +768,6 @@
     "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
     "en": "Write a one-page service offer for this sector, citing the official news source."
    }
-  },
-  {
-   "id": "o-a73d79bb42a1",
-   "topic": "digital",
-   "service": "digital",
-   "title": {
-    "ar": "Abu Dhabi develops food safety guidelines for testing novel foods, driving innovation in food technology sector",
-    "en": "Abu Dhabi develops food safety guidelines for testing novel foods, driving innovation in food technology sector"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/en/security/abu-dhabi-develops-food-safety-guidelines-for-testing-novel-foods-driving-innovation-in-food-technology-sector/",
-    "en": "https://www.mediaoffice.abudhabi/en/security/abu-dhabi-develops-food-safety-guidelines-for-testing-novel-foods-driving-innovation-in-food-technology-sector/"
-   },
-   "service_label": {
-    "ar": "تحول رقمي",
-    "en": "Digital service"
-   },
-   "step": {
-    "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
-    "en": "Write a one-page service offer for this sector, citing the official news source."
-   }
   }
  ],
  "sugg": [
@@ -752,7 +783,7 @@
     "en": "Write a one-page service offer for this sector, citing the official news source."
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/en/education/mohamed-bin-zayed-university-of-artificial-intelligence-opens-applications-for-global-ai-leadership-program/",
+    "ar": "https://www.mediaoffice.abudhabi/ar/education/mohamed-bin-zayed-university-of-artificial-intelligence-opens-applications-for-global-ai-leadership-program/",
     "en": "https://www.mediaoffice.abudhabi/en/education/mohamed-bin-zayed-university-of-artificial-intelligence-opens-applications-for-global-ai-leadership-program/"
    }
   },
@@ -768,7 +799,7 @@
     "en": "Write a one-page service offer for this sector, citing the official news source."
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/health/purehealth-marks-graduation-of-166-students-from-4th-emirati-development-centre-programme/",
+    "ar": "https://www.mediaoffice.abudhabi/en/health/purehealth-marks-graduation-of-166-students-from-4th-emirati-development-centre-programme/",
     "en": "https://www.mediaoffice.abudhabi/en/health/purehealth-marks-graduation-of-166-students-from-4th-emirati-development-centre-programme/"
    }
   },
@@ -784,7 +815,7 @@
     "en": "Write a one-page service offer for this sector, citing the official news source."
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/education/emirates-college-for-advanced-education-marks-graduation-of-364-teachers-supporting-future-of-uae-education/",
+    "ar": "https://www.mediaoffice.abudhabi/en/education/emirates-college-for-advanced-education-marks-graduation-of-364-teachers-supporting-future-of-uae-education/",
     "en": "https://www.mediaoffice.abudhabi/en/education/emirates-college-for-advanced-education-marks-graduation-of-364-teachers-supporting-future-of-uae-education/"
    }
   },
@@ -800,7 +831,7 @@
     "en": "Write a one-page service offer for this sector, citing the official news source."
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/en/technology/2nd-cyber-run-ride-event-to-promote-cybersecurity-awareness-in-community-sporting-environment/",
+    "ar": "https://www.mediaoffice.abudhabi/ar/technology/2nd-cyber-run-ride-event-to-promote-cybersecurity-awareness-in-community-sporting-environment/",
     "en": "https://www.mediaoffice.abudhabi/en/technology/2nd-cyber-run-ride-event-to-promote-cybersecurity-awareness-in-community-sporting-environment/"
    }
   },
@@ -816,7 +847,7 @@
     "en": "Write a one-page service offer for this sector, citing the official news source."
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/en/technology/abu-dhabi-investment-office-partners-with-virgin-galactic-to-assess-feasibility-of-spaceflight-operations-in-the-emirate/",
+    "ar": "https://www.mediaoffice.abudhabi/ar/technology/abu-dhabi-investment-office-partners-with-virgin-galactic-to-assess-feasibility-of-spaceflight-operations-in-the-emirate/",
     "en": "https://www.mediaoffice.abudhabi/en/technology/abu-dhabi-investment-office-partners-with-virgin-galactic-to-assess-feasibility-of-spaceflight-operations-in-the-emirate/"
    }
   },
@@ -832,8 +863,24 @@
     "en": "Write a one-page service offer for this sector, citing the official news source."
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/en/technology/abu-dhabi-government-pavilion-showcases-ai-native-government-in-action-at-gitex-global-2026/",
+    "ar": "https://www.mediaoffice.abudhabi/ar/technology/abu-dhabi-government-pavilion-showcases-ai-native-government-in-action-at-gitex-global-2026/",
     "en": "https://www.mediaoffice.abudhabi/en/technology/abu-dhabi-government-pavilion-showcases-ai-native-government-in-action-at-gitex-global-2026/"
+   }
+  },
+  {
+   "id": "s-o-f605428e6ea5",
+   "topic": "edu",
+   "t": {
+    "ar": "جهّز عرض «حل تعليمي» من فرصة اليوم",
+    "en": "Prepare an offer for: Education tool (from today’s opportunity)"
+   },
+   "b": {
+    "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
+    "en": "Write a one-page service offer for this sector, citing the official news source."
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/en/education/united-arab-emirates-university-marks-graduation-of-507-graduate-students-during-its-golden-jubilee/",
+    "en": "https://www.mediaoffice.abudhabi/en/education/united-arab-emirates-university-marks-graduation-of-507-graduate-students-during-its-golden-jubilee/"
    }
   },
   {
@@ -850,22 +897,6 @@
    "link": {
     "ar": "https://www.mediaoffice.abudhabi/ar/health/burjeel-cancer-institute-introduces-subcutaneous-keytruda-immunotherapy-as-faster-more-convenient-alternative-to-intravenous-treatment/",
     "en": "https://www.mediaoffice.abudhabi/en/health/burjeel-cancer-institute-introduces-subcutaneous-keytruda-immunotherapy-as-faster-more-convenient-alternative-to-intravenous-treatment/"
-   }
-  },
-  {
-   "id": "s-o-a73d79bb42a1",
-   "topic": "digital",
-   "t": {
-    "ar": "جهّز عرض «تحول رقمي» من فرصة اليوم",
-    "en": "Prepare an offer for: Digital service (from today’s opportunity)"
-   },
-   "b": {
-    "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
-    "en": "Write a one-page service offer for this sector, citing the official news source."
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/en/security/abu-dhabi-develops-food-safety-guidelines-for-testing-novel-foods-driving-innovation-in-food-technology-sector/",
-    "en": "https://www.mediaoffice.abudhabi/en/security/abu-dhabi-develops-food-safety-guidelines-for-testing-novel-foods-driving-innovation-in-food-technology-sector/"
    }
   }
  ],

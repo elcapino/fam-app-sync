@@ -1,7 +1,7 @@
 {
- "ok": true,
+ "ok": false,
  "version": 2,
- "updated_at": "2026-12-20T19:04:07+04:00",
+ "updated_at": "2026-12-20T19:09:26+04:00",
  "timezone": "Asia/Dubai",
  "source": {
   "ar": "مكتب أبوظبي الإعلامي (RSS رسمي)",
@@ -12,7 +12,9 @@
   "legislation": "https://www.uaelegislation.gov.ae/en",
   "procurement": "https://www.adgpg.gov.ae/"
  },
- "errors": [],
+ "errors": [
+  "education/ar: URLError"
+ ],
  "items": [
   {
    "id": "574cb6a992cb",
@@ -60,11 +62,11 @@
    "date": "2026-12-16T00:00:00+04:00",
    "score": "medium",
    "title": {
-    "ar": "بيورهيلث تحتفي بتخريج 166 مواطناً ومواطنة من الدفعة الرابعة لبرنامج «مركز التطوير الإماراتي»",
+    "ar": "PureHealth marks graduation of 166 students from 4th Emirati Development Centre programme",
     "en": "PureHealth marks graduation of 166 students from 4th Emirati Development Centre programme"
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/health/purehealth-marks-graduation-of-166-students-from-4th-emirati-development-centre-programme/",
+    "ar": "https://www.mediaoffice.abudhabi/en/health/purehealth-marks-graduation-of-166-students-from-4th-emirati-development-centre-programme/",
     "en": "https://www.mediaoffice.abudhabi/en/health/purehealth-marks-graduation-of-166-students-from-4th-emirati-development-centre-programme/"
    },
    "why": {
@@ -90,11 +92,11 @@
    "date": "2026-12-16T00:00:00+04:00",
    "score": "medium",
    "title": {
-    "ar": "كلية الإمارات للتطوير التربوي تحتفي بتخريج 364 معلماً يدعمون مستقبل التعليم في دولة الإمارات",
+    "ar": "Emirates College for Advanced Education marks graduation of 364 teachers, supporting future of UAE education",
     "en": "Emirates College for Advanced Education marks graduation of 364 teachers, supporting future of UAE education"
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/education/emirates-college-for-advanced-education-marks-graduation-of-364-teachers-supporting-future-of-uae-education/",
+    "ar": "https://www.mediaoffice.abudhabi/en/education/emirates-college-for-advanced-education-marks-graduation-of-364-teachers-supporting-future-of-uae-education/",
     "en": "https://www.mediaoffice.abudhabi/en/education/emirates-college-for-advanced-education-marks-graduation-of-364-teachers-supporting-future-of-uae-education/"
    },
    "why": {
@@ -194,6 +196,36 @@
    "act": {
     "ar": "جهّز عرض «وكيل ذكاء اصطناعي» قصيراً مرتبطاً بهذا الخبر.",
     "en": "Prepare a short \"AI agent\" offer tied to this news."
+   }
+  },
+  {
+   "id": "f605428e6ea5",
+   "cat": "education",
+   "cat_label": {
+    "ar": "تعليم",
+    "en": "Education"
+   },
+   "topic": "edu",
+   "topics": [
+    "edu"
+   ],
+   "date": "2026-12-14T00:00:00+04:00",
+   "score": "medium",
+   "title": {
+    "ar": "United Arab Emirates University marks graduation of 507 graduate students during its Golden Jubilee",
+    "en": "United Arab Emirates University marks graduation of 507 graduate students during its Golden Jubilee"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/en/education/united-arab-emirates-university-marks-graduation-of-507-graduate-students-during-its-golden-jubilee/",
+    "en": "https://www.mediaoffice.abudhabi/en/education/united-arab-emirates-university-marks-graduation-of-507-graduate-students-during-its-golden-jubilee/"
+   },
+   "why": {
+    "ar": "خبر رسمي في مجال «حل تعليمي» قد يفتح طلباً على خدماتنا.",
+    "en": "Official news in the \"Education tool\" area that can open demand for our services."
+   },
+   "act": {
+    "ar": "جهّز عرض «حل تعليمي» قصيراً مرتبطاً بهذا الخبر.",
+    "en": "Prepare a short \"Education tool\" offer tied to this news."
    }
   },
   {
@@ -550,11 +582,11 @@
    "date": "2026-12-10T00:00:00+04:00",
    "score": "high",
    "title": {
-    "ar": "جامعة خليفة تسهم في بحوث دولية ومبادرات للشباب لتعزيز الأمن المائي العالمي ضمن مشاركتها في مؤتمر الأمم المتحدة للمياه 2026",
+    "ar": "Khalifa University contributes to international research and youth initiatives to advance global water security at 2026 UN Water Conference",
     "en": "Khalifa University contributes to international research and youth initiatives to advance global water security at 2026 UN Water Conference"
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/education/khalifa-university-contributes-to-international-research-and-youth-initiatives-to-advance-global-water-security-at-2026-un-water-conference/",
+    "ar": "https://www.mediaoffice.abudhabi/en/education/khalifa-university-contributes-to-international-research-and-youth-initiatives-to-advance-global-water-security-at-2026-un-water-conference/",
     "en": "https://www.mediaoffice.abudhabi/en/education/khalifa-university-contributes-to-international-research-and-youth-initiatives-to-advance-global-water-security-at-2026-un-water-conference/"
    },
    "why": {
@@ -594,11 +626,11 @@
    "topic": "edu",
    "service": "edu",
    "title": {
-    "ar": "بيورهيلث تحتفي بتخريج 166 مواطناً ومواطنة من الدفعة الرابعة لبرنامج «مركز التطوير الإماراتي»",
+    "ar": "PureHealth marks graduation of 166 students from 4th Emirati Development Centre programme",
     "en": "PureHealth marks graduation of 166 students from 4th Emirati Development Centre programme"
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/health/purehealth-marks-graduation-of-166-students-from-4th-emirati-development-centre-programme/",
+    "ar": "https://www.mediaoffice.abudhabi/en/health/purehealth-marks-graduation-of-166-students-from-4th-emirati-development-centre-programme/",
     "en": "https://www.mediaoffice.abudhabi/en/health/purehealth-marks-graduation-of-166-students-from-4th-emirati-development-centre-programme/"
    },
    "service_label": {
@@ -615,11 +647,11 @@
    "topic": "edu",
    "service": "edu",
    "title": {
-    "ar": "كلية الإمارات للتطوير التربوي تحتفي بتخريج 364 معلماً يدعمون مستقبل التعليم في دولة الإمارات",
+    "ar": "Emirates College for Advanced Education marks graduation of 364 teachers, supporting future of UAE education",
     "en": "Emirates College for Advanced Education marks graduation of 364 teachers, supporting future of UAE education"
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/education/emirates-college-for-advanced-education-marks-graduation-of-364-teachers-supporting-future-of-uae-education/",
+    "ar": "https://www.mediaoffice.abudhabi/en/education/emirates-college-for-advanced-education-marks-graduation-of-364-teachers-supporting-future-of-uae-education/",
     "en": "https://www.mediaoffice.abudhabi/en/education/emirates-college-for-advanced-education-marks-graduation-of-364-teachers-supporting-future-of-uae-education/"
    },
    "service_label": {
@@ -695,6 +727,27 @@
    }
   },
   {
+   "id": "o-f605428e6ea5",
+   "topic": "edu",
+   "service": "edu",
+   "title": {
+    "ar": "United Arab Emirates University marks graduation of 507 graduate students during its Golden Jubilee",
+    "en": "United Arab Emirates University marks graduation of 507 graduate students during its Golden Jubilee"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/en/education/united-arab-emirates-university-marks-graduation-of-507-graduate-students-during-its-golden-jubilee/",
+    "en": "https://www.mediaoffice.abudhabi/en/education/united-arab-emirates-university-marks-graduation-of-507-graduate-students-during-its-golden-jubilee/"
+   },
+   "service_label": {
+    "ar": "حل تعليمي",
+    "en": "Education tool"
+   },
+   "step": {
+    "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
+    "en": "Write a one-page service offer for this sector, citing the official news source."
+   }
+  },
+  {
    "id": "o-efcd8c6f5fe0",
    "topic": "health",
    "service": "health",
@@ -709,27 +762,6 @@
    "service_label": {
     "ar": "حل صحي",
     "en": "Health tool"
-   },
-   "step": {
-    "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
-    "en": "Write a one-page service offer for this sector, citing the official news source."
-   }
-  },
-  {
-   "id": "o-a73d79bb42a1",
-   "topic": "digital",
-   "service": "digital",
-   "title": {
-    "ar": "أبوظبي تدعم الابتكار في قطاع التكنولوجيا الغذائية عبر تطوير إرشادات السلامة الغذائية لعملية تذوُّق الأغذية المستحدثة",
-    "en": "Abu Dhabi develops food safety guidelines for testing novel foods, driving innovation in food technology sector"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/security/abu-dhabi-develops-food-safety-guidelines-for-testing-novel-foods-driving-innovation-in-food-technology-sector/",
-    "en": "https://www.mediaoffice.abudhabi/en/security/abu-dhabi-develops-food-safety-guidelines-for-testing-novel-foods-driving-innovation-in-food-technology-sector/"
-   },
-   "service_label": {
-    "ar": "تحول رقمي",
-    "en": "Digital service"
    },
    "step": {
     "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
@@ -766,7 +798,7 @@
     "en": "Write a one-page service offer for this sector, citing the official news source."
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/health/purehealth-marks-graduation-of-166-students-from-4th-emirati-development-centre-programme/",
+    "ar": "https://www.mediaoffice.abudhabi/en/health/purehealth-marks-graduation-of-166-students-from-4th-emirati-development-centre-programme/",
     "en": "https://www.mediaoffice.abudhabi/en/health/purehealth-marks-graduation-of-166-students-from-4th-emirati-development-centre-programme/"
    }
   },
@@ -782,7 +814,7 @@
     "en": "Write a one-page service offer for this sector, citing the official news source."
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/education/emirates-college-for-advanced-education-marks-graduation-of-364-teachers-supporting-future-of-uae-education/",
+    "ar": "https://www.mediaoffice.abudhabi/en/education/emirates-college-for-advanced-education-marks-graduation-of-364-teachers-supporting-future-of-uae-education/",
     "en": "https://www.mediaoffice.abudhabi/en/education/emirates-college-for-advanced-education-marks-graduation-of-364-teachers-supporting-future-of-uae-education/"
    }
   },
@@ -835,6 +867,22 @@
    }
   },
   {
+   "id": "s-o-f605428e6ea5",
+   "topic": "edu",
+   "t": {
+    "ar": "جهّز عرض «حل تعليمي» من فرصة اليوم",
+    "en": "Prepare an offer for: Education tool (from today’s opportunity)"
+   },
+   "b": {
+    "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
+    "en": "Write a one-page service offer for this sector, citing the official news source."
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/en/education/united-arab-emirates-university-marks-graduation-of-507-graduate-students-during-its-golden-jubilee/",
+    "en": "https://www.mediaoffice.abudhabi/en/education/united-arab-emirates-university-marks-graduation-of-507-graduate-students-during-its-golden-jubilee/"
+   }
+  },
+  {
    "id": "s-o-efcd8c6f5fe0",
    "topic": "health",
    "t": {
@@ -848,22 +896,6 @@
    "link": {
     "ar": "https://www.mediaoffice.abudhabi/ar/health/burjeel-cancer-institute-introduces-subcutaneous-keytruda-immunotherapy-as-faster-more-convenient-alternative-to-intravenous-treatment/",
     "en": "https://www.mediaoffice.abudhabi/en/health/burjeel-cancer-institute-introduces-subcutaneous-keytruda-immunotherapy-as-faster-more-convenient-alternative-to-intravenous-treatment/"
-   }
-  },
-  {
-   "id": "s-o-a73d79bb42a1",
-   "topic": "digital",
-   "t": {
-    "ar": "جهّز عرض «تحول رقمي» من فرصة اليوم",
-    "en": "Prepare an offer for: Digital service (from today’s opportunity)"
-   },
-   "b": {
-    "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
-    "en": "Write a one-page service offer for this sector, citing the official news source."
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/security/abu-dhabi-develops-food-safety-guidelines-for-testing-novel-foods-driving-innovation-in-food-technology-sector/",
-    "en": "https://www.mediaoffice.abudhabi/en/security/abu-dhabi-develops-food-safety-guidelines-for-testing-novel-foods-driving-innovation-in-food-technology-sector/"
    }
   }
  ],

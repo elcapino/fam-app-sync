@@ -1,7 +1,7 @@
 {
- "ok": true,
+ "ok": false,
  "version": 2,
- "updated_at": "2026-12-20T22:22:11+04:00",
+ "updated_at": "2026-12-20T22:27:32+04:00",
  "timezone": "Asia/Dubai",
  "source": {
   "ar": "مكتب أبوظبي الإعلامي (RSS رسمي)",
@@ -12,7 +12,9 @@
   "legislation": "https://www.uaelegislation.gov.ae/en",
   "procurement": "https://www.adgpg.gov.ae/"
  },
- "errors": [],
+ "errors": [
+  "economy/ar: TimeoutError"
+ ],
  "items": [
   {
    "id": "574cb6a992cb",
@@ -425,11 +427,11 @@
    "date": "2026-12-10T00:00:00+04:00",
    "score": "medium",
    "title": {
-    "ar": "مكتب أبوظبي للاستثمار و«سيتي» يوقّعان اتفاقية لاستقطاب الشركات العالمية إلى أبوظبي",
+    "ar": "Abu Dhabi Investment Office and Citi sign agreement to attract global businesses to Abu Dhabi",
     "en": "Abu Dhabi Investment Office and Citi sign agreement to attract global businesses to Abu Dhabi"
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/economy/abu-dhabi-investment-office-and-citi-sign-agreement-to-attract-global-businesses-to-abu-dhabi/",
+    "ar": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-investment-office-and-citi-sign-agreement-to-attract-global-businesses-to-abu-dhabi/",
     "en": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-investment-office-and-citi-sign-agreement-to-attract-global-businesses-to-abu-dhabi/"
    },
    "why": {
@@ -455,11 +457,11 @@
    "date": "2026-12-10T00:00:00+04:00",
    "score": "medium",
    "title": {
-    "ar": "مكتب أبوظبي للاستثمار وستاندرد تشارترد يوقعان اتفاقية لتعزيز التعاون المالي والاستثماري بين أبوظبي والأسواق العالمية",
+    "ar": "Abu Dhabi Investment Office and Standard Chartered sign agreement to strengthen financial and investment cooperation between Abu Dhabi and global markets",
     "en": "Abu Dhabi Investment Office and Standard Chartered sign agreement to strengthen financial and investment cooperation between Abu Dhabi and global markets"
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/economy/abu-dhabi-investment-office-and-standard-chartered-sign-agreement-to-strengthen-financial-and-investment-cooperation-between-abu-dhabi-and-global-markets/",
+    "ar": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-investment-office-and-standard-chartered-sign-agreement-to-strengthen-financial-and-investment-cooperation-between-abu-dhabi-and-global-markets/",
     "en": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-investment-office-and-standard-chartered-sign-agreement-to-strengthen-financial-and-investment-cooperation-between-abu-dhabi-and-global-markets/"
    },
    "why": {
@@ -486,11 +488,11 @@
    "date": "2026-12-10T00:00:00+04:00",
    "score": "high",
    "title": {
-    "ar": "مكتب أبوظبي للاستثمار يوقع اتفاقية مع «ويشين باي» لتطوير حلول المدفوعات الرقمية في الشرق الأوسط",
+    "ar": "Abu Dhabi Investment Office signs agreement with Weixin Pay to advance digital payments ecosystem in Middle East",
     "en": "Abu Dhabi Investment Office signs agreement with Weixin Pay to advance digital payments ecosystem in Middle East"
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/economy/abu-dhabi-investment-office-signs-agreement-with-weixin-pay-to-advance-digital-payments-ecosystem-in-middle-east/",
+    "ar": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-investment-office-signs-agreement-with-weixin-pay-to-advance-digital-payments-ecosystem-in-middle-east/",
     "en": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-investment-office-signs-agreement-with-weixin-pay-to-advance-digital-payments-ecosystem-in-middle-east/"
    },
    "why": {
@@ -517,11 +519,11 @@
    "date": "2026-12-10T00:00:00+04:00",
    "score": "high",
    "title": {
-    "ar": "أبوظبي تعزِّز منظومتها التكنولوجية العالمية بإطلاق برنامج البيئة التنظيمية التجريبية «‎Sandbox»‎ من Hub71",
+    "ar": "Abu Dhabi advances global technology ecosystem with launch of Hub71 Sandbox Programme",
     "en": "Abu Dhabi advances global technology ecosystem with launch of Hub71 Sandbox Programme"
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/economy/abu-dhabi-advances-global-technology-ecosystem-with-launch-of-hub71-sandbox-programme/",
+    "ar": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-advances-global-technology-ecosystem-with-launch-of-hub71-sandbox-programme/",
     "en": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-advances-global-technology-ecosystem-with-launch-of-hub71-sandbox-programme/"
    },
    "why": {

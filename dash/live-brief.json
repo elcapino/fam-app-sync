@@ -1,7 +1,7 @@
 {
  "ok": false,
  "version": 2,
- "updated_at": "2026-12-20T18:03:14+04:00",
+ "updated_at": "2026-12-20T18:08:30+04:00",
  "timezone": "Asia/Dubai",
  "source": {
   "ar": "مكتب أبوظبي الإعلامي (RSS رسمي)",
@@ -14,7 +14,7 @@
  },
  "errors": [
   "technology/ar: URLError",
-  "economy/ar: URLError"
+  "economy/en: URLError"
  ],
  "items": [
   {
@@ -404,128 +404,6 @@
    "link": {
     "ar": "https://www.mediaoffice.abudhabi/en/education/abu-dhabi-centre-for-technical-and-vocational-education-and-training-launches-skills-xplore-bus-encouraging-exploration-of-emerging-technologies-and-practical-skills/",
     "en": "https://www.mediaoffice.abudhabi/en/education/abu-dhabi-centre-for-technical-and-vocational-education-and-training-launches-skills-xplore-bus-encouraging-exploration-of-emerging-technologies-and-practical-skills/"
-   },
-   "why": {
-    "ar": "خبر رسمي في مجال «تحول رقمي» قد يفتح طلباً على خدماتنا.",
-    "en": "Official news in the \"Digital service\" area that can open demand for our services."
-   },
-   "act": {
-    "ar": "جهّز عرض «تحول رقمي» قصيراً مرتبطاً بهذا الخبر.",
-    "en": "Prepare a short \"Digital service\" offer tied to this news."
-   }
-  },
-  {
-   "id": "9b4a24254ffe",
-   "cat": "economy",
-   "cat_label": {
-    "ar": "اقتصاد",
-    "en": "Economy"
-   },
-   "topic": "invest",
-   "topics": [
-    "invest"
-   ],
-   "date": "2026-12-10T00:00:00+04:00",
-   "score": "medium",
-   "title": {
-    "ar": "Abu Dhabi Investment Office and Citi sign agreement to attract global businesses to Abu Dhabi",
-    "en": "Abu Dhabi Investment Office and Citi sign agreement to attract global businesses to Abu Dhabi"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-investment-office-and-citi-sign-agreement-to-attract-global-businesses-to-abu-dhabi/",
-    "en": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-investment-office-and-citi-sign-agreement-to-attract-global-businesses-to-abu-dhabi/"
-   },
-   "why": {
-    "ar": "خبر رسمي في مجال «فرصة شراكة» قد يفتح طلباً على خدماتنا.",
-    "en": "Official news in the \"Partnership lead\" area that can open demand for our services."
-   },
-   "act": {
-    "ar": "جهّز عرض «فرصة شراكة» قصيراً مرتبطاً بهذا الخبر.",
-    "en": "Prepare a short \"Partnership lead\" offer tied to this news."
-   }
-  },
-  {
-   "id": "83be53825562",
-   "cat": "economy",
-   "cat_label": {
-    "ar": "اقتصاد",
-    "en": "Economy"
-   },
-   "topic": "invest",
-   "topics": [
-    "invest"
-   ],
-   "date": "2026-12-10T00:00:00+04:00",
-   "score": "medium",
-   "title": {
-    "ar": "Abu Dhabi Investment Office and Standard Chartered sign agreement to strengthen financial and investment cooperation between Abu Dhabi and global markets",
-    "en": "Abu Dhabi Investment Office and Standard Chartered sign agreement to strengthen financial and investment cooperation between Abu Dhabi and global markets"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-investment-office-and-standard-chartered-sign-agreement-to-strengthen-financial-and-investment-cooperation-between-abu-dhabi-and-global-markets/",
-    "en": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-investment-office-and-standard-chartered-sign-agreement-to-strengthen-financial-and-investment-cooperation-between-abu-dhabi-and-global-markets/"
-   },
-   "why": {
-    "ar": "خبر رسمي في مجال «فرصة شراكة» قد يفتح طلباً على خدماتنا.",
-    "en": "Official news in the \"Partnership lead\" area that can open demand for our services."
-   },
-   "act": {
-    "ar": "جهّز عرض «فرصة شراكة» قصيراً مرتبطاً بهذا الخبر.",
-    "en": "Prepare a short \"Partnership lead\" offer tied to this news."
-   }
-  },
-  {
-   "id": "3e56403137aa",
-   "cat": "economy",
-   "cat_label": {
-    "ar": "اقتصاد",
-    "en": "Economy"
-   },
-   "topic": "digital",
-   "topics": [
-    "digital",
-    "invest"
-   ],
-   "date": "2026-12-10T00:00:00+04:00",
-   "score": "high",
-   "title": {
-    "ar": "Abu Dhabi Investment Office signs agreement with Weixin Pay to advance digital payments ecosystem in Middle East",
-    "en": "Abu Dhabi Investment Office signs agreement with Weixin Pay to advance digital payments ecosystem in Middle East"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-investment-office-signs-agreement-with-weixin-pay-to-advance-digital-payments-ecosystem-in-middle-east/",
-    "en": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-investment-office-signs-agreement-with-weixin-pay-to-advance-digital-payments-ecosystem-in-middle-east/"
-   },
-   "why": {
-    "ar": "خبر رسمي في مجال «تحول رقمي» قد يفتح طلباً على خدماتنا.",
-    "en": "Official news in the \"Digital service\" area that can open demand for our services."
-   },
-   "act": {
-    "ar": "جهّز عرض «تحول رقمي» قصيراً مرتبطاً بهذا الخبر.",
-    "en": "Prepare a short \"Digital service\" offer tied to this news."
-   }
-  },
-  {
-   "id": "631898e74fb6",
-   "cat": "economy",
-   "cat_label": {
-    "ar": "اقتصاد",
-    "en": "Economy"
-   },
-   "topic": "digital",
-   "topics": [
-    "digital",
-    "sme"
-   ],
-   "date": "2026-12-10T00:00:00+04:00",
-   "score": "high",
-   "title": {
-    "ar": "Abu Dhabi advances global technology ecosystem with launch of Hub71 Sandbox Programme",
-    "en": "Abu Dhabi advances global technology ecosystem with launch of Hub71 Sandbox Programme"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-advances-global-technology-ecosystem-with-launch-of-hub71-sandbox-programme/",
-    "en": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-advances-global-technology-ecosystem-with-launch-of-hub71-sandbox-programme/"
    },
    "why": {
     "ar": "خبر رسمي في مجال «تحول رقمي» قد يفتح طلباً على خدماتنا.",

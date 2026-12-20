@@ -1,7 +1,7 @@
 {
- "ok": false,
+ "ok": true,
  "version": 2,
- "updated_at": "2026-12-20T21:38:28+04:00",
+ "updated_at": "2026-12-20T21:43:44+04:00",
  "timezone": "Asia/Dubai",
  "source": {
   "ar": "مكتب أبوظبي الإعلامي (RSS رسمي)",
@@ -12,10 +12,7 @@
   "legislation": "https://www.uaelegislation.gov.ae/en",
   "procurement": "https://www.adgpg.gov.ae/"
  },
- "errors": [
-  "economy/en: URLError",
-  "health/en: URLError"
- ],
+ "errors": [],
  "items": [
   {
    "id": "574cb6a992cb",
@@ -200,6 +197,36 @@
    }
   },
   {
+   "id": "efcd8c6f5fe0",
+   "cat": "health",
+   "cat_label": {
+    "ar": "صحة",
+    "en": "Health"
+   },
+   "topic": "health",
+   "topics": [
+    "health"
+   ],
+   "date": "2026-12-14T00:00:00+04:00",
+   "score": "medium",
+   "title": {
+    "ar": "معهد برجيل للأورام يوفِّر علاج «كيترودا» المناعي بالحقن تحت الجلد كبديل أسرع وأكثر راحة من العلاج بالتسريب الوريدي",
+    "en": "Burjeel Cancer Institute introduces subcutaneous KEYTRUDA immunotherapy as faster, more convenient alternative to intravenous treatment"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/health/burjeel-cancer-institute-introduces-subcutaneous-keytruda-immunotherapy-as-faster-more-convenient-alternative-to-intravenous-treatment/",
+    "en": "https://www.mediaoffice.abudhabi/en/health/burjeel-cancer-institute-introduces-subcutaneous-keytruda-immunotherapy-as-faster-more-convenient-alternative-to-intravenous-treatment/"
+   },
+   "why": {
+    "ar": "خبر رسمي في مجال «حل صحي» قد يفتح طلباً على خدماتنا.",
+    "en": "Official news in the \"Health tool\" area that can open demand for our services."
+   },
+   "act": {
+    "ar": "جهّز عرض «حل صحي» قصيراً مرتبطاً بهذا الخبر.",
+    "en": "Prepare a short \"Health tool\" offer tied to this news."
+   }
+  },
+  {
    "id": "a73d79bb42a1",
    "cat": "technology",
    "cat_label": {
@@ -219,6 +246,37 @@
    "link": {
     "ar": "https://www.mediaoffice.abudhabi/ar/security/abu-dhabi-develops-food-safety-guidelines-for-testing-novel-foods-driving-innovation-in-food-technology-sector/",
     "en": "https://www.mediaoffice.abudhabi/en/security/abu-dhabi-develops-food-safety-guidelines-for-testing-novel-foods-driving-innovation-in-food-technology-sector/"
+   },
+   "why": {
+    "ar": "خبر رسمي في مجال «تحول رقمي» قد يفتح طلباً على خدماتنا.",
+    "en": "Official news in the \"Digital service\" area that can open demand for our services."
+   },
+   "act": {
+    "ar": "جهّز عرض «تحول رقمي» قصيراً مرتبطاً بهذا الخبر.",
+    "en": "Prepare a short \"Digital service\" offer tied to this news."
+   }
+  },
+  {
+   "id": "684e44aeecf1",
+   "cat": "health",
+   "cat_label": {
+    "ar": "صحة",
+    "en": "Health"
+   },
+   "topic": "digital",
+   "topics": [
+    "digital",
+    "health"
+   ],
+   "date": "2026-12-13T00:00:00+04:00",
+   "score": "high",
+   "title": {
+    "ar": "دائرة الصحة – أبوظبي تطلق مشاريع رقمية لتعزيز الوقاية ورعاية الأمومة والاستجابة للطوارئ خلال معرض «جيتكس العالمي للتقنية 2026»",
+    "en": "Department of Health – Abu Dhabi launches digital initiatives spanning prevention, maternity care and emergency response at GITEX Global 2026"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/health/department-of-health-abu-dhabi-launches-digital-initiatives-spanning-prevention-maternity-care-and-emergency-response-at-gitex-global-2026/",
+    "en": "https://www.mediaoffice.abudhabi/en/health/department-of-health-abu-dhabi-launches-digital-initiatives-spanning-prevention-maternity-care-and-emergency-response-at-gitex-global-2026/"
    },
    "why": {
     "ar": "خبر رسمي في مجال «تحول رقمي» قد يفتح طلباً على خدماتنا.",
@@ -343,6 +401,128 @@
    "link": {
     "ar": "https://www.mediaoffice.abudhabi/ar/education/abu-dhabi-centre-for-technical-and-vocational-education-and-training-launches-skills-xplore-bus-encouraging-exploration-of-emerging-technologies-and-practical-skills/",
     "en": "https://www.mediaoffice.abudhabi/en/education/abu-dhabi-centre-for-technical-and-vocational-education-and-training-launches-skills-xplore-bus-encouraging-exploration-of-emerging-technologies-and-practical-skills/"
+   },
+   "why": {
+    "ar": "خبر رسمي في مجال «تحول رقمي» قد يفتح طلباً على خدماتنا.",
+    "en": "Official news in the \"Digital service\" area that can open demand for our services."
+   },
+   "act": {
+    "ar": "جهّز عرض «تحول رقمي» قصيراً مرتبطاً بهذا الخبر.",
+    "en": "Prepare a short \"Digital service\" offer tied to this news."
+   }
+  },
+  {
+   "id": "9b4a24254ffe",
+   "cat": "economy",
+   "cat_label": {
+    "ar": "اقتصاد",
+    "en": "Economy"
+   },
+   "topic": "invest",
+   "topics": [
+    "invest"
+   ],
+   "date": "2026-12-10T00:00:00+04:00",
+   "score": "medium",
+   "title": {
+    "ar": "مكتب أبوظبي للاستثمار و«سيتي» يوقّعان اتفاقية لاستقطاب الشركات العالمية إلى أبوظبي",
+    "en": "Abu Dhabi Investment Office and Citi sign agreement to attract global businesses to Abu Dhabi"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/economy/abu-dhabi-investment-office-and-citi-sign-agreement-to-attract-global-businesses-to-abu-dhabi/",
+    "en": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-investment-office-and-citi-sign-agreement-to-attract-global-businesses-to-abu-dhabi/"
+   },
+   "why": {
+    "ar": "خبر رسمي في مجال «فرصة شراكة» قد يفتح طلباً على خدماتنا.",
+    "en": "Official news in the \"Partnership lead\" area that can open demand for our services."
+   },
+   "act": {
+    "ar": "جهّز عرض «فرصة شراكة» قصيراً مرتبطاً بهذا الخبر.",
+    "en": "Prepare a short \"Partnership lead\" offer tied to this news."
+   }
+  },
+  {
+   "id": "83be53825562",
+   "cat": "economy",
+   "cat_label": {
+    "ar": "اقتصاد",
+    "en": "Economy"
+   },
+   "topic": "invest",
+   "topics": [
+    "invest"
+   ],
+   "date": "2026-12-10T00:00:00+04:00",
+   "score": "medium",
+   "title": {
+    "ar": "مكتب أبوظبي للاستثمار وستاندرد تشارترد يوقعان اتفاقية لتعزيز التعاون المالي والاستثماري بين أبوظبي والأسواق العالمية",
+    "en": "Abu Dhabi Investment Office and Standard Chartered sign agreement to strengthen financial and investment cooperation between Abu Dhabi and global markets"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/economy/abu-dhabi-investment-office-and-standard-chartered-sign-agreement-to-strengthen-financial-and-investment-cooperation-between-abu-dhabi-and-global-markets/",
+    "en": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-investment-office-and-standard-chartered-sign-agreement-to-strengthen-financial-and-investment-cooperation-between-abu-dhabi-and-global-markets/"
+   },
+   "why": {
+    "ar": "خبر رسمي في مجال «فرصة شراكة» قد يفتح طلباً على خدماتنا.",
+    "en": "Official news in the \"Partnership lead\" area that can open demand for our services."
+   },
+   "act": {
+    "ar": "جهّز عرض «فرصة شراكة» قصيراً مرتبطاً بهذا الخبر.",
+    "en": "Prepare a short \"Partnership lead\" offer tied to this news."
+   }
+  },
+  {
+   "id": "3e56403137aa",
+   "cat": "economy",
+   "cat_label": {
+    "ar": "اقتصاد",
+    "en": "Economy"
+   },
+   "topic": "digital",
+   "topics": [
+    "digital",
+    "invest"
+   ],
+   "date": "2026-12-10T00:00:00+04:00",
+   "score": "high",
+   "title": {
+    "ar": "مكتب أبوظبي للاستثمار يوقع اتفاقية مع «ويشين باي» لتطوير حلول المدفوعات الرقمية في الشرق الأوسط",
+    "en": "Abu Dhabi Investment Office signs agreement with Weixin Pay to advance digital payments ecosystem in Middle East"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/economy/abu-dhabi-investment-office-signs-agreement-with-weixin-pay-to-advance-digital-payments-ecosystem-in-middle-east/",
+    "en": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-investment-office-signs-agreement-with-weixin-pay-to-advance-digital-payments-ecosystem-in-middle-east/"
+   },
+   "why": {
+    "ar": "خبر رسمي في مجال «تحول رقمي» قد يفتح طلباً على خدماتنا.",
+    "en": "Official news in the \"Digital service\" area that can open demand for our services."
+   },
+   "act": {
+    "ar": "جهّز عرض «تحول رقمي» قصيراً مرتبطاً بهذا الخبر.",
+    "en": "Prepare a short \"Digital service\" offer tied to this news."
+   }
+  },
+  {
+   "id": "631898e74fb6",
+   "cat": "economy",
+   "cat_label": {
+    "ar": "اقتصاد",
+    "en": "Economy"
+   },
+   "topic": "digital",
+   "topics": [
+    "digital",
+    "sme"
+   ],
+   "date": "2026-12-10T00:00:00+04:00",
+   "score": "high",
+   "title": {
+    "ar": "أبوظبي تعزِّز منظومتها التكنولوجية العالمية بإطلاق برنامج البيئة التنظيمية التجريبية «‎Sandbox»‎ من Hub71",
+    "en": "Abu Dhabi advances global technology ecosystem with launch of Hub71 Sandbox Programme"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/economy/abu-dhabi-advances-global-technology-ecosystem-with-launch-of-hub71-sandbox-programme/",
+    "en": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-advances-global-technology-ecosystem-with-launch-of-hub71-sandbox-programme/"
    },
    "why": {
     "ar": "خبر رسمي في مجال «تحول رقمي» قد يفتح طلباً على خدماتنا.",
@@ -515,6 +695,27 @@
    }
   },
   {
+   "id": "o-efcd8c6f5fe0",
+   "topic": "health",
+   "service": "health",
+   "title": {
+    "ar": "معهد برجيل للأورام يوفِّر علاج «كيترودا» المناعي بالحقن تحت الجلد كبديل أسرع وأكثر راحة من العلاج بالتسريب الوريدي",
+    "en": "Burjeel Cancer Institute introduces subcutaneous KEYTRUDA immunotherapy as faster, more convenient alternative to intravenous treatment"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/health/burjeel-cancer-institute-introduces-subcutaneous-keytruda-immunotherapy-as-faster-more-convenient-alternative-to-intravenous-treatment/",
+    "en": "https://www.mediaoffice.abudhabi/en/health/burjeel-cancer-institute-introduces-subcutaneous-keytruda-immunotherapy-as-faster-more-convenient-alternative-to-intravenous-treatment/"
+   },
+   "service_label": {
+    "ar": "حل صحي",
+    "en": "Health tool"
+   },
+   "step": {
+    "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
+    "en": "Write a one-page service offer for this sector, citing the official news source."
+   }
+  },
+  {
    "id": "o-a73d79bb42a1",
    "topic": "digital",
    "service": "digital",
@@ -529,27 +730,6 @@
    "service_label": {
     "ar": "تحول رقمي",
     "en": "Digital service"
-   },
-   "step": {
-    "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
-    "en": "Write a one-page service offer for this sector, citing the official news source."
-   }
-  },
-  {
-   "id": "o-d70dea0a8d44",
-   "topic": "sme",
-   "service": "sme",
-   "title": {
-    "ar": "مكتب أبوظبي للاستثمار وفينستريت يوقّعان اتفاقية لتسهيل وصول الشركات الصغيرة والمتوسطة إلى أسواق رأس المال الخاص في أبوظبي",
-    "en": "Abu Dhabi Investment Office and Finstreet sign agreement to expand SME access to private capital markets in Abu Dhabi"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/economy/abu-dhabi-investment-office-and-finstreet-sign-agreement-to-expand-sme-access-to-private-capital-markets-in-abu-dhabi/",
-    "en": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-investment-office-and-finstreet-sign-agreement-to-expand-sme-access-to-private-capital-markets-in-abu-dhabi/"
-   },
-   "service_label": {
-    "ar": "خدمة للمشاريع الصغيرة",
-    "en": "SME service"
    },
    "step": {
     "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
@@ -655,6 +835,22 @@
    }
   },
   {
+   "id": "s-o-efcd8c6f5fe0",
+   "topic": "health",
+   "t": {
+    "ar": "جهّز عرض «حل صحي» من فرصة اليوم",
+    "en": "Prepare an offer for: Health tool (from today’s opportunity)"
+   },
+   "b": {
+    "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
+    "en": "Write a one-page service offer for this sector, citing the official news source."
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/health/burjeel-cancer-institute-introduces-subcutaneous-keytruda-immunotherapy-as-faster-more-convenient-alternative-to-intravenous-treatment/",
+    "en": "https://www.mediaoffice.abudhabi/en/health/burjeel-cancer-institute-introduces-subcutaneous-keytruda-immunotherapy-as-faster-more-convenient-alternative-to-intravenous-treatment/"
+   }
+  },
+  {
    "id": "s-o-a73d79bb42a1",
    "topic": "digital",
    "t": {
@@ -668,22 +864,6 @@
    "link": {
     "ar": "https://www.mediaoffice.abudhabi/ar/security/abu-dhabi-develops-food-safety-guidelines-for-testing-novel-foods-driving-innovation-in-food-technology-sector/",
     "en": "https://www.mediaoffice.abudhabi/en/security/abu-dhabi-develops-food-safety-guidelines-for-testing-novel-foods-driving-innovation-in-food-technology-sector/"
-   }
-  },
-  {
-   "id": "s-o-d70dea0a8d44",
-   "topic": "sme",
-   "t": {
-    "ar": "جهّز عرض «خدمة للمشاريع الصغيرة» من فرصة اليوم",
-    "en": "Prepare an offer for: SME service (from today’s opportunity)"
-   },
-   "b": {
-    "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
-    "en": "Write a one-page service offer for this sector, citing the official news source."
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/economy/abu-dhabi-investment-office-and-finstreet-sign-agreement-to-expand-sme-access-to-private-capital-markets-in-abu-dhabi/",
-    "en": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-investment-office-and-finstreet-sign-agreement-to-expand-sme-access-to-private-capital-markets-in-abu-dhabi/"
    }
   }
  ],

@@ -1,7 +1,7 @@
 {
  "ok": false,
  "version": 2,
- "updated_at": "2026-12-20T09:05:01+04:00",
+ "updated_at": "2026-12-20T09:12:21+04:00",
  "timezone": "Asia/Dubai",
  "source": {
   "ar": "مكتب أبوظبي الإعلامي (RSS رسمي)",
@@ -13,46 +13,15 @@
   "procurement": "https://www.adgpg.gov.ae/"
  },
  "errors": [
-  "education/en: URLError"
+  "technology/en: URLError"
  ],
  "items": [
   {
-   "id": "574cb6a992cb",
-   "cat": "technology",
-   "cat_label": {
-    "ar": "تكنولوجيا",
-    "en": "Technology"
-   },
-   "topic": "ai",
-   "topics": [
-    "ai",
-    "edu"
-   ],
-   "date": "2026-12-16T00:00:00+04:00",
-   "score": "high",
-   "title": {
-    "ar": "جامعة محمد بن زايد للذكاء الاصطناعي تفتح باب التقديم لبرنامج القيادة العالمي في الذكاء الاصطناعي",
-    "en": "Mohamed bin Zayed University of Artificial Intelligence opens applications for Global AI Leadership Program"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/education/mohamed-bin-zayed-university-of-artificial-intelligence-opens-applications-for-global-ai-leadership-program/",
-    "en": "https://www.mediaoffice.abudhabi/en/education/mohamed-bin-zayed-university-of-artificial-intelligence-opens-applications-for-global-ai-leadership-program/"
-   },
-   "why": {
-    "ar": "خبر رسمي في مجال «وكيل ذكاء اصطناعي» قد يفتح طلباً على خدماتنا.",
-    "en": "Official news in the \"AI agent\" area that can open demand for our services."
-   },
-   "act": {
-    "ar": "جهّز عرض «وكيل ذكاء اصطناعي» قصيراً مرتبطاً بهذا الخبر.",
-    "en": "Prepare a short \"AI agent\" offer tied to this news."
-   }
-  },
-  {
    "id": "305d6056d623",
-   "cat": "health",
+   "cat": "education",
    "cat_label": {
-    "ar": "صحة",
-    "en": "Health"
+    "ar": "تعليم",
+    "en": "Education"
    },
    "topic": "edu",
    "topics": [
@@ -79,85 +48,56 @@
    }
   },
   {
-   "id": "b1c498c2f4c3",
-   "cat": "technology",
+   "id": "3f796ec6f95a",
+   "cat": "education",
    "cat_label": {
-    "ar": "تكنولوجيا",
-    "en": "Technology"
+    "ar": "تعليم",
+    "en": "Education"
    },
-   "topic": "digital",
+   "topic": "edu",
    "topics": [
-    "digital"
+    "edu"
    ],
-   "date": "2026-12-15T00:00:00+04:00",
-   "score": "high",
-   "title": {
-    "ar": "النسخة الثانية من فعالية «سايبر ران آند رايد» تعزز الوعي بالأمن السيبراني في أجواء رياضية مجتمعية",
-    "en": "2nd Cyber Run & Ride event to promote cybersecurity awareness in community sporting environment"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/technology/2nd-cyber-run-ride-event-to-promote-cybersecurity-awareness-in-community-sporting-environment/",
-    "en": "https://www.mediaoffice.abudhabi/en/technology/2nd-cyber-run-ride-event-to-promote-cybersecurity-awareness-in-community-sporting-environment/"
-   },
-   "why": {
-    "ar": "خبر رسمي في مجال «تحول رقمي» قد يفتح طلباً على خدماتنا.",
-    "en": "Official news in the \"Digital service\" area that can open demand for our services."
-   },
-   "act": {
-    "ar": "جهّز عرض «تحول رقمي» قصيراً مرتبطاً بهذا الخبر.",
-    "en": "Prepare a short \"Digital service\" offer tied to this news."
-   }
-  },
-  {
-   "id": "a92e567ef1b8",
-   "cat": "technology",
-   "cat_label": {
-    "ar": "تكنولوجيا",
-    "en": "Technology"
-   },
-   "topic": "invest",
-   "topics": [
-    "invest"
-   ],
-   "date": "2026-12-14T00:00:00+04:00",
+   "date": "2026-12-16T00:00:00+04:00",
    "score": "medium",
    "title": {
-    "ar": "مكتب أبوظبي للاستثمار يتعاون مع «فيرجن غالاكتيك» لدراسة جدوى إطلاق رحلات فضائية من الإمارة",
-    "en": "Abu Dhabi Investment Office partners with Virgin Galactic to assess feasibility of spaceflight operations in the emirate"
+    "ar": "كلية الإمارات للتطوير التربوي تحتفي بتخريج 364 معلماً يدعمون مستقبل التعليم في دولة الإمارات",
+    "en": "Emirates College for Advanced Education marks graduation of 364 teachers, supporting future of UAE education"
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/technology/abu-dhabi-investment-office-partners-with-virgin-galactic-to-assess-feasibility-of-spaceflight-operations-in-the-emirate/",
-    "en": "https://www.mediaoffice.abudhabi/en/technology/abu-dhabi-investment-office-partners-with-virgin-galactic-to-assess-feasibility-of-spaceflight-operations-in-the-emirate/"
+    "ar": "https://www.mediaoffice.abudhabi/ar/education/emirates-college-for-advanced-education-marks-graduation-of-364-teachers-supporting-future-of-uae-education/",
+    "en": "https://www.mediaoffice.abudhabi/en/education/emirates-college-for-advanced-education-marks-graduation-of-364-teachers-supporting-future-of-uae-education/"
    },
    "why": {
-    "ar": "خبر رسمي في مجال «فرصة شراكة» قد يفتح طلباً على خدماتنا.",
-    "en": "Official news in the \"Partnership lead\" area that can open demand for our services."
+    "ar": "خبر رسمي في مجال «حل تعليمي» قد يفتح طلباً على خدماتنا.",
+    "en": "Official news in the \"Education tool\" area that can open demand for our services."
    },
    "act": {
-    "ar": "جهّز عرض «فرصة شراكة» قصيراً مرتبطاً بهذا الخبر.",
-    "en": "Prepare a short \"Partnership lead\" offer tied to this news."
+    "ar": "جهّز عرض «حل تعليمي» قصيراً مرتبطاً بهذا الخبر.",
+    "en": "Prepare a short \"Education tool\" offer tied to this news."
    }
   },
   {
-   "id": "aa3935b01523",
-   "cat": "technology",
+   "id": "574cb6a992cb",
+   "cat": "education",
    "cat_label": {
-    "ar": "تكنولوجيا",
-    "en": "Technology"
+    "ar": "تعليم",
+    "en": "Education"
    },
    "topic": "ai",
    "topics": [
-    "ai"
+    "ai",
+    "edu"
    ],
-   "date": "2026-12-14T00:00:00+04:00",
+   "date": "2026-12-16T00:00:00+04:00",
    "score": "high",
    "title": {
-    "ar": "حكومة أبوظبي تستعرض التطبيقات العملية لنموذج الحكومة القائمة على الذكاء الاصطناعي خلال معرض «جيتكس العالمي للتقنية 2026»",
-    "en": "Abu Dhabi Government Pavilion showcases AI-native government in action at GITEX Global 2026"
+    "ar": "جامعة محمد بن زايد للذكاء الاصطناعي تفتح باب التقديم لبرنامج القيادة العالمي في الذكاء الاصطناعي",
+    "en": "Mohamed bin Zayed University of Artificial Intelligence opens applications for Global AI Leadership Program"
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/technology/abu-dhabi-government-pavilion-showcases-ai-native-government-in-action-at-gitex-global-2026/",
-    "en": "https://www.mediaoffice.abudhabi/en/technology/abu-dhabi-government-pavilion-showcases-ai-native-government-in-action-at-gitex-global-2026/"
+    "ar": "https://www.mediaoffice.abudhabi/ar/education/mohamed-bin-zayed-university-of-artificial-intelligence-opens-applications-for-global-ai-leadership-program/",
+    "en": "https://www.mediaoffice.abudhabi/en/education/mohamed-bin-zayed-university-of-artificial-intelligence-opens-applications-for-global-ai-leadership-program/"
    },
    "why": {
     "ar": "خبر رسمي في مجال «وكيل ذكاء اصطناعي» قد يفتح طلباً على خدماتنا.",
@@ -199,36 +139,6 @@
    }
   },
   {
-   "id": "a73d79bb42a1",
-   "cat": "technology",
-   "cat_label": {
-    "ar": "تكنولوجيا",
-    "en": "Technology"
-   },
-   "topic": "digital",
-   "topics": [
-    "digital"
-   ],
-   "date": "2026-12-13T00:00:00+04:00",
-   "score": "high",
-   "title": {
-    "ar": "أبوظبي تدعم الابتكار في قطاع التكنولوجيا الغذائية عبر تطوير إرشادات السلامة الغذائية لعملية تذوُّق الأغذية المستحدثة",
-    "en": "Abu Dhabi develops food safety guidelines for testing novel foods, driving innovation in food technology sector"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/security/abu-dhabi-develops-food-safety-guidelines-for-testing-novel-foods-driving-innovation-in-food-technology-sector/",
-    "en": "https://www.mediaoffice.abudhabi/en/security/abu-dhabi-develops-food-safety-guidelines-for-testing-novel-foods-driving-innovation-in-food-technology-sector/"
-   },
-   "why": {
-    "ar": "خبر رسمي في مجال «تحول رقمي» قد يفتح طلباً على خدماتنا.",
-    "en": "Official news in the \"Digital service\" area that can open demand for our services."
-   },
-   "act": {
-    "ar": "جهّز عرض «تحول رقمي» قصيراً مرتبطاً بهذا الخبر.",
-    "en": "Prepare a short \"Digital service\" offer tied to this news."
-   }
-  },
-  {
    "id": "684e44aeecf1",
    "cat": "health",
    "cat_label": {
@@ -261,10 +171,10 @@
   },
   {
    "id": "d70dea0a8d44",
-   "cat": "technology",
+   "cat": "economy",
    "cat_label": {
-    "ar": "تكنولوجيا",
-    "en": "Technology"
+    "ar": "اقتصاد",
+    "en": "Economy"
    },
    "topic": "sme",
    "topics": [
@@ -291,73 +201,11 @@
    }
   },
   {
-   "id": "0dfc2a6e801c",
-   "cat": "technology",
-   "cat_label": {
-    "ar": "تكنولوجيا",
-    "en": "Technology"
-   },
-   "topic": "digital",
-   "topics": [
-    "digital",
-    "sme",
-    "invest"
-   ],
-   "date": "2026-12-11T00:00:00+04:00",
-   "score": "high",
-   "title": {
-    "ar": "أبوظبي تطلق برنامجاً لدعم نمو أكثر من 100 شركة تكنولوجية ناشئة في قطاعات السياحة والثقافة والصناعات الإبداعية لتعزيز الابتكار",
-    "en": "Abu Dhabi launches programme to scale 100+ tech startups across tourism, culture, and creative industries to advance innovation"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/tourism/abu-dhabi-launches-programme-to-scale-100-plus-tech-startups-across-tourism-culture-and-creative-industries-to-advance-innovation/",
-    "en": "https://www.mediaoffice.abudhabi/en/tourism/abu-dhabi-launches-programme-to-scale-100-plus-tech-startups-across-tourism-culture-and-creative-industries-to-advance-innovation/"
-   },
-   "why": {
-    "ar": "خبر رسمي في مجال «تحول رقمي» قد يفتح طلباً على خدماتنا.",
-    "en": "Official news in the \"Digital service\" area that can open demand for our services."
-   },
-   "act": {
-    "ar": "جهّز عرض «تحول رقمي» قصيراً مرتبطاً بهذا الخبر.",
-    "en": "Prepare a short \"Digital service\" offer tied to this news."
-   }
-  },
-  {
-   "id": "b7905cf5e12d",
-   "cat": "technology",
-   "cat_label": {
-    "ar": "تكنولوجيا",
-    "en": "Technology"
-   },
-   "topic": "ai",
-   "topics": [
-    "ai"
-   ],
-   "date": "2026-12-11T00:00:00+04:00",
-   "score": "high",
-   "title": {
-    "ar": "مركز الإحصاء - أبوظبي يستعرض حلولاً توظّف الذكاء الاصطناعي لتطوير الإنتاج الإحصائي ودعم اتخاذ قرارات قائمة على الأدلة",
-    "en": "Statistics Centre – Abu Dhabi (SCAD) showcases AI-enabled solutions to enhance statistical production and evidence-based decision-making"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/government-affairs/statistics-centre-abu-dhabi-scad-showcases-ai-enabled-solutions-to-enhance-statistical-production-and-evidence-based-decision-making/",
-    "en": "https://www.mediaoffice.abudhabi/en/government-affairs/statistics-centre-abu-dhabi-scad-showcases-ai-enabled-solutions-to-enhance-statistical-production-and-evidence-based-decision-making/"
-   },
-   "why": {
-    "ar": "خبر رسمي في مجال «وكيل ذكاء اصطناعي» قد يفتح طلباً على خدماتنا.",
-    "en": "Official news in the \"AI agent\" area that can open demand for our services."
-   },
-   "act": {
-    "ar": "جهّز عرض «وكيل ذكاء اصطناعي» قصيراً مرتبطاً بهذا الخبر.",
-    "en": "Prepare a short \"AI agent\" offer tied to this news."
-   }
-  },
-  {
    "id": "e12e1f018f7b",
-   "cat": "technology",
+   "cat": "education",
    "cat_label": {
-    "ar": "تكنولوجيا",
-    "en": "Technology"
+    "ar": "تعليم",
+    "en": "Education"
    },
    "topic": "digital",
    "topics": [
@@ -504,30 +352,42 @@
     "ar": "جهّز عرض «تحول رقمي» قصيراً مرتبطاً بهذا الخبر.",
     "en": "Prepare a short \"Digital service\" offer tied to this news."
    }
+  },
+  {
+   "id": "80b483f498a0",
+   "cat": "education",
+   "cat_label": {
+    "ar": "تعليم",
+    "en": "Education"
+   },
+   "topic": "digital",
+   "topics": [
+    "digital",
+    "invest",
+    "edu",
+    "law"
+   ],
+   "date": "2026-12-10T00:00:00+04:00",
+   "score": "high",
+   "title": {
+    "ar": "جامعة خليفة تسهم في بحوث دولية ومبادرات للشباب لتعزيز الأمن المائي العالمي ضمن مشاركتها في مؤتمر الأمم المتحدة للمياه 2026",
+    "en": "Khalifa University contributes to international research and youth initiatives to advance global water security at 2026 UN Water Conference"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/education/khalifa-university-contributes-to-international-research-and-youth-initiatives-to-advance-global-water-security-at-2026-un-water-conference/",
+    "en": "https://www.mediaoffice.abudhabi/en/education/khalifa-university-contributes-to-international-research-and-youth-initiatives-to-advance-global-water-security-at-2026-un-water-conference/"
+   },
+   "why": {
+    "ar": "خبر رسمي في مجال «تحول رقمي» قد يفتح طلباً على خدماتنا.",
+    "en": "Official news in the \"Digital service\" area that can open demand for our services."
+   },
+   "act": {
+    "ar": "جهّز عرض «تحول رقمي» قصيراً مرتبطاً بهذا الخبر.",
+    "en": "Prepare a short \"Digital service\" offer tied to this news."
+   }
   }
  ],
  "opps": [
-  {
-   "id": "o-574cb6a992cb",
-   "topic": "ai",
-   "service": "agent",
-   "title": {
-    "ar": "جامعة محمد بن زايد للذكاء الاصطناعي تفتح باب التقديم لبرنامج القيادة العالمي في الذكاء الاصطناعي",
-    "en": "Mohamed bin Zayed University of Artificial Intelligence opens applications for Global AI Leadership Program"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/education/mohamed-bin-zayed-university-of-artificial-intelligence-opens-applications-for-global-ai-leadership-program/",
-    "en": "https://www.mediaoffice.abudhabi/en/education/mohamed-bin-zayed-university-of-artificial-intelligence-opens-applications-for-global-ai-leadership-program/"
-   },
-   "service_label": {
-    "ar": "وكيل ذكاء اصطناعي",
-    "en": "AI agent"
-   },
-   "step": {
-    "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
-    "en": "Write a one-page service offer for this sector, citing the official news source."
-   }
-  },
   {
    "id": "o-305d6056d623",
    "topic": "edu",
@@ -550,20 +410,20 @@
    }
   },
   {
-   "id": "o-b1c498c2f4c3",
-   "topic": "digital",
-   "service": "digital",
+   "id": "o-3f796ec6f95a",
+   "topic": "edu",
+   "service": "edu",
    "title": {
-    "ar": "النسخة الثانية من فعالية «سايبر ران آند رايد» تعزز الوعي بالأمن السيبراني في أجواء رياضية مجتمعية",
-    "en": "2nd Cyber Run & Ride event to promote cybersecurity awareness in community sporting environment"
+    "ar": "كلية الإمارات للتطوير التربوي تحتفي بتخريج 364 معلماً يدعمون مستقبل التعليم في دولة الإمارات",
+    "en": "Emirates College for Advanced Education marks graduation of 364 teachers, supporting future of UAE education"
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/technology/2nd-cyber-run-ride-event-to-promote-cybersecurity-awareness-in-community-sporting-environment/",
-    "en": "https://www.mediaoffice.abudhabi/en/technology/2nd-cyber-run-ride-event-to-promote-cybersecurity-awareness-in-community-sporting-environment/"
+    "ar": "https://www.mediaoffice.abudhabi/ar/education/emirates-college-for-advanced-education-marks-graduation-of-364-teachers-supporting-future-of-uae-education/",
+    "en": "https://www.mediaoffice.abudhabi/en/education/emirates-college-for-advanced-education-marks-graduation-of-364-teachers-supporting-future-of-uae-education/"
    },
    "service_label": {
-    "ar": "تحول رقمي",
-    "en": "Digital service"
+    "ar": "حل تعليمي",
+    "en": "Education tool"
    },
    "step": {
     "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
@@ -571,37 +431,16 @@
    }
   },
   {
-   "id": "o-a92e567ef1b8",
-   "topic": "invest",
-   "service": "invest",
-   "title": {
-    "ar": "مكتب أبوظبي للاستثمار يتعاون مع «فيرجن غالاكتيك» لدراسة جدوى إطلاق رحلات فضائية من الإمارة",
-    "en": "Abu Dhabi Investment Office partners with Virgin Galactic to assess feasibility of spaceflight operations in the emirate"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/technology/abu-dhabi-investment-office-partners-with-virgin-galactic-to-assess-feasibility-of-spaceflight-operations-in-the-emirate/",
-    "en": "https://www.mediaoffice.abudhabi/en/technology/abu-dhabi-investment-office-partners-with-virgin-galactic-to-assess-feasibility-of-spaceflight-operations-in-the-emirate/"
-   },
-   "service_label": {
-    "ar": "فرصة شراكة",
-    "en": "Partnership lead"
-   },
-   "step": {
-    "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
-    "en": "Write a one-page service offer for this sector, citing the official news source."
-   }
-  },
-  {
-   "id": "o-aa3935b01523",
+   "id": "o-574cb6a992cb",
    "topic": "ai",
    "service": "agent",
    "title": {
-    "ar": "حكومة أبوظبي تستعرض التطبيقات العملية لنموذج الحكومة القائمة على الذكاء الاصطناعي خلال معرض «جيتكس العالمي للتقنية 2026»",
-    "en": "Abu Dhabi Government Pavilion showcases AI-native government in action at GITEX Global 2026"
+    "ar": "جامعة محمد بن زايد للذكاء الاصطناعي تفتح باب التقديم لبرنامج القيادة العالمي في الذكاء الاصطناعي",
+    "en": "Mohamed bin Zayed University of Artificial Intelligence opens applications for Global AI Leadership Program"
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/technology/abu-dhabi-government-pavilion-showcases-ai-native-government-in-action-at-gitex-global-2026/",
-    "en": "https://www.mediaoffice.abudhabi/en/technology/abu-dhabi-government-pavilion-showcases-ai-native-government-in-action-at-gitex-global-2026/"
+    "ar": "https://www.mediaoffice.abudhabi/ar/education/mohamed-bin-zayed-university-of-artificial-intelligence-opens-applications-for-global-ai-leadership-program/",
+    "en": "https://www.mediaoffice.abudhabi/en/education/mohamed-bin-zayed-university-of-artificial-intelligence-opens-applications-for-global-ai-leadership-program/"
    },
    "service_label": {
     "ar": "وكيل ذكاء اصطناعي",
@@ -634,27 +473,6 @@
    }
   },
   {
-   "id": "o-a73d79bb42a1",
-   "topic": "digital",
-   "service": "digital",
-   "title": {
-    "ar": "أبوظبي تدعم الابتكار في قطاع التكنولوجيا الغذائية عبر تطوير إرشادات السلامة الغذائية لعملية تذوُّق الأغذية المستحدثة",
-    "en": "Abu Dhabi develops food safety guidelines for testing novel foods, driving innovation in food technology sector"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/security/abu-dhabi-develops-food-safety-guidelines-for-testing-novel-foods-driving-innovation-in-food-technology-sector/",
-    "en": "https://www.mediaoffice.abudhabi/en/security/abu-dhabi-develops-food-safety-guidelines-for-testing-novel-foods-driving-innovation-in-food-technology-sector/"
-   },
-   "service_label": {
-    "ar": "تحول رقمي",
-    "en": "Digital service"
-   },
-   "step": {
-    "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
-    "en": "Write a one-page service offer for this sector, citing the official news source."
-   }
-  },
-  {
    "id": "o-684e44aeecf1",
    "topic": "digital",
    "service": "digital",
@@ -674,25 +492,72 @@
     "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
     "en": "Write a one-page service offer for this sector, citing the official news source."
    }
+  },
+  {
+   "id": "o-d70dea0a8d44",
+   "topic": "sme",
+   "service": "sme",
+   "title": {
+    "ar": "مكتب أبوظبي للاستثمار وفينستريت يوقّعان اتفاقية لتسهيل وصول الشركات الصغيرة والمتوسطة إلى أسواق رأس المال الخاص في أبوظبي",
+    "en": "Abu Dhabi Investment Office and Finstreet sign agreement to expand SME access to private capital markets in Abu Dhabi"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/economy/abu-dhabi-investment-office-and-finstreet-sign-agreement-to-expand-sme-access-to-private-capital-markets-in-abu-dhabi/",
+    "en": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-investment-office-and-finstreet-sign-agreement-to-expand-sme-access-to-private-capital-markets-in-abu-dhabi/"
+   },
+   "service_label": {
+    "ar": "خدمة للمشاريع الصغيرة",
+    "en": "SME service"
+   },
+   "step": {
+    "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
+    "en": "Write a one-page service offer for this sector, citing the official news source."
+   }
+  },
+  {
+   "id": "o-e12e1f018f7b",
+   "topic": "digital",
+   "service": "digital",
+   "title": {
+    "ar": "مركز أبوظبي للتعليم والتدريب التقني والمهني يطلق حافلة «اكتشِف المهارات» لتشجيع استكشاف التقنيات الناشئة واكتساب المهارات العملية",
+    "en": "Abu Dhabi Centre for Technical and Vocational Education and Training launches Skills Xplore bus, encouraging exploration of emerging technologies and practical skills"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/education/abu-dhabi-centre-for-technical-and-vocational-education-and-training-launches-skills-xplore-bus-encouraging-exploration-of-emerging-technologies-and-practical-skills/",
+    "en": "https://www.mediaoffice.abudhabi/en/education/abu-dhabi-centre-for-technical-and-vocational-education-and-training-launches-skills-xplore-bus-encouraging-exploration-of-emerging-technologies-and-practical-skills/"
+   },
+   "service_label": {
+    "ar": "تحول رقمي",
+    "en": "Digital service"
+   },
+   "step": {
+    "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
+    "en": "Write a one-page service offer for this sector, citing the official news source."
+   }
+  },
+  {
+   "id": "o-9b4a24254ffe",
+   "topic": "invest",
+   "service": "invest",
+   "title": {
+    "ar": "مكتب أبوظبي للاستثمار و«سيتي» يوقّعان اتفاقية لاستقطاب الشركات العالمية إلى أبوظبي",
+    "en": "Abu Dhabi Investment Office and Citi sign agreement to attract global businesses to Abu Dhabi"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/economy/abu-dhabi-investment-office-and-citi-sign-agreement-to-attract-global-businesses-to-abu-dhabi/",
+    "en": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-investment-office-and-citi-sign-agreement-to-attract-global-businesses-to-abu-dhabi/"
+   },
+   "service_label": {
+    "ar": "فرصة شراكة",
+    "en": "Partnership lead"
+   },
+   "step": {
+    "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
+    "en": "Write a one-page service offer for this sector, citing the official news source."
+   }
   }
  ],
  "sugg": [
-  {
-   "id": "s-o-574cb6a992cb",
-   "topic": "ai",
-   "t": {
-    "ar": "جهّز عرض «وكيل ذكاء اصطناعي» من فرصة اليوم",
-    "en": "Prepare an offer for: AI agent (from today’s opportunity)"
-   },
-   "b": {
-    "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
-    "en": "Write a one-page service offer for this sector, citing the official news source."
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/education/mohamed-bin-zayed-university-of-artificial-intelligence-opens-applications-for-global-ai-leadership-program/",
-    "en": "https://www.mediaoffice.abudhabi/en/education/mohamed-bin-zayed-university-of-artificial-intelligence-opens-applications-for-global-ai-leadership-program/"
-   }
-  },
   {
    "id": "s-o-305d6056d623",
    "topic": "edu",
@@ -710,39 +575,23 @@
    }
   },
   {
-   "id": "s-o-b1c498c2f4c3",
-   "topic": "digital",
+   "id": "s-o-3f796ec6f95a",
+   "topic": "edu",
    "t": {
-    "ar": "جهّز عرض «تحول رقمي» من فرصة اليوم",
-    "en": "Prepare an offer for: Digital service (from today’s opportunity)"
+    "ar": "جهّز عرض «حل تعليمي» من فرصة اليوم",
+    "en": "Prepare an offer for: Education tool (from today’s opportunity)"
    },
    "b": {
     "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
     "en": "Write a one-page service offer for this sector, citing the official news source."
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/technology/2nd-cyber-run-ride-event-to-promote-cybersecurity-awareness-in-community-sporting-environment/",
-    "en": "https://www.mediaoffice.abudhabi/en/technology/2nd-cyber-run-ride-event-to-promote-cybersecurity-awareness-in-community-sporting-environment/"
+    "ar": "https://www.mediaoffice.abudhabi/ar/education/emirates-college-for-advanced-education-marks-graduation-of-364-teachers-supporting-future-of-uae-education/",
+    "en": "https://www.mediaoffice.abudhabi/en/education/emirates-college-for-advanced-education-marks-graduation-of-364-teachers-supporting-future-of-uae-education/"
    }
   },
   {
-   "id": "s-o-a92e567ef1b8",
-   "topic": "invest",
-   "t": {
-    "ar": "جهّز عرض «فرصة شراكة» من فرصة اليوم",
-    "en": "Prepare an offer for: Partnership lead (from today’s opportunity)"
-   },
-   "b": {
-    "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
-    "en": "Write a one-page service offer for this sector, citing the official news source."
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/technology/abu-dhabi-investment-office-partners-with-virgin-galactic-to-assess-feasibility-of-spaceflight-operations-in-the-emirate/",
-    "en": "https://www.mediaoffice.abudhabi/en/technology/abu-dhabi-investment-office-partners-with-virgin-galactic-to-assess-feasibility-of-spaceflight-operations-in-the-emirate/"
-   }
-  },
-  {
-   "id": "s-o-aa3935b01523",
+   "id": "s-o-574cb6a992cb",
    "topic": "ai",
    "t": {
     "ar": "جهّز عرض «وكيل ذكاء اصطناعي» من فرصة اليوم",
@@ -753,8 +602,8 @@
     "en": "Write a one-page service offer for this sector, citing the official news source."
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/technology/abu-dhabi-government-pavilion-showcases-ai-native-government-in-action-at-gitex-global-2026/",
-    "en": "https://www.mediaoffice.abudhabi/en/technology/abu-dhabi-government-pavilion-showcases-ai-native-government-in-action-at-gitex-global-2026/"
+    "ar": "https://www.mediaoffice.abudhabi/ar/education/mohamed-bin-zayed-university-of-artificial-intelligence-opens-applications-for-global-ai-leadership-program/",
+    "en": "https://www.mediaoffice.abudhabi/en/education/mohamed-bin-zayed-university-of-artificial-intelligence-opens-applications-for-global-ai-leadership-program/"
    }
   },
   {
@@ -774,22 +623,6 @@
    }
   },
   {
-   "id": "s-o-a73d79bb42a1",
-   "topic": "digital",
-   "t": {
-    "ar": "جهّز عرض «تحول رقمي» من فرصة اليوم",
-    "en": "Prepare an offer for: Digital service (from today’s opportunity)"
-   },
-   "b": {
-    "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
-    "en": "Write a one-page service offer for this sector, citing the official news source."
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/security/abu-dhabi-develops-food-safety-guidelines-for-testing-novel-foods-driving-innovation-in-food-technology-sector/",
-    "en": "https://www.mediaoffice.abudhabi/en/security/abu-dhabi-develops-food-safety-guidelines-for-testing-novel-foods-driving-innovation-in-food-technology-sector/"
-   }
-  },
-  {
    "id": "s-o-684e44aeecf1",
    "topic": "digital",
    "t": {
@@ -803,6 +636,54 @@
    "link": {
     "ar": "https://www.mediaoffice.abudhabi/ar/health/department-of-health-abu-dhabi-launches-digital-initiatives-spanning-prevention-maternity-care-and-emergency-response-at-gitex-global-2026/",
     "en": "https://www.mediaoffice.abudhabi/en/health/department-of-health-abu-dhabi-launches-digital-initiatives-spanning-prevention-maternity-care-and-emergency-response-at-gitex-global-2026/"
+   }
+  },
+  {
+   "id": "s-o-d70dea0a8d44",
+   "topic": "sme",
+   "t": {
+    "ar": "جهّز عرض «خدمة للمشاريع الصغيرة» من فرصة اليوم",
+    "en": "Prepare an offer for: SME service (from today’s opportunity)"
+   },
+   "b": {
+    "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
+    "en": "Write a one-page service offer for this sector, citing the official news source."
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/economy/abu-dhabi-investment-office-and-finstreet-sign-agreement-to-expand-sme-access-to-private-capital-markets-in-abu-dhabi/",
+    "en": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-investment-office-and-finstreet-sign-agreement-to-expand-sme-access-to-private-capital-markets-in-abu-dhabi/"
+   }
+  },
+  {
+   "id": "s-o-e12e1f018f7b",
+   "topic": "digital",
+   "t": {
+    "ar": "جهّز عرض «تحول رقمي» من فرصة اليوم",
+    "en": "Prepare an offer for: Digital service (from today’s opportunity)"
+   },
+   "b": {
+    "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
+    "en": "Write a one-page service offer for this sector, citing the official news source."
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/education/abu-dhabi-centre-for-technical-and-vocational-education-and-training-launches-skills-xplore-bus-encouraging-exploration-of-emerging-technologies-and-practical-skills/",
+    "en": "https://www.mediaoffice.abudhabi/en/education/abu-dhabi-centre-for-technical-and-vocational-education-and-training-launches-skills-xplore-bus-encouraging-exploration-of-emerging-technologies-and-practical-skills/"
+   }
+  },
+  {
+   "id": "s-o-9b4a24254ffe",
+   "topic": "invest",
+   "t": {
+    "ar": "جهّز عرض «فرصة شراكة» من فرصة اليوم",
+    "en": "Prepare an offer for: Partnership lead (from today’s opportunity)"
+   },
+   "b": {
+    "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
+    "en": "Write a one-page service offer for this sector, citing the official news source."
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/economy/abu-dhabi-investment-office-and-citi-sign-agreement-to-attract-global-businesses-to-abu-dhabi/",
+    "en": "https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-investment-office-and-citi-sign-agreement-to-attract-global-businesses-to-abu-dhabi/"
    }
   }
  ],

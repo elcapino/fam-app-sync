@@ -1,9 +1,9 @@
 {
-"built": "2026-12-21 01:54",
+"built": "2026-12-22 13:32",
 "tz": "Asia/Dubai",
-"window_from": "2026-11-21",
+"window_from": "2026-11-22",
 "counts": {
-"bot_delivery": 80,
+"bot_delivery": 81,
 "comp_start": 9,
 "comp_deadline": 24,
 "comp_round": 8,
@@ -2397,6 +2397,28 @@
 "src": "BOARD.md"
 },
 {
+"id": "b212",
+"d": "2026-12-21",
+"tm": "09:45",
+"cat": "bot",
+"type": "bot_delivery",
+"bot": {
+"ar": "ARC-35 ⏸ الكتب الرقمية",
+"en": "ARC-35 ⏸ الكتب الرقمية"
+},
+"t": {
+"ar": "arc35-automated-50k-options-2026-12-21",
+"en": "arc35-automated-50k-options-2026-12-21"
+},
+"act": {
+"ar": "تم التسليم",
+"en": "Delivered"
+},
+"st": "delivered",
+"imp": 1,
+"src": "BOARD.md"
+},
+{
 "id": "tatweer2-5",
 "d": "2026-12-21",
 "tm": null,
@@ -3503,7 +3525,7 @@
 "ar": "بانتظار قرارك",
 "en": "Awaiting your decision"
 },
-"since": "2026-12-21"
+"since": "2026-12-22"
 },
 {
 "id": "d07c5e9ce0d",
@@ -3517,7 +3539,7 @@
 "ar": "بانتظار قرارك",
 "en": "Awaiting your decision"
 },
-"since": "2026-12-21"
+"since": "2026-12-22"
 },
 {
 "id": "db7ae393772",
@@ -3531,7 +3553,7 @@
 "ar": "بانتظار قرارك",
 "en": "Awaiting your decision"
 },
-"since": "2026-12-21"
+"since": "2026-12-22"
 },
 {
 "id": "d33e4def22d",
@@ -3545,7 +3567,7 @@
 "ar": "بانتظار قرارك",
 "en": "Awaiting your decision"
 },
-"since": "2026-12-21"
+"since": "2026-12-22"
 },
 {
 "id": "d2d3b67124e",
@@ -3559,7 +3581,7 @@
 "ar": "بانتظار قرارك",
 "en": "Awaiting your decision"
 },
-"since": "2026-12-21"
+"since": "2026-12-22"
 },
 {
 "id": "d6cd6913751",
@@ -3573,7 +3595,7 @@
 "ar": "بانتظار قرارك",
 "en": "Awaiting your decision"
 },
-"since": "2026-12-21"
+"since": "2026-12-22"
 },
 {
 "id": "d44a00c9788",

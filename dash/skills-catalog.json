@@ -1,6 +1,6 @@
 {
  "title": "مكتبة مهارات HMK",
- "updated": "2026-12-17",
+ "updated": "2026-12-21",
  "trigger": "شغّل مهارة <skill-id> عبر <primary_ai>: <الطلب>",
  "rule": "Check this catalog before starting any production. Every production still goes through multi-ai-5-stage-relay; nothing is published without the owner's explicit OK.",
  "categories": [
@@ -29,7 +29,7 @@
  "rating_method": "Each criterion 0-2: proven use in team production (handoffs, reports, books, pipelines, changelog), SKILL.md completeness (length, helper files, scripts, examples), source trust and security audit, fit to HMK production. Total 0-8 -> stars: 8=5, 6-7=4, 4-5=3, 2-3=2, 0-1=1. No usage numbers invented; evidence strings cite the records.",
  "schema_version": 2,
  "feed": "hmk-skills-catalog",
- "count": 466,
+ "count": 470,
  "command_template": "شغّل مهارة {id} عبر {primary_ai}: {request}",
  "skills": [
   {
@@ -9477,6 +9477,82 @@
    "rating_reason": "مثبّتة ومفحوصة أمنياً، لم تُقيّم بعد في إنتاج فعلي.",
    "status": "installed",
    "rank_in_category": 99
+  },
+  {
+   "id": "context-engineering",
+   "category": "أدوات الفريق",
+   "name_ar": "هندسة سياق الوكيل",
+   "makes": "يضبط ملفات القواعد وسياق الجلسة ويمنع تدهور جودة المخرجات عند تبديل المهام.",
+   "example": "نظّف وهندس سياق مشروع HMK الجديد قبل بدء البرمجة",
+   "trigger": "شغّل مهارة context-engineering عبر Claude Code: نظّف وهندس سياق مشروع HMK الجديد قبل بدء البرمجة",
+   "primary_ai": "Claude Code",
+   "fallback_ai": "GPT-6.3 Astra",
+   "review_ai": "Gemini",
+   "rating": 5,
+   "rating_reason": "من addyosmani/agent-skills (MIT، +125k نجمة) — مثبّت ومُدقّق أمنياً بصفر ملاحظات.",
+   "rank_in_category": 100,
+   "evidence": {
+    "source_security": "PASS (skill_security_auditor --strict, MIT)",
+    "completeness": "كامل وجاهز للتشغيل",
+    "fit": "ممتاز لتقليل التوكنز وضبط سياق الفريق"
+   }
+  },
+  {
+   "id": "attribution",
+   "category": "تسويق ومحتوى",
+   "name_ar": "نسب التحويل والإيرادات",
+   "makes": "يحلّل أي قناة تسويقية تجلب المبيعات بالفعل ويبني نماذج Attribution للطرف الأول.",
+   "example": "قارن أثر تيك توك وإنستغرام على مبيعات متجر HMK",
+   "trigger": "شغّل مهارة attribution عبر Claude Code: قارن أثر تيك توك وإنستغرام على مبيعات متجر HMK",
+   "primary_ai": "Claude Code",
+   "fallback_ai": "Gemini",
+   "review_ai": "GPT-6.3 Astra",
+   "rating": 5,
+   "rating_reason": "من coreyhaines31/marketingskills (MIT، +67k نجمة) — مثبّت ومُدقّق أمنياً بصفر ملاحظات.",
+   "rank_in_category": 100,
+   "evidence": {
+    "source_security": "PASS (skill_security_auditor --strict, MIT)",
+    "completeness": "كامل وجاهز للتشغيل",
+    "fit": "مباشر للتجارة الإلكترونية وحملات تيك توك وإنستغرام"
+   }
+  },
+  {
+   "id": "competitive-matrix",
+   "category": "أبحاث وتحليل",
+   "name_ar": "مصفوفة تحليل المنافسين",
+   "makes": "يبني مصفوفة مقارنة منظّمة للمنافسين مع درجات تقييم وتحليل فجوات السوق.",
+   "example": "قارن تطبيقات التجارة الذكية المنافسة في الإمارات",
+   "trigger": "شغّل مهارة competitive-matrix عبر Gemini: قارن تطبيقات التجارة الذكية المنافسة في الإمارات",
+   "primary_ai": "Gemini",
+   "fallback_ai": "Claude Code",
+   "review_ai": "Kimi 3.1",
+   "rating": 4,
+   "rating_reason": "من alirezarezvani/claude-skills (MIT، +31k نجمة) — مثبّت ومُدقّق أمنياً بصفر ملاحظات.",
+   "rank_in_category": 100,
+   "evidence": {
+    "source_security": "PASS (skill_security_auditor --strict, MIT)",
+    "completeness": "كامل وجاهز للتشغيل",
+    "fit": "مناسب لأبحاث السوق والمنتجات الجديدة"
+   }
+  },
+  {
+   "id": "agent-evaluation-reporting",
+   "category": "أدوات الفريق",
+   "name_ar": "تقارير تقييم الوكلاء",
+   "makes": "يوحّد تقارير اختبارات الوكلاء مع فصل واضح بين النجاح الذاتي والمساعد والفشل وانتهاء المهلة.",
+   "example": "لخّص نتائج اختبار فريق الذكاء الاصطناعي هذا الأسبوع",
+   "trigger": "شغّل مهارة agent-evaluation-reporting عبر GPT-6.3 Astra: لخّص نتائج اختبار فريق الذكاء الاصطناعي هذا الأسبوع",
+   "primary_ai": "GPT-6.3 Astra",
+   "fallback_ai": "Claude Code",
+   "review_ai": "Kimi 3.1",
+   "rating": 4,
+   "rating_reason": "من sickn33/agentic-awesome-skills (MIT، +52k نجمة) — مثبّت ومُدقّق أمنياً بصفر ملاحظات.",
+   "rank_in_category": 101,
+   "evidence": {
+    "source_security": "PASS (skill_security_auditor --strict, MIT)",
+    "completeness": "كامل وجاهز للتشغيل",
+    "fit": "مفيد لقياس أداء مسارات الفريق المتعدد"
+   }
   }
  ]
 }

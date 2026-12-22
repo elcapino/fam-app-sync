@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-22T13:54:41+04:00",
+ "generated_at": "2026-12-22T14:11:29+04:00",
  "tz": "Asia/Dubai",
  "refresh_min": 30,
  "items": [
@@ -63,6 +63,17 @@
     "uae"
    ],
    "lang": "ar"
+  },
+  {
+   "cat": "launch",
+   "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+   "url": "https://news.ycombinator.com/item?id=51000903",
+   "source": "Hacker News",
+   "ts": "2026-12-22T06:25+04:00",
+   "players": [
+    "anthropic"
+   ],
+   "lang": "en"
   },
   {
    "cat": "launch",
@@ -504,7 +515,7 @@
   {
    "id": "anthropic",
    "name": "Anthropic",
-   "n48": 10,
+   "n48": 11,
    "latest": "Claude won't finish an XSS audit on my own website without “Defense Access”"
   },
   {
@@ -1197,7 +1208,7 @@
    "what_ar": "تقييم Elo من مواجهات يحكم فيها نموذج آلي (ليس موقع LMArena الرسمي)",
    "source": "openlm.ai",
    "url": "https://openlm.ai/chatbot-arena/",
-   "asof": "2026-12-22T13:56+04:00",
+   "asof": "2026-12-22T14:13+04:00",
    "latest_release": "",
    "items": [
     {
@@ -1344,13 +1355,13 @@
    "who": "Polymarket",
    "who_type": "crowd",
    "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
-   "asof": "2026-12-22T13:56+04:00",
+   "asof": "2026-12-22T14:13+04:00",
    "resolves": "2027-01-01",
-   "volume_usd": 8633479,
+   "volume_usd": 8633539,
    "outcomes": [
     {
      "label": "OpenAI",
-     "p": 67.3
+     "p": 67.8
     },
     {
      "label": "Anthropic",
@@ -1369,7 +1380,7 @@
    "who": "Polymarket",
    "who_type": "crowd",
    "url": "https://polymarket.com/event/next-google-gemini-pro-model-released-byptptpt",
-   "asof": "2026-12-22T13:56+04:00",
+   "asof": "2026-12-22T14:13+04:00",
    "resolves": "2027-01-01",
    "volume_usd": 1686251,
    "outcomes": [
@@ -1386,7 +1397,7 @@
    "who": "Polymarket",
    "who_type": "crowd",
    "url": "https://polymarket.com/event/openai-announces-it-has-achieved-agi-before-2027",
-   "asof": "2026-12-22T13:56+04:00",
+   "asof": "2026-12-22T14:13+04:00",
    "resolves": "2027-01-01",
    "volume_usd": 455991,
    "outcomes": [
@@ -1403,7 +1414,7 @@
    "who": "Polymarket",
    "who_type": "crowd",
    "url": "https://polymarket.com/event/which-companies-will-have-a-1-ai-model-by-december-31",
-   "asof": "2026-12-22T13:56+04:00",
+   "asof": "2026-12-22T14:13+04:00",
    "resolves": "2027-01-01",
    "volume_usd": 383911,
    "outcomes": [
@@ -1428,13 +1439,13 @@
    "who": "Polymarket",
    "who_type": "crowd",
    "url": "https://polymarket.com/event/will-a-chinese-company-have-the-best-ai-model-by-december-31",
-   "asof": "2026-12-22T13:56+04:00",
+   "asof": "2026-12-22T14:13+04:00",
    "resolves": "2027-01-01",
    "volume_usd": 365143,
    "outcomes": [
     {
      "label": "#3",
-     "p": 3.2
+     "p": 3.8
     },
     {
      "label": "#1",
@@ -1449,7 +1460,7 @@
    "who": "Polymarket",
    "who_type": "crowd",
    "url": "https://polymarket.com/event/will-any-ai-model-reach-coding-arena-score-by-december-31",
-   "asof": "2026-12-22T13:56+04:00",
+   "asof": "2026-12-22T14:13+04:00",
    "resolves": "2027-01-01",
    "volume_usd": 289361,
    "outcomes": [
@@ -1459,7 +1470,7 @@
     },
     {
      "label": "1600",
-     "p": 8.6
+     "p": 8.2
     }
    ],
    "topic": "race"
@@ -1470,9 +1481,9 @@
    "who": "Polymarket",
    "who_type": "crowd",
    "url": "https://polymarket.com/event/chatbot-arena-how-high-will-ai-score-by-december-31",
-   "asof": "2026-12-22T13:56+04:00",
+   "asof": "2026-12-22T14:13+04:00",
    "resolves": "2027-01-01",
-   "volume_usd": 249675,
+   "volume_usd": 249676,
    "outcomes": [
     {
      "label": "↑ 1550",
@@ -1495,9 +1506,9 @@
    "who": "Polymarket",
    "who_type": "crowd",
    "url": "https://polymarket.com/event/which-companys-ai-will-first-hit-1550-on-chatbot-arena-in-2026",
-   "asof": "2026-12-22T13:56+04:00",
+   "asof": "2026-12-22T14:13+04:00",
    "resolves": "2027-01-01",
-   "volume_usd": 220053,
+   "volume_usd": 220056,
    "outcomes": [
     {
      "label": "None in 2026",
@@ -1505,11 +1516,11 @@
     },
     {
      "label": "OpenAI",
-     "p": 24.4
+     "p": 24.1
     },
     {
      "label": "Anthropic",
-     "p": 14.9
+     "p": 14.6
     }
    ],
    "topic": "race"
@@ -1520,7 +1531,7 @@
    "who": "Polymarket",
    "who_type": "crowd",
    "url": "https://polymarket.com/event/claude-6-released-byptptpt",
-   "asof": "2026-12-22T13:56+04:00",
+   "asof": "2026-12-22T14:13+04:00",
    "resolves": "2027-12-31",
    "volume_usd": 176536,
    "outcomes": [
@@ -1530,7 +1541,7 @@
     },
     {
      "label": "June 30, 2027",
-     "p": 72.5
+     "p": 72.0
     },
     {
      "label": "March 31, 2027",
@@ -1545,7 +1556,7 @@
    "who": "Polymarket",
    "who_type": "crowd",
    "url": "https://polymarket.com/event/will-any-ai-model-reach-math-arena-score-by-december-31",
-   "asof": "2026-12-22T13:56+04:00",
+   "asof": "2026-12-22T14:13+04:00",
    "resolves": "2027-01-01",
    "volume_usd": 173051,
    "outcomes": [
@@ -1562,7 +1573,7 @@
    "who": "Polymarket",
    "who_type": "crowd",
    "url": "https://polymarket.com/event/anthropic-announces-bankruptcy-by",
-   "asof": "2026-12-22T13:56+04:00",
+   "asof": "2026-12-22T14:13+04:00",
    "resolves": "2030-01-01",
    "volume_usd": 4183959,
    "outcomes": [
@@ -1587,13 +1598,13 @@
    "who": "Polymarket",
    "who_type": "crowd",
    "url": "https://polymarket.com/event/openai-ipo-by",
-   "asof": "2026-12-22T13:56+04:00",
+   "asof": "2026-12-22T14:13+04:00",
    "resolves": "2027-07-01",
-   "volume_usd": 3313915,
+   "volume_usd": 3314878,
    "outcomes": [
     {
      "label": "June 30, 2027",
-     "p": 61.5
+     "p": 62.5
     },
     {
      "label": "March 31, 2027",
@@ -1612,7 +1623,7 @@
    "who": "Polymarket",
    "who_type": "crowd",
    "url": "https://polymarket.com/event/openai-ipo-closing-market-cap",
-   "asof": "2026-12-22T13:56+04:00",
+   "asof": "2026-12-22T14:13+04:00",
    "resolves": "2027-01-01",
    "volume_usd": 2672964,
    "outcomes": [
@@ -1637,7 +1648,7 @@
    "who": "Polymarket",
    "who_type": "crowd",
    "url": "https://polymarket.com/event/openai-ipo-closing-market-cap-above",
-   "asof": "2026-12-22T13:56+04:00",
+   "asof": "2026-12-22T14:13+04:00",
    "resolves": "2028-01-01",
    "volume_usd": 1627695,
    "outcomes": [
@@ -1662,7 +1673,7 @@
    "who": "Manifold",
    "who_type": "crowd",
    "url": "https://manifold.markets/RemNi/will-we-get-agi-before-2028-ff560f9e9346",
-   "asof": "2026-12-22T13:56+04:00",
+   "asof": "2026-12-22T14:13+04:00",
    "resolves": "2028-03-04",
    "bettors": 366,
    "outcomes": [
@@ -1678,7 +1689,7 @@
    "who": "Manifold",
    "who_type": "crowd",
    "url": "https://manifold.markets/RemNi/will-we-get-agi-before-2030",
-   "asof": "2026-12-22T13:56+04:00",
+   "asof": "2026-12-22T14:13+04:00",
    "resolves": "2030-03-02",
    "bettors": 360,
    "outcomes": [
@@ -1694,7 +1705,7 @@
    "who": "Manifold",
    "who_type": "crowd",
    "url": "https://manifold.markets/RemNi/will-we-get-agi-before-2027-d7b5f2b00ace",
-   "asof": "2026-12-22T13:56+04:00",
+   "asof": "2026-12-22T14:13+04:00",
    "resolves": "2027-03-02",
    "bettors": 358,
    "outcomes": [
@@ -1710,7 +1721,7 @@
    "who": "Manifold",
    "who_type": "crowd",
    "url": "https://manifold.markets/RemNi/will-we-get-agi-before-2029-ef1c187271ed",
-   "asof": "2026-12-22T13:56+04:00",
+   "asof": "2026-12-22T14:13+04:00",
    "resolves": "2029-03-02",
    "bettors": 310,
    "outcomes": [
@@ -1726,7 +1737,7 @@
    "who": "Manifold",
    "who_type": "crowd",
    "url": "https://manifold.markets/komplexkonjugat/will-we-have-at-least-one-more-ai-w",
-   "asof": "2026-12-22T13:56+04:00",
+   "asof": "2026-12-22T14:13+04:00",
    "resolves": "",
    "bettors": 262,
    "outcomes": [
@@ -1742,7 +1753,7 @@
    "who": "Manifold",
    "who_type": "crowd",
    "url": "https://manifold.markets/RemNi/will-we-get-agi-before-2032",
-   "asof": "2026-12-22T13:56+04:00",
+   "asof": "2026-12-22T14:13+04:00",
    "resolves": "2032-03-02",
    "bettors": 249,
    "outcomes": [

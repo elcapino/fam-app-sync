@@ -1,6 +1,6 @@
 {
  "v": 2,
- "generated_at": "2026-12-22T18:32:01+04:00",
+ "generated_at": "2026-12-22T18:47:45+04:00",
  "tz": "Asia/Dubai",
  "refresh_min": 30,
  "items": [
@@ -126,6 +126,17 @@
    "ts": "2026-12-22T04:09+04:00",
    "players": [
     "anthropic"
+   ],
+   "lang": "en"
+  },
+  {
+   "cat": "official",
+   "title": "Opening an OpenAI Office in Canada",
+   "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "source": "OpenAI",
+   "ts": "2026-12-22T04:00+04:00",
+   "players": [
+    "openai"
    ],
    "lang": "en"
   },
@@ -369,28 +380,6 @@
   },
   {
    "cat": "official",
-   "title": "From better models to faster inference with Etched",
-   "url": "https://openai.com/index/faster-inference-with-etched",
-   "source": "OpenAI",
-   "ts": "2026-12-18T04:00+04:00",
-   "players": [
-    "openai"
-   ],
-   "lang": "en"
-  },
-  {
-   "cat": "official",
-   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-   "url": "https://openai.com/business/customer-stories/qodo",
-   "source": "OpenAI",
-   "ts": "2026-12-18T04:00+04:00",
-   "players": [
-    "openai"
-   ],
-   "lang": "en"
-  },
-  {
-   "cat": "official",
    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
    "source": "OpenAI",
@@ -404,6 +393,28 @@
    "cat": "official",
    "title": "Market beyond your means",
    "url": "https://openai.com/index/market-beyond-your-means",
+   "source": "OpenAI",
+   "ts": "2026-12-18T04:00+04:00",
+   "players": [
+    "openai"
+   ],
+   "lang": "en"
+  },
+  {
+   "cat": "official",
+   "title": "From better models to faster inference with Etched",
+   "url": "https://openai.com/index/faster-inference-with-etched",
+   "source": "OpenAI",
+   "ts": "2026-12-18T04:00+04:00",
+   "players": [
+    "openai"
+   ],
+   "lang": "en"
+  },
+  {
+   "cat": "official",
+   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "url": "https://openai.com/business/customer-stories/qodo",
    "source": "OpenAI",
    "ts": "2026-12-18T04:00+04:00",
    "players": [
@@ -518,17 +529,6 @@
     "openai"
    ],
    "lang": "en"
-  },
-  {
-   "cat": "official",
-   "title": "Dynamic Weird Machine Programming",
-   "url": "https://openai.com/index/dynamic-weird-machine-programming",
-   "source": "OpenAI",
-   "ts": "2026-12-15T22:00+04:00",
-   "players": [
-    "openai"
-   ],
-   "lang": "en"
   }
  ],
  "board": [
@@ -541,8 +541,8 @@
   {
    "id": "openai",
    "name": "OpenAI",
-   "n48": 6,
-   "latest": "Introducing OpenAI Voyager"
+   "n48": 7,
+   "latest": "Opening an OpenAI Office in Canada"
   },
   {
    "id": "google",
@@ -604,7 +604,7 @@
    "feed": "openai.com",
    "cat": "official",
    "ok": true,
-   "n": 1487
+   "n": 1488
   },
   {
    "feed": "blog.google",
@@ -1228,7 +1228,7 @@
    "what_ar": "تقييم Elo من مواجهات يحكم فيها نموذج آلي (ليس موقع LMArena الرسمي)",
    "source": "openlm.ai",
    "url": "https://openlm.ai/chatbot-arena/",
-   "asof": "2026-12-22T18:33+04:00",
+   "asof": "2026-12-22T18:49+04:00",
    "latest_release": "",
    "items": [
     {
@@ -1375,21 +1375,21 @@
    "who": "Polymarket",
    "who_type": "crowd",
    "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
-   "asof": "2026-12-22T18:33+04:00",
+   "asof": "2026-12-22T18:49+04:00",
    "resolves": "2027-01-01",
-   "volume_usd": 8709845,
+   "volume_usd": 8718923,
    "outcomes": [
     {
      "label": "OpenAI",
-     "p": 73.7
+     "p": 73.9
     },
     {
      "label": "Anthropic",
-     "p": 18.0
+     "p": 19.0
     },
     {
      "label": "Google",
-     "p": 5.1
+     "p": 4.9
     }
    ],
    "topic": "race"
@@ -1400,7 +1400,7 @@
    "who": "Polymarket",
    "who_type": "crowd",
    "url": "https://polymarket.com/event/openai-announces-it-has-achieved-agi-before-2027",
-   "asof": "2026-12-22T18:33+04:00",
+   "asof": "2026-12-22T18:49+04:00",
    "resolves": "2027-01-01",
    "volume_usd": 455991,
    "outcomes": [
@@ -1417,7 +1417,7 @@
    "who": "Polymarket",
    "who_type": "crowd",
    "url": "https://polymarket.com/event/next-google-gemini-pro-model-arena-debut",
-   "asof": "2026-12-22T18:33+04:00",
+   "asof": "2026-12-22T18:49+04:00",
    "resolves": "2027-01-01",
    "volume_usd": 387536,
    "outcomes": [
@@ -1442,13 +1442,13 @@
    "who": "Polymarket",
    "who_type": "crowd",
    "url": "https://polymarket.com/event/which-companies-will-have-a-1-ai-model-by-december-31",
-   "asof": "2026-12-22T18:33+04:00",
+   "asof": "2026-12-22T18:49+04:00",
    "resolves": "2027-01-01",
    "volume_usd": 384049,
    "outcomes": [
     {
      "label": "Anthropic",
-     "p": 18.0
+     "p": 18.5
     },
     {
      "label": "xAI",
@@ -1467,7 +1467,7 @@
    "who": "Polymarket",
    "who_type": "crowd",
    "url": "https://polymarket.com/event/will-a-chinese-company-have-the-best-ai-model-by-december-31",
-   "asof": "2026-12-22T18:33+04:00",
+   "asof": "2026-12-22T18:49+04:00",
    "resolves": "2027-01-01",
    "volume_usd": 365143,
    "outcomes": [
@@ -1488,7 +1488,7 @@
    "who": "Polymarket",
    "who_type": "crowd",
    "url": "https://polymarket.com/event/will-any-ai-model-reach-coding-arena-score-by-december-31",
-   "asof": "2026-12-22T18:33+04:00",
+   "asof": "2026-12-22T18:49+04:00",
    "resolves": "2027-01-01",
    "volume_usd": 289392,
    "outcomes": [
@@ -1509,7 +1509,7 @@
    "who": "Polymarket",
    "who_type": "crowd",
    "url": "https://polymarket.com/event/chatbot-arena-how-high-will-ai-score-by-december-31",
-   "asof": "2026-12-22T18:33+04:00",
+   "asof": "2026-12-22T18:49+04:00",
    "resolves": "2027-01-01",
    "volume_usd": 250334,
    "outcomes": [
@@ -1534,21 +1534,21 @@
    "who": "Polymarket",
    "who_type": "crowd",
    "url": "https://polymarket.com/event/which-companys-ai-will-first-hit-1550-on-chatbot-arena-in-2026",
-   "asof": "2026-12-22T18:33+04:00",
+   "asof": "2026-12-22T18:49+04:00",
    "resolves": "2027-01-01",
-   "volume_usd": 220669,
+   "volume_usd": 220859,
    "outcomes": [
     {
      "label": "None in 2026",
-     "p": 66.0
+     "p": 64.5
     },
     {
      "label": "OpenAI",
-     "p": 23.6
+     "p": 24.9
     },
     {
      "label": "Anthropic",
-     "p": 11.4
+     "p": 11.3
     }
    ],
    "topic": "race"
@@ -1559,7 +1559,7 @@
    "who": "Polymarket",
    "who_type": "crowd",
    "url": "https://polymarket.com/event/claude-6-released-byptptpt",
-   "asof": "2026-12-22T18:33+04:00",
+   "asof": "2026-12-22T18:49+04:00",
    "resolves": "2027-12-31",
    "volume_usd": 176822,
    "outcomes": [
@@ -1584,7 +1584,7 @@
    "who": "Polymarket",
    "who_type": "crowd",
    "url": "https://polymarket.com/event/will-any-ai-model-reach-math-arena-score-by-december-31",
-   "asof": "2026-12-22T18:33+04:00",
+   "asof": "2026-12-22T18:49+04:00",
    "resolves": "2027-01-01",
    "volume_usd": 173051,
    "outcomes": [
@@ -1601,9 +1601,9 @@
    "who": "Polymarket",
    "who_type": "crowd",
    "url": "https://polymarket.com/event/anthropic-announces-bankruptcy-by",
-   "asof": "2026-12-22T18:33+04:00",
+   "asof": "2026-12-22T18:49+04:00",
    "resolves": "2030-01-01",
-   "volume_usd": 4195944,
+   "volume_usd": 4195978,
    "outcomes": [
     {
      "label": "December 31, 2029",
@@ -1626,7 +1626,7 @@
    "who": "Polymarket",
    "who_type": "crowd",
    "url": "https://polymarket.com/event/openai-ipo-by",
-   "asof": "2026-12-22T18:33+04:00",
+   "asof": "2026-12-22T18:49+04:00",
    "resolves": "2027-07-01",
    "volume_usd": 3320087,
    "outcomes": [
@@ -1651,7 +1651,7 @@
    "who": "Polymarket",
    "who_type": "crowd",
    "url": "https://polymarket.com/event/openai-ipo-closing-market-cap-above",
-   "asof": "2026-12-22T18:33+04:00",
+   "asof": "2026-12-22T18:49+04:00",
    "resolves": "2028-01-01",
    "volume_usd": 1627695,
    "outcomes": [
@@ -1676,21 +1676,21 @@
    "who": "Polymarket",
    "who_type": "crowd",
    "url": "https://polymarket.com/event/openai-ipo-closing-market-cap-554",
-   "asof": "2026-12-22T18:33+04:00",
+   "asof": "2026-12-22T18:49+04:00",
    "resolves": "2028-01-01",
-   "volume_usd": 1329166,
+   "volume_usd": 1329678,
    "outcomes": [
     {
      "label": "1.25T–1.5T",
-     "p": 31.5
-    },
-    {
-     "label": "No IPO by December 31, 2027",
-     "p": 21.6
+     "p": 30.5
     },
     {
      "label": "1.5T+",
-     "p": 20.6
+     "p": 21.1
+    },
+    {
+     "label": "No IPO by December 31, 2027",
+     "p": 19.8
     }
    ],
    "topic": "business"
@@ -1701,7 +1701,7 @@
    "who": "Manifold",
    "who_type": "crowd",
    "url": "https://manifold.markets/RemNi/will-we-get-agi-before-2028-ff560f9e9346",
-   "asof": "2026-12-22T18:33+04:00",
+   "asof": "2026-12-22T18:49+04:00",
    "resolves": "2028-03-04",
    "bettors": 366,
    "outcomes": [
@@ -1717,7 +1717,7 @@
    "who": "Manifold",
    "who_type": "crowd",
    "url": "https://manifold.markets/RemNi/will-we-get-agi-before-2030",
-   "asof": "2026-12-22T18:33+04:00",
+   "asof": "2026-12-22T18:49+04:00",
    "resolves": "2030-03-02",
    "bettors": 360,
    "outcomes": [
@@ -1733,7 +1733,7 @@
    "who": "Manifold",
    "who_type": "crowd",
    "url": "https://manifold.markets/RemNi/will-we-get-agi-before-2027-d7b5f2b00ace",
-   "asof": "2026-12-22T18:33+04:00",
+   "asof": "2026-12-22T18:49+04:00",
    "resolves": "2027-03-02",
    "bettors": 358,
    "outcomes": [
@@ -1749,7 +1749,7 @@
    "who": "Manifold",
    "who_type": "crowd",
    "url": "https://manifold.markets/RemNi/will-we-get-agi-before-2029-ef1c187271ed",
-   "asof": "2026-12-22T18:33+04:00",
+   "asof": "2026-12-22T18:49+04:00",
    "resolves": "2029-03-02",
    "bettors": 310,
    "outcomes": [
@@ -1765,7 +1765,7 @@
    "who": "Manifold",
    "who_type": "crowd",
    "url": "https://manifold.markets/komplexkonjugat/will-we-have-at-least-one-more-ai-w",
-   "asof": "2026-12-22T18:33+04:00",
+   "asof": "2026-12-22T18:49+04:00",
    "resolves": "",
    "bettors": 262,
    "outcomes": [
@@ -1781,7 +1781,7 @@
    "who": "Manifold",
    "who_type": "crowd",
    "url": "https://manifold.markets/RemNi/will-we-get-agi-before-2032",
-   "asof": "2026-12-22T18:33+04:00",
+   "asof": "2026-12-22T18:49+04:00",
    "resolves": "2032-03-02",
    "bettors": 249,
    "outcomes": [

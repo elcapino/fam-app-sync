@@ -1,7 +1,7 @@
 {
  "ok": true,
  "version": 2,
- "updated_at": "2026-12-23T12:02:44+04:00",
+ "updated_at": "2026-12-23T12:08:07+04:00",
  "timezone": "Asia/Dubai",
  "source": {
   "ar": "مكتب أبوظبي الإعلامي (RSS رسمي)",
@@ -14,6 +14,38 @@
  },
  "errors": [],
  "items": [
+  {
+   "id": "ca0a2194c98b",
+   "cat": "health",
+   "cat_label": {
+    "ar": "صحة",
+    "en": "Health"
+   },
+   "topic": "ai",
+   "topics": [
+    "ai",
+    "digital",
+    "health"
+   ],
+   "date": "2026-12-23T00:00:00+04:00",
+   "score": "high",
+   "title": {
+    "ar": "مركز أبوظبي للأبحاث الصحية يوسِّع تجاربه السريرية النشطة ومحفظته البحثية لتشمل الذكاء الاصطناعي التنبؤي والصحة الرقمية والروبوتات",
+    "en": "Abu Dhabi Health Research Centre expands active clinical trials and research into AI, digital health, and robotics"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/health/abu-dhabi-health-research-centre-expands-active-clinical-trials-and-research-into-ai-digital-health-and-robotics/",
+    "en": "https://www.mediaoffice.abudhabi/en/health/abu-dhabi-health-research-centre-expands-active-clinical-trials-and-research-into-ai-digital-health-and-robotics/"
+   },
+   "why": {
+    "ar": "خبر رسمي في مجال «وكيل ذكاء اصطناعي» قد يفتح طلباً على خدماتنا.",
+    "en": "Official news in the \"AI agent\" area that can open demand for our services."
+   },
+   "act": {
+    "ar": "جهّز عرض «وكيل ذكاء اصطناعي» قصيراً مرتبطاً بهذا الخبر.",
+    "en": "Prepare a short \"AI agent\" offer tied to this news."
+   }
+  },
   {
    "id": "09a25359db08",
    "cat": "economy",
@@ -412,6 +444,27 @@
  ],
  "opps": [
   {
+   "id": "o-ca0a2194c98b",
+   "topic": "ai",
+   "service": "agent",
+   "title": {
+    "ar": "مركز أبوظبي للأبحاث الصحية يوسِّع تجاربه السريرية النشطة ومحفظته البحثية لتشمل الذكاء الاصطناعي التنبؤي والصحة الرقمية والروبوتات",
+    "en": "Abu Dhabi Health Research Centre expands active clinical trials and research into AI, digital health, and robotics"
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/health/abu-dhabi-health-research-centre-expands-active-clinical-trials-and-research-into-ai-digital-health-and-robotics/",
+    "en": "https://www.mediaoffice.abudhabi/en/health/abu-dhabi-health-research-centre-expands-active-clinical-trials-and-research-into-ai-digital-health-and-robotics/"
+   },
+   "service_label": {
+    "ar": "وكيل ذكاء اصطناعي",
+    "en": "AI agent"
+   },
+   "step": {
+    "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
+    "en": "Write a one-page service offer for this sector, citing the official news source."
+   }
+  },
+  {
    "id": "o-09a25359db08",
    "topic": "invest",
    "service": "invest",
@@ -557,30 +610,25 @@
     "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
     "en": "Write a one-page service offer for this sector, citing the official news source."
    }
-  },
-  {
-   "id": "o-b1c498c2f4c3",
-   "topic": "digital",
-   "service": "digital",
-   "title": {
-    "ar": "النسخة الثانية من فعالية «سايبر ران آند رايد» تعزز الوعي بالأمن السيبراني في أجواء رياضية مجتمعية",
-    "en": "2nd Cyber Run & Ride event to promote cybersecurity awareness in community sporting environment"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/technology/2nd-cyber-run-ride-event-to-promote-cybersecurity-awareness-in-community-sporting-environment/",
-    "en": "https://www.mediaoffice.abudhabi/en/technology/2nd-cyber-run-ride-event-to-promote-cybersecurity-awareness-in-community-sporting-environment/"
-   },
-   "service_label": {
-    "ar": "تحول رقمي",
-    "en": "Digital service"
-   },
-   "step": {
-    "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
-    "en": "Write a one-page service offer for this sector, citing the official news source."
-   }
   }
  ],
  "sugg": [
+  {
+   "id": "s-o-ca0a2194c98b",
+   "topic": "ai",
+   "t": {
+    "ar": "جهّز عرض «وكيل ذكاء اصطناعي» من فرصة اليوم",
+    "en": "Prepare an offer for: AI agent (from today’s opportunity)"
+   },
+   "b": {
+    "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
+    "en": "Write a one-page service offer for this sector, citing the official news source."
+   },
+   "link": {
+    "ar": "https://www.mediaoffice.abudhabi/ar/health/abu-dhabi-health-research-centre-expands-active-clinical-trials-and-research-into-ai-digital-health-and-robotics/",
+    "en": "https://www.mediaoffice.abudhabi/en/health/abu-dhabi-health-research-centre-expands-active-clinical-trials-and-research-into-ai-digital-health-and-robotics/"
+   }
+  },
   {
    "id": "s-o-09a25359db08",
    "topic": "invest",
@@ -691,22 +739,6 @@
    "link": {
     "ar": "https://www.mediaoffice.abudhabi/ar/education/emirates-college-for-advanced-education-marks-graduation-of-364-teachers-supporting-future-of-uae-education/",
     "en": "https://www.mediaoffice.abudhabi/en/education/emirates-college-for-advanced-education-marks-graduation-of-364-teachers-supporting-future-of-uae-education/"
-   }
-  },
-  {
-   "id": "s-o-b1c498c2f4c3",
-   "topic": "digital",
-   "t": {
-    "ar": "جهّز عرض «تحول رقمي» من فرصة اليوم",
-    "en": "Prepare an offer for: Digital service (from today’s opportunity)"
-   },
-   "b": {
-    "ar": "اكتب عرضاً من صفحة واحدة لخدمة تناسب هذا القطاع، مع مصدر الخبر الرسمي.",
-    "en": "Write a one-page service offer for this sector, citing the official news source."
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/ar/technology/2nd-cyber-run-ride-event-to-promote-cybersecurity-awareness-in-community-sporting-environment/",
-    "en": "https://www.mediaoffice.abudhabi/en/technology/2nd-cyber-run-ride-event-to-promote-cybersecurity-awareness-in-community-sporting-environment/"
    }
   }
  ],

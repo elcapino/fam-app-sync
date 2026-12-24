@@ -1,7 +1,7 @@
 {
- "ok": false,
+ "ok": true,
  "version": 2,
- "updated_at": "2026-12-24T06:11:44+04:00",
+ "updated_at": "2026-12-24T07:00:48+04:00",
  "timezone": "Asia/Dubai",
  "source": {
   "ar": "مكتب أبوظبي الإعلامي (RSS رسمي)",
@@ -12,9 +12,7 @@
   "legislation": "https://www.uaelegislation.gov.ae/en",
   "procurement": "https://www.adgpg.gov.ae/"
  },
- "errors": [
-  "education/ar: TimeoutError"
- ],
+ "errors": [],
  "items": [
   {
    "id": "ca0a2194c98b",
@@ -216,11 +214,11 @@
    "date": "2026-12-16T00:00:00+04:00",
    "score": "medium",
    "title": {
-    "ar": "PureHealth marks graduation of 166 students from 4th Emirati Development Centre programme",
+    "ar": "بيورهيلث تحتفي بتخريج 166 مواطناً ومواطنة من الدفعة الرابعة لبرنامج «مركز التطوير الإماراتي»",
     "en": "PureHealth marks graduation of 166 students from 4th Emirati Development Centre programme"
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/en/health/purehealth-marks-graduation-of-166-students-from-4th-emirati-development-centre-programme/",
+    "ar": "https://www.mediaoffice.abudhabi/ar/health/purehealth-marks-graduation-of-166-students-from-4th-emirati-development-centre-programme/",
     "en": "https://www.mediaoffice.abudhabi/en/health/purehealth-marks-graduation-of-166-students-from-4th-emirati-development-centre-programme/"
    },
    "why": {
@@ -246,11 +244,11 @@
    "date": "2026-12-16T00:00:00+04:00",
    "score": "medium",
    "title": {
-    "ar": "Emirates College for Advanced Education marks graduation of 364 teachers, supporting future of UAE education",
+    "ar": "كلية الإمارات للتطوير التربوي تحتفي بتخريج 364 معلماً يدعمون مستقبل التعليم في دولة الإمارات",
     "en": "Emirates College for Advanced Education marks graduation of 364 teachers, supporting future of UAE education"
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/en/education/emirates-college-for-advanced-education-marks-graduation-of-364-teachers-supporting-future-of-uae-education/",
+    "ar": "https://www.mediaoffice.abudhabi/ar/education/emirates-college-for-advanced-education-marks-graduation-of-364-teachers-supporting-future-of-uae-education/",
     "en": "https://www.mediaoffice.abudhabi/en/education/emirates-college-for-advanced-education-marks-graduation-of-364-teachers-supporting-future-of-uae-education/"
    },
    "why": {
@@ -350,36 +348,6 @@
    "act": {
     "ar": "جهّز عرض «وكيل ذكاء اصطناعي» قصيراً مرتبطاً بهذا الخبر.",
     "en": "Prepare a short \"AI agent\" offer tied to this news."
-   }
-  },
-  {
-   "id": "f605428e6ea5",
-   "cat": "education",
-   "cat_label": {
-    "ar": "تعليم",
-    "en": "Education"
-   },
-   "topic": "edu",
-   "topics": [
-    "edu"
-   ],
-   "date": "2026-12-14T00:00:00+04:00",
-   "score": "medium",
-   "title": {
-    "ar": "United Arab Emirates University marks graduation of 507 graduate students during its Golden Jubilee",
-    "en": "United Arab Emirates University marks graduation of 507 graduate students during its Golden Jubilee"
-   },
-   "link": {
-    "ar": "https://www.mediaoffice.abudhabi/en/education/united-arab-emirates-university-marks-graduation-of-507-graduate-students-during-its-golden-jubilee/",
-    "en": "https://www.mediaoffice.abudhabi/en/education/united-arab-emirates-university-marks-graduation-of-507-graduate-students-during-its-golden-jubilee/"
-   },
-   "why": {
-    "ar": "خبر رسمي في مجال «حل تعليمي» قد يفتح طلباً على خدماتنا.",
-    "en": "Official news in the \"Education tool\" area that can open demand for our services."
-   },
-   "act": {
-    "ar": "جهّز عرض «حل تعليمي» قصيراً مرتبطاً بهذا الخبر.",
-    "en": "Prepare a short \"Education tool\" offer tied to this news."
    }
   },
   {
@@ -545,11 +513,11 @@
    "topic": "edu",
    "service": "edu",
    "title": {
-    "ar": "PureHealth marks graduation of 166 students from 4th Emirati Development Centre programme",
+    "ar": "بيورهيلث تحتفي بتخريج 166 مواطناً ومواطنة من الدفعة الرابعة لبرنامج «مركز التطوير الإماراتي»",
     "en": "PureHealth marks graduation of 166 students from 4th Emirati Development Centre programme"
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/en/health/purehealth-marks-graduation-of-166-students-from-4th-emirati-development-centre-programme/",
+    "ar": "https://www.mediaoffice.abudhabi/ar/health/purehealth-marks-graduation-of-166-students-from-4th-emirati-development-centre-programme/",
     "en": "https://www.mediaoffice.abudhabi/en/health/purehealth-marks-graduation-of-166-students-from-4th-emirati-development-centre-programme/"
    },
    "service_label": {
@@ -566,11 +534,11 @@
    "topic": "edu",
    "service": "edu",
    "title": {
-    "ar": "Emirates College for Advanced Education marks graduation of 364 teachers, supporting future of UAE education",
+    "ar": "كلية الإمارات للتطوير التربوي تحتفي بتخريج 364 معلماً يدعمون مستقبل التعليم في دولة الإمارات",
     "en": "Emirates College for Advanced Education marks graduation of 364 teachers, supporting future of UAE education"
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/en/education/emirates-college-for-advanced-education-marks-graduation-of-364-teachers-supporting-future-of-uae-education/",
+    "ar": "https://www.mediaoffice.abudhabi/ar/education/emirates-college-for-advanced-education-marks-graduation-of-364-teachers-supporting-future-of-uae-education/",
     "en": "https://www.mediaoffice.abudhabi/en/education/emirates-college-for-advanced-education-marks-graduation-of-364-teachers-supporting-future-of-uae-education/"
    },
    "service_label": {
@@ -692,7 +660,7 @@
     "en": "Write a one-page service offer for this sector, citing the official news source."
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/en/health/purehealth-marks-graduation-of-166-students-from-4th-emirati-development-centre-programme/",
+    "ar": "https://www.mediaoffice.abudhabi/ar/health/purehealth-marks-graduation-of-166-students-from-4th-emirati-development-centre-programme/",
     "en": "https://www.mediaoffice.abudhabi/en/health/purehealth-marks-graduation-of-166-students-from-4th-emirati-development-centre-programme/"
    }
   },
@@ -708,7 +676,7 @@
     "en": "Write a one-page service offer for this sector, citing the official news source."
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/en/education/emirates-college-for-advanced-education-marks-graduation-of-364-teachers-supporting-future-of-uae-education/",
+    "ar": "https://www.mediaoffice.abudhabi/ar/education/emirates-college-for-advanced-education-marks-graduation-of-364-teachers-supporting-future-of-uae-education/",
     "en": "https://www.mediaoffice.abudhabi/en/education/emirates-college-for-advanced-education-marks-graduation-of-364-teachers-supporting-future-of-uae-education/"
    }
   }

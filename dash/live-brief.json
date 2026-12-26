@@ -1,7 +1,7 @@
 {
- "ok": false,
+ "ok": true,
  "version": 2,
- "updated_at": "2026-12-26T14:07:13+04:00",
+ "updated_at": "2026-12-26T14:22:52+04:00",
  "timezone": "Asia/Dubai",
  "source": {
   "ar": "مكتب أبوظبي الإعلامي (RSS رسمي)",
@@ -12,9 +12,7 @@
   "legislation": "https://www.uaelegislation.gov.ae/en",
   "procurement": "https://www.adgpg.gov.ae/"
  },
- "errors": [
-  "technology/ar: TimeoutError"
- ],
+ "errors": [],
  "items": [
   {
    "id": "ca0a2194c98b",
@@ -185,11 +183,11 @@
    "date": "2026-12-16T00:00:00+04:00",
    "score": "high",
    "title": {
-    "ar": "Mohamed bin Zayed University of Artificial Intelligence opens applications for Global AI Leadership Program",
+    "ar": "جامعة محمد بن زايد للذكاء الاصطناعي تفتح باب التقديم لبرنامج القيادة العالمي في الذكاء الاصطناعي",
     "en": "Mohamed bin Zayed University of Artificial Intelligence opens applications for Global AI Leadership Program"
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/en/education/mohamed-bin-zayed-university-of-artificial-intelligence-opens-applications-for-global-ai-leadership-program/",
+    "ar": "https://www.mediaoffice.abudhabi/ar/education/mohamed-bin-zayed-university-of-artificial-intelligence-opens-applications-for-global-ai-leadership-program/",
     "en": "https://www.mediaoffice.abudhabi/en/education/mohamed-bin-zayed-university-of-artificial-intelligence-opens-applications-for-global-ai-leadership-program/"
    },
    "why": {
@@ -374,11 +372,11 @@
    "topic": "ai",
    "service": "agent",
    "title": {
-    "ar": "Mohamed bin Zayed University of Artificial Intelligence opens applications for Global AI Leadership Program",
+    "ar": "جامعة محمد بن زايد للذكاء الاصطناعي تفتح باب التقديم لبرنامج القيادة العالمي في الذكاء الاصطناعي",
     "en": "Mohamed bin Zayed University of Artificial Intelligence opens applications for Global AI Leadership Program"
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/en/education/mohamed-bin-zayed-university-of-artificial-intelligence-opens-applications-for-global-ai-leadership-program/",
+    "ar": "https://www.mediaoffice.abudhabi/ar/education/mohamed-bin-zayed-university-of-artificial-intelligence-opens-applications-for-global-ai-leadership-program/",
     "en": "https://www.mediaoffice.abudhabi/en/education/mohamed-bin-zayed-university-of-artificial-intelligence-opens-applications-for-global-ai-leadership-program/"
    },
    "service_label": {
@@ -526,7 +524,7 @@
     "en": "Write a one-page service offer for this sector, citing the official news source."
    },
    "link": {
-    "ar": "https://www.mediaoffice.abudhabi/en/education/mohamed-bin-zayed-university-of-artificial-intelligence-opens-applications-for-global-ai-leadership-program/",
+    "ar": "https://www.mediaoffice.abudhabi/ar/education/mohamed-bin-zayed-university-of-artificial-intelligence-opens-applications-for-global-ai-leadership-program/",
     "en": "https://www.mediaoffice.abudhabi/en/education/mohamed-bin-zayed-university-of-artificial-intelligence-opens-applications-for-global-ai-leadership-program/"
    }
   },
